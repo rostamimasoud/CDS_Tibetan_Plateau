@@ -1,0 +1,237 @@
+{
+  "pan_arctic_siberian_ood_check": {
+    "n_source_rows_NA_EU": 4244,
+    "n_siberian_train_sites": 8,
+    "n_siberian_test_rows": 310,
+    "domain_classifier_auc": 0.9831,
+    "source_effective_sample_size": 77.6,
+    "rmse_source_only_gC_m2_mo": 19.056,
+    "rmse_adapted_gC_m2_mo": 18.337,
+    "rmse_reduction_pct": 3.77
+  },
+  "covariate_shift_diagnostics": {
+    "pan_arctic_vs_qtp_domain_auc": 1.0,
+    "pan_arctic_total_n": 4765,
+    "pan_arctic_iw_effective_n": 318.6,
+    "effective_sample_collapse_pct": 93.31
+  },
+  "loso_cv_extended_permafrost": {
+    "M0_Source_RF": {
+      "RMSE_gC_m2_mo": 20.569,
+      "MAE_gC_m2_mo": 14.669,
+      "R2": 0.3147,
+      "Bias_gC_m2_mo": 0.641,
+      "Gain_vs_M0_Source_pct": 0.0
+    },
+    "M1_RP_IW_RF": {
+      "RMSE_gC_m2_mo": 19.876,
+      "MAE_gC_m2_mo": 14.752,
+      "R2": 0.3601,
+      "Bias_gC_m2_mo": 1.778,
+      "Gain_vs_M0_Source_pct": 3.37
+    },
+    "M2_Target_Only_RF": {
+      "RMSE_gC_m2_mo": 19.78,
+      "MAE_gC_m2_mo": 14.754,
+      "R2": 0.3663,
+      "Bias_gC_m2_mo": 1.459,
+      "Gain_vs_M0_Source_pct": 3.84
+    },
+    "M3_Pooled_QTP_RF": {
+      "RMSE_gC_m2_mo": 20.503,
+      "MAE_gC_m2_mo": 15.399,
+      "R2": 0.319,
+      "Bias_gC_m2_mo": 2.104,
+      "Gain_vs_M0_Source_pct": 0.32
+    },
+    "M4_Hier_Resid_RF": {
+      "RMSE_gC_m2_mo": 19.093,
+      "MAE_gC_m2_mo": 13.94,
+      "R2": 0.4095,
+      "Bias_gC_m2_mo": 1.684,
+      "Gain_vs_M0_Source_pct": 7.18
+    },
+    "M5_Hier_Resid_GBDT": {
+      "RMSE_gC_m2_mo": 18.906,
+      "MAE_gC_m2_mo": 13.448,
+      "R2": 0.421,
+      "Bias_gC_m2_mo": -1.728,
+      "Gain_vs_M0_Source_pct": 8.08
+    }
+  },
+  "loso_cv_strict_28_38N_permafrost": {
+    "M0_Source_RF": {
+      "RMSE_gC_m2_mo": 21.335,
+      "MAE_gC_m2_mo": 15.58,
+      "R2": 0.2811,
+      "Bias_gC_m2_mo": -3.763,
+      "Gain_vs_M0_Source_pct": 0.0
+    },
+    "M1_RP_IW_RF": {
+      "RMSE_gC_m2_mo": 19.367,
+      "MAE_gC_m2_mo": 13.401,
+      "R2": 0.4076,
+      "Bias_gC_m2_mo": -1.778,
+      "Gain_vs_M0_Source_pct": 9.22
+    },
+    "M2_Target_Only_RF": {
+      "RMSE_gC_m2_mo": 19.229,
+      "MAE_gC_m2_mo": 12.814,
+      "R2": 0.416,
+      "Bias_gC_m2_mo": -2.717,
+      "Gain_vs_M0_Source_pct": 9.87
+    },
+    "M3_Pooled_QTP_RF": {
+      "RMSE_gC_m2_mo": 19.086,
+      "MAE_gC_m2_mo": 12.778,
+      "R2": 0.4247,
+      "Bias_gC_m2_mo": -3.998,
+      "Gain_vs_M0_Source_pct": 10.54
+    },
+    "M4_Hier_Resid_RF": {
+      "RMSE_gC_m2_mo": 18.896,
+      "MAE_gC_m2_mo": 12.768,
+      "R2": 0.4361,
+      "Bias_gC_m2_mo": -3.374,
+      "Gain_vs_M0_Source_pct": 11.43
+    },
+    "M5_Hier_Resid_GBDT": {
+      "RMSE_gC_m2_mo": 20.681,
+      "MAE_gC_m2_mo": 14.385,
+      "R2": 0.3245,
+      "Bias_gC_m2_mo": -5.99,
+      "Gain_vs_M0_Source_pct": 3.06
+    }
+  },
+  "spatial_and_temporal_block_cv": {
+    "spatial_block_2.5deg": {
+      "n_test_rows": 600,
+      "RMSE_M0_Source_RF": 20.624,
+      "RMSE_M4_Hier_Resid_RF": 18.621,
+      "Gain_pct": 9.71,
+      "R2_M4": 0.4383
+    },
+    "temporal_block_multiyear": {
+      "n_test_rows": 600,
+      "RMSE_M0_Source_RF": 20.624,
+      "RMSE_M4_Hier_Resid_RF": 16.074,
+      "Gain_pct": 22.06,
+      "R2_M4": 0.5815
+    }
+  },
+  "spurious_trend_diagnostic_P3": {
+    "regional_trend_2001_2025_TgC_yr2": {
+      "pooled_space_for_time": -1.0637,
+      "temporal_split_pre2010": -0.2303,
+      "within_site_panel_anomaly": -0.6754,
+      "inflation_ratio_pooled_over_pre2010": 4.62,
+      "inflation_ratio_pooled_over_within": 1.57
+    },
+    "regional_trend_2011_2025_TgC_yr2": {
+      "pooled_space_for_time": -1.134,
+      "temporal_split_pre2010": -0.6308,
+      "within_site_panel_anomaly": -0.7425,
+      "inflation_ratio_11_25_pooled_over_pre2010": 1.8
+    },
+    "permafrost_pixel_fraction_inflation_gt_2x": {
+      "vs_pre2010_temporal_split_pct": 58.26,
+      "vs_within_site_panel_pct": 34.24
+    },
+    "standardized_slopes_between_vs_within": {
+      "tair_k": {
+        "between_site_spatial": 0.816,
+        "within_site_temporal": 0.221
+      },
+      "tsoil_k": {
+        "between_site_spatial": 0.777,
+        "within_site_temporal": -0.011
+      },
+      "swvl1": {
+        "between_site_spatial": 0.278,
+        "within_site_temporal": -0.15
+      },
+      "srad_wm2": {
+        "between_site_spatial": 0.352,
+        "within_site_temporal": 0.338
+      },
+      "vpd_kpa": {
+        "between_site_spatial": -1.53,
+        "within_site_temporal": -0.311
+      },
+      "ndvi": {
+        "between_site_spatial": -2.126,
+        "within_site_temporal": -0.568
+      },
+      "snow_pct": {
+        "between_site_spatial": -1.467,
+        "within_site_temporal": -0.254
+      },
+      "co2_ppm": {
+        "between_site_spatial": -0.948,
+        "within_site_temporal": -0.149
+      },
+      "alt_m": {
+        "between_site_spatial": 0.0,
+        "within_site_temporal": 0.0
+      },
+      "ft_thaw_frac": {
+        "between_site_spatial": 0.114,
+        "within_site_temporal": 0.224
+      },
+      "ft_diurnal_frac": {
+        "between_site_spatial": 0.377,
+        "within_site_temporal": -0.015
+      },
+      "grazing_lhgi": {
+        "between_site_spatial": 0.034,
+        "within_site_temporal": -0.412
+      }
+    }
+  },
+  "extrapolation_and_aoa_Advance3": {
+    "mahalanobis_d95_threshold": 5.3,
+    "aoa_di_threshold_pf_only": 1.171,
+    "aoa_di_threshold_bridged": 0.898,
+    "permafrost_supported_area_fraction_PF_towers_only_pct": 97.81,
+    "permafrost_supported_area_fraction_Bridged_DomainAdapted_pct": 88.0,
+    "wp3_40pct_gate_passed": true,
+    "resolution_tier_shares_in_permafrost_pct": {
+      "5km_high_density_pct": 86.74,
+      "25km_adapted_support_pct": 10.41,
+      "50km_extrapolated_flagged_pct": 2.85
+    },
+    "top_5_weighted_features": [
+      [
+        "lst_day_k",
+        0.1753
+      ],
+      [
+        "tsoil_k",
+        0.1083
+      ],
+      [
+        "tair_k",
+        0.0968
+      ],
+      [
+        "ndvi",
+        0.0908
+      ],
+      [
+        "cti",
+        0.0756
+      ]
+    ]
+  },
+  "hypothesis_evaluation": {
+    "P2_RP_IW_gain_pct": 3.37,
+    "P2_Upgraded_HierResid_gain_extended_pct": 7.18,
+    "P2_Upgraded_HierResid_gain_strict_pct": 11.43,
+    "P2_meets_20pct_threshold": false,
+    "P2_falsified_below_5pct": false,
+    "P3_max_trend_inflation_ratio": 4.62,
+    "P3_meets_2x_threshold": true,
+    "P3_falsified_within_25pct": false,
+    "H3_Method_supported": true
+  }
+}

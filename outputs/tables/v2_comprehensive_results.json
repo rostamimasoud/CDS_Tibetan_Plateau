@@ -1,0 +1,503 @@
+{
+  "v2_raw_modis_footprint_audit": {
+    "modis_footprint_scale_mismatch": {
+      "qtp_total_site_months": 2100,
+      "hires_coverage_counts": {
+        "ndvi": 2100,
+        "lst": 2098,
+        "snow": 1954,
+        "pheno": 1717,
+        "vcf": 2100
+      },
+      "ndvi_250m_vs_5km_corr": 0.8483,
+      "ndvi_250m_minus_5km_mean": -0.0209,
+      "ndvi_250m_minus_5km_rmse": 0.1227,
+      "lst_1km_vs_5km_corr": 0.8998,
+      "lst_1km_minus_5km_mean_K": 1.477,
+      "lst_1km_minus_5km_rmse_K": 4.834,
+      "snow_500m_vs_5km_corr": 0.5461
+    },
+    "cube_v2_extra_size_mb": 90.32,
+    "gdgi_mean_2001_2020_nonzero_pct": 70.68
+  },
+  "part_A_WP2_V2_hires_and_ABCFlux_v2": {
+    "loso_extended_11sites": {
+      "M0_V1_5km": {
+        "RMSE": 20.601,
+        "MAE": 14.764,
+        "R2": 0.3125,
+        "Bias": 0.709,
+        "Gain_vs_M0_V1_pct": 0.0
+      },
+      "M0_V2_HiRes": {
+        "RMSE": 20.839,
+        "MAE": 15.115,
+        "R2": 0.2965,
+        "Bias": 0.245,
+        "Gain_vs_M0_V1_pct": -1.15
+      },
+      "V1_M4_5km_20var_RF": {
+        "RMSE": 19.105,
+        "MAE": 13.949,
+        "R2": 0.4088,
+        "Bias": 1.682,
+        "Gain_vs_M0_V1_pct": 7.26
+      },
+      "V2_M4_HiRes_20var_RF": {
+        "RMSE": 18.23,
+        "MAE": 13.403,
+        "R2": 0.4616,
+        "Bias": 1.975,
+        "Gain_vs_M0_V1_pct": 11.51
+      },
+      "V2_M4_Full_28var_RF": {
+        "RMSE": 17.557,
+        "MAE": 12.786,
+        "R2": 0.5007,
+        "Bias": 1.73,
+        "Gain_vs_M0_V1_pct": 14.77
+      },
+      "V2_M5_Full_28var_GBDT": {
+        "RMSE": 17.14,
+        "MAE": 12.311,
+        "R2": 0.5241,
+        "Bias": -0.825,
+        "Gain_vs_M0_V1_pct": 16.8
+      },
+      "V2_M4_M5_Ensemble": {
+        "RMSE": 17.12,
+        "MAE": 12.316,
+        "R2": 0.5252,
+        "Bias": 0.452,
+        "Gain_vs_M0_V1_pct": 16.9
+      }
+    },
+    "loso_strict_8sites": {
+      "M0_V1_5km": {
+        "RMSE": 21.278,
+        "MAE": 15.653,
+        "R2": 0.285,
+        "Bias": -3.758,
+        "Gain_vs_M0_V1_pct": 0.0
+      },
+      "M0_V2_HiRes": {
+        "RMSE": 21.995,
+        "MAE": 16.238,
+        "R2": 0.236,
+        "Bias": -4.724,
+        "Gain_vs_M0_V1_pct": -3.37
+      },
+      "V1_M4_5km_20var_RF": {
+        "RMSE": 18.889,
+        "MAE": 12.755,
+        "R2": 0.4365,
+        "Bias": -3.38,
+        "Gain_vs_M0_V1_pct": 11.23
+      },
+      "V2_M4_HiRes_20var_RF": {
+        "RMSE": 18.957,
+        "MAE": 13.043,
+        "R2": 0.4325,
+        "Bias": -2.294,
+        "Gain_vs_M0_V1_pct": 10.91
+      },
+      "V2_M4_Full_28var_RF": {
+        "RMSE": 18.784,
+        "MAE": 12.871,
+        "R2": 0.4428,
+        "Bias": -2.232,
+        "Gain_vs_M0_V1_pct": 11.72
+      },
+      "V2_M5_Full_28var_GBDT": {
+        "RMSE": 19.035,
+        "MAE": 13.14,
+        "R2": 0.4278,
+        "Bias": -3.694,
+        "Gain_vs_M0_V1_pct": 10.54
+      },
+      "V2_M4_M5_Ensemble": {
+        "RMSE": 18.748,
+        "MAE": 12.903,
+        "R2": 0.4449,
+        "Bias": -2.963,
+        "Gain_vs_M0_V1_pct": 11.89
+      }
+    },
+    "temporal_block_cv_v2": {
+      "V2_RF_RMSE": 15.102,
+      "V2_RF_R2": 0.6305,
+      "V2_Ensemble_RMSE": 15.065,
+      "V2_Ensemble_R2": 0.6324
+    },
+    "abcflux_v2_expanded_source_sensitivity": {
+      "virkkala_v1_n_obs": 4765,
+      "virkkala_v1_n_sites": 175,
+      "abcflux_v2_all_northern_n_obs": 14839,
+      "abcflux_v2_all_northern_n_sites": 240,
+      "abcflux_v2_ec_only_n_obs": 11723,
+      "abcflux_v2_ec_only_n_sites": 175,
+      "loso_RMSE_stage1_Virkkala_v1": 18.207,
+      "loso_RMSE_stage1_ABCFlux_v2_all": 18.836,
+      "loso_RMSE_stage1_ABCFlux_v2_EC": 17.751,
+      "loso_R2_stage1_ABCFlux_v2_all": 0.4253
+    }
+  },
+  "part_B_WP3_WP4_WP5_V2_full_data": {
+    "vector_mask_audit": {
+      "pf2010_v1_mcd12q1_km2": 1016666.4,
+      "pf2010_v2_vector_RGI7_HydroLAKES_km2": 1005069.0,
+      "pf2010_area_diff_pct": -1.14,
+      "pf2020_v2_vector_km2": 959260.4,
+      "pf_2010_to_2020_loss_pct": -4.56,
+      "sfg2010_v2_vector_km2": 1271225.9,
+      "excluded_lakes_in_pf2010_km2": 4922.5,
+      "excluded_glaciers_in_pf2010_km2": 34705.1
+    },
+    "v2_headline_budget_2001_2025": {
+      "NEE_mean_TgC_yr": -38.07,
+      "GPP_mean_TgC_yr": 332.18,
+      "Reco_mean_TgC_yr": 294.11,
+      "mass_balance_err": 1e-06,
+      "Fire_GFED_TgC_yr": 0.049,
+      "RTS_TgC_yr": 0.0683,
+      "Total_Budget_TgC_yr": -37.95,
+      "Total_SD_TgC_yr": 32.64,
+      "CI90_TgC_yr": [
+        -91.64,
+        15.75
+      ],
+      "P_net_source_pct": 12.25,
+      "areal_mean_NEE_gCm2yr": -37.87
+    },
+    "v2_uncertainty_Eq7_expanded": {
+      "sigma_boot_TgC_yr": 21.31,
+      "sigma_struct_RF_GBDT_TgC_yr": 17.06,
+      "sigma_pred_expanded_TgC_yr": 8.69,
+      "sigma_pred_CRU_LHGIv1_sub": 8.56,
+      "sigma_pred_GDGI_sub": 0.26,
+      "sigma_pred_C3S_FT_sub": 1.49,
+      "sigma_transfer_TgC_yr": 15.66,
+      "sigma_fire_RTS_TgC_yr": 0.14,
+      "variance_shares_pct": {
+        "boot_pct": 42.59,
+        "struct_pct": 27.3,
+        "pred_expanded_pct": 7.09,
+        "transfer_pct": 23.01,
+        "fire_rts_pct": 0.0
+      }
+    },
+    "v2_sensitivity_contrasts_TgC_yr": {
+      "V2_RF_vector_mask": -50.13,
+      "V2_GBDT_vector_mask": -26.01,
+      "V2_on_V1_MCD12Q1_mask": -38.36,
+      "V2_on_pf2020_vector_mask": -35.58,
+      "V2_SFG_vector_mask": -136.8,
+      "V2_Alt_CRU_ERA5Snow_LHGIv1": -46.63,
+      "V2_Alt_GDGI_grazing": -38.33,
+      "V2_Alt_Copernicus_C3S_FT": -39.56,
+      "V2_Counterfactual_ZeroGrazing": -40.57
+    },
+    "v2_seasonal_IAV": {
+      "Oct_Apr_mean_TgC_yr": 15.33,
+      "May_Sep_Shoulder_mean_TgC_yr": 0.24,
+      "Jun_Aug_Summer_mean_TgC_yr": -53.64,
+      "cov_share_Oct_Apr_pct": 0.92,
+      "cov_share_Shoulder_pct": 20.46,
+      "cov_share_Summer_pct": 78.62,
+      "trend_annual_total": {
+        "theil_sen_slope_per_yr": -1.0464,
+        "slope_90ci": [
+          -1.3295,
+          -0.6925
+        ],
+        "mk_tau": -0.5507,
+        "mk_pvalue_prewhitened": 0.0001
+      },
+      "trend_Oct_Apr_NGS": {
+        "theil_sen_slope_per_yr": 0.0745,
+        "slope_90ci": [
+          0.0093,
+          0.1446
+        ],
+        "mk_tau": 0.3551,
+        "mk_pvalue_prewhitened": 0.0149
+      },
+      "trend_Jun_Aug_Summer": {
+        "theil_sen_slope_per_yr": -0.775,
+        "slope_90ci": [
+          -1.1598,
+          -0.5497
+        ],
+        "mk_tau": -0.5,
+        "mk_pvalue_prewhitened": 0.0004
+      }
+    },
+    "v2_phenology_MCD12Q2_audit": {
+      "pf_mean_SOS_doy": 146.8,
+      "pf_mean_EOS_doy": 280.8,
+      "pf_mean_GSL_days": 134.0,
+      "SOS_trend_days_per_decade": -0.92,
+      "SOS_trend_p": 0.0339,
+      "EOS_trend_days_per_decade": 0.63,
+      "EOS_trend_p": 0.087,
+      "GSL_trend_days_per_decade": 1.43,
+      "GSL_trend_p": 0.0,
+      "corr_SOS_vs_May_NEE": 0.573,
+      "corr_EOS_vs_Sep_NEE": -0.664,
+      "corr_GSL_vs_Annual_NEE": -0.575
+    },
+    "v2_burned_area_MCD64A1_audit": {
+      "pf_mean_burned_area_km2_yr": 3.93,
+      "pf_max_burned_area_km2_yr": 21.02,
+      "pf_burned_fraction_pct_yr": 0.0004,
+      "sfg_mean_burned_area_km2_yr": 100.21,
+      "sfg_burned_fraction_pct_yr": 0.0079
+    },
+    "v2_grazing_GDGI_and_species_audit": {
+      "spatial_spearman_GDGI_vs_LHGIv3_in_pf": 0.634,
+      "spatial_pearson_GDGI_vs_LHGIv3_in_pf": 0.579,
+      "pf_mean_cattle_yak_density": 0.038,
+      "pf_mean_sheep_goat_density": 0.082,
+      "pf_mean_yak_cattle_share_pct": 31.4,
+      "nee_yak_dominated_pf_gCm2yr": -38.03,
+      "nee_sheep_goat_dominated_pf_gCm2yr": -35.96,
+      "budget_LHGIv3_TgC_yr": -38.07,
+      "budget_GDGI_calibrated_TgC_yr": -38.33,
+      "budget_zero_grazing_TgC_yr": -40.57
+    },
+    "v2_dual_FT_HiDFA_vs_C3S_audit": {
+      "monthly_corr_HiDFA_vs_C3S_2001_2025": 0.7846,
+      "annual_thaw_days_HiDFA_mean": 203.5,
+      "annual_thaw_days_C3S_mean": 58.0,
+      "annual_thaw_days_corr_HiDFA_vs_C3S": 0.221,
+      "HiDFA_thaw_days_trend_per_decade": -1.65,
+      "C3S_thaw_days_trend_per_decade": 0.22,
+      "budget_HiDFA_TgC_yr": -38.07,
+      "budget_C3S_FT_TgC_yr": -39.56,
+      "budget_diff_C3S_minus_HiDFA_TgC_yr": -1.49
+    },
+    "wp5_v2_observation_priority": {
+      "top_decile_overlap_RF_vs_GBDT_pct": 96.8,
+      "full_grid_spearman_corr": 0.999,
+      "top5_proposed_towers_v2": [
+        {
+          "rank": 1,
+          "lat": 34.875,
+          "lon": 82.625,
+          "dist_pf_km": 595.9,
+          "marg_var_red_pct": 43.68,
+          "cum_var_red_pct": 43.68
+        },
+        {
+          "rank": 2,
+          "lat": 36.875,
+          "lon": 87.125,
+          "dist_pf_km": 434.3,
+          "marg_var_red_pct": 14.02,
+          "cum_var_red_pct": 57.7
+        },
+        {
+          "rank": 3,
+          "lat": 33.125,
+          "lon": 95.375,
+          "dist_pf_km": 248.8,
+          "marg_var_red_pct": 8.08,
+          "cum_var_red_pct": 65.78
+        },
+        {
+          "rank": 4,
+          "lat": 35.125,
+          "lon": 90.125,
+          "dist_pf_km": 180.1,
+          "marg_var_red_pct": 4.62,
+          "cum_var_red_pct": 70.4
+        },
+        {
+          "rank": 5,
+          "lat": 34.375,
+          "lon": 80.125,
+          "dist_pf_km": 810.1,
+          "marg_var_red_pct": 4.04,
+          "cum_var_red_pct": 74.44
+        }
+      ]
+    }
+  },
+  "part_C_Validation_Stream7_Liu2025_v4_5models": {
+    "years": "2002-2022",
+    "per_algorithm_mean_TgC_yr_vector_mask": {
+      "RS+ERA5_RF": -25.29,
+      "RS+ERA5_XGB": -36.15,
+      "RS+ERA5_GB": -35.96,
+      "RS+ERA5_ET": -24.75,
+      "RS+ERA5_MLP": -25.04,
+      "RS_RF": -18.93
+    },
+    "per_algorithm_IAV_sd_TgC_yr": {
+      "RS+ERA5_RF": 5.81,
+      "RS+ERA5_XGB": 4.53,
+      "RS+ERA5_GB": 4.58,
+      "RS+ERA5_ET": 5.46,
+      "RS+ERA5_MLP": 9.19,
+      "RS_RF": 3.29
+    },
+    "five_algorithm_ensemble_mean_TgC_yr": -29.44,
+    "five_algorithm_structural_sd_TgC_yr": 6.04,
+    "five_algorithm_range_TgC_yr": [
+      -36.15,
+      -24.75
+    ],
+    "five_algorithm_v1_mask_mean_TgC_yr": -29.52,
+    "ensemble_trend_2002_2022": {
+      "theil_sen_slope_per_yr": -0.486,
+      "slope_90ci": [
+        -0.8583,
+        -0.2553
+      ],
+      "mk_tau": -0.4211,
+      "mk_pvalue_prewhitened": 0.0091
+    },
+    "iav_corr_with_our_V2_budget": 0.679
+  },
+  "part_D_Experimental_Warming_and_Ground_Audits": {
+    "experimental_warming_and_chamber_P3_corroboration": {
+      "Wei_2021_S3_16_experiments": {
+        "n_experiment_site_codes": 31,
+        "n_warmed_treatment_pairs": 23,
+        "mean_warming_dT_C": 1.94,
+        "median_RRNEP": 1.043,
+        "mean_RRNEP": 1.099,
+        "pct_treatments_weakening_sink_or_toward_source": 43.5,
+        "median_dNEE_gCm2mo_per_degC": -2.5,
+        "mean_dNEE_gCm2mo_per_degC": -62.55
+      },
+      "Chen_85_warming_meta": {
+        "n_ER_pairs_umol": 73,
+        "median_ER_change_pct_per_degC": 2.88,
+        "mean_ER_change_pct_per_degC": 7.18,
+        "median_dER_gCm2mo_per_degC": 2.97,
+        "n_NEE_pairs_umol": 66,
+        "detected_sign_convention": "NEE_atmospheric",
+        "median_dNEE_gCm2mo_per_degC": 3.75,
+        "pct_NEE_pairs_toward_source_under_warming": 57.6
+      },
+      "TundraFlux_4_QTP_sites_OTC_vs_CTL_ER_pct": {
+        "CHI_1": -16.4,
+        "CHI_2": 57.5,
+        "CHI_3": 35.2,
+        "CHI_4": 14.6
+      },
+      "TundraFlux_4_site_mean_ER_warming_pct": 22.7,
+      "Ji_Chen_Haibei_w_vs_cw_ER_pct": 8.3,
+      "Zong_Damxung_568obs_ER_umol_by_warming": {
+        "NW": 3.78,
+        "WW": 2.82,
+        "YW": 3.14
+      }
+    },
+    "noaa_gsod_snow_depth_audit": {
+      "n_daily_snow_obs": 675,
+      "n_stations": 4,
+      "n_station_months": 120,
+      "in_situ_mean_snow_depth_cm": 1.58,
+      "era5_snow_pct_mean_during_snow_months": 34.2,
+      "mod10cm_snow_pct_mean_during_snow_months": 5.6,
+      "era5_minus_modis_snow_bias_pct": 28.7,
+      "corr_snow_days_vs_MOD10CM": 0.282,
+      "corr_snow_days_vs_ERA5": 0.253
+    },
+    "permafrost_thermal_and_era5_forcing_audit": {
+      "active_layer_10cm_vs_ERA5_stl1": {
+        "n_stations": 12,
+        "n_station_months": 1182,
+        "pearson_r": 0.9131,
+        "RMSE_degC": 3.28,
+        "mean_bias_ERA5_minus_obs_degC": -1.35,
+        "winter_Oct_Apr_bias_ERA5_minus_obs_degC": -1.99,
+        "summer_Jun_Aug_bias_ERA5_minus_obs_degC": 0.05
+      },
+      "deep_boreholes_2002_2018": {
+        "n_auto_boreholes_10m_ge5yr": 14,
+        "median_10m_warming_C_per_decade": 0.185,
+        "mean_10m_warming_C_per_decade": 0.234,
+        "pct_10m_boreholes_warming": 71.4,
+        "median_20m_warming_C_per_decade": 0.083,
+        "n_tgl_xdt_records": 65
+      }
+    },
+    "abrupt_thaw_RTS_independent_audit": {
+      "Jiang_2024_patch_fluxes": {
+        "Control": {
+          "n": 72,
+          "NEE_gC_m2_d": -0.608,
+          "GPP_gC_m2_d": 2.111,
+          "ER_gC_m2_d": 1.503
+        },
+        "Disturbed ground": {
+          "n": 36,
+          "NEE_gC_m2_d": -0.431,
+          "GPP_gC_m2_d": 2.07,
+          "ER_gC_m2_d": 1.64
+        },
+        "Exposed": {
+          "n": 58,
+          "NEE_gC_m2_d": 0.395,
+          "GPP_gC_m2_d": 0.379,
+          "ER_gC_m2_d": 0.773
+        },
+        "Vegetated raft": {
+          "n": 56,
+          "NEE_gC_m2_d": -0.641,
+          "GPP_gC_m2_d": 2.041,
+          "ER_gC_m2_d": 1.4
+        }
+      },
+      "Jiang_Exposed_minus_Control_dNEE_gC_m2_d": 1.003,
+      "Jia_2026_Fig1e_top30cm_SOCC": {
+        "Collapsed": 3.98,
+        "Control": 4.54
+      },
+      "Jia_2026_Fig1g_Reco": {
+        "Collapsed": 7.02,
+        "Control": 7.29
+      },
+      "Jia_2026_Fig4c_active_RTS_2017_to_2022": {
+        "2017_value": 3.079,
+        "2022_value": 7.081,
+        "relative_increase_2017_to_2022_pct": 130.0,
+        "annual_series": [
+          {
+            "year": 2017,
+            "Active RTSs": 3.0787185900640677,
+            "RTS susceptibility": 4.104667135340823
+          },
+          {
+            "year": 2018,
+            "Active RTSs": 5.736077207462133,
+            "RTS susceptibility": 5.193426369600276
+          },
+          {
+            "year": 2019,
+            "Active RTSs": 5.911474636536528,
+            "RTS susceptibility": 5.211175744488239
+          },
+          {
+            "year": 2020,
+            "Active RTSs": 5.941779157814837,
+            "RTS susceptibility": 5.655037542217027
+          },
+          {
+            "year": 2021,
+            "Active RTSs": 6.944874819235347,
+            "RTS susceptibility": 7.244979430661738
+          },
+          {
+            "year": 2022,
+            "Active RTSs": 7.081159651368408,
+            "RTS susceptibility": 7.940998188225545
+          }
+        ]
+      }
+    }
+  }
+}

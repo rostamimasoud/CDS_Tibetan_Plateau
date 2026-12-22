@@ -1,0 +1,873 @@
+{
+  "runtime_sec": 397.8,
+  "part1_all_15_streams_east_west": [
+    {
+      "product": "Primary_E0_Anchored",
+      "independence_class": "Primary_Study",
+      "period": "2001-2025",
+      "west_mean_gCm2yr": 1.8,
+      "west_budget_TgC_yr": 1.31,
+      "east_mean_gCm2yr": -79.25,
+      "east_budget_TgC_yr": -22.03,
+      "total_budget_TgC_yr": -20.72,
+      "west_minus_east_gCm2yr": 81.04,
+      "east_share_of_total_sink_pct": 106.3,
+      "east_to_west_sink_intensity_ratio": null,
+      "years_west_gt_east": null
+    },
+    {
+      "product": "RF_Only_46",
+      "independence_class": "Study_Variant",
+      "period": "2001-2025",
+      "west_mean_gCm2yr": -16.2,
+      "west_budget_TgC_yr": -11.78,
+      "east_mean_gCm2yr": -74.45,
+      "east_budget_TgC_yr": -20.7,
+      "total_budget_TgC_yr": -32.48,
+      "west_minus_east_gCm2yr": 58.26,
+      "east_share_of_total_sink_pct": 63.7,
+      "east_to_west_sink_intensity_ratio": null,
+      "years_west_gt_east": null
+    },
+    {
+      "product": "GBDT_Only_46",
+      "independence_class": "Study_Variant",
+      "period": "2001-2025",
+      "west_mean_gCm2yr": 17.01,
+      "west_budget_TgC_yr": 12.37,
+      "east_mean_gCm2yr": -82.52,
+      "east_budget_TgC_yr": -22.94,
+      "total_budget_TgC_yr": -10.57,
+      "west_minus_east_gCm2yr": 99.53,
+      "east_share_of_total_sink_pct": 217.0,
+      "east_to_west_sink_intensity_ratio": null,
+      "years_west_gt_east": null
+    },
+    {
+      "product": "Clean35_ExclWang2026",
+      "independence_class": "Study_Variant",
+      "period": "2001-2025",
+      "west_mean_gCm2yr": -12.61,
+      "west_budget_TgC_yr": -9.17,
+      "east_mean_gCm2yr": -88.71,
+      "east_budget_TgC_yr": -24.66,
+      "total_budget_TgC_yr": -33.83,
+      "west_minus_east_gCm2yr": 76.1,
+      "east_share_of_total_sink_pct": 72.9,
+      "east_to_west_sink_intensity_ratio": null,
+      "years_west_gt_east": null
+    },
+    {
+      "product": "Naive_PanArctic_M0",
+      "independence_class": "Naive_Arctic_Control",
+      "period": "2001-2025",
+      "west_mean_gCm2yr": -56.34,
+      "west_budget_TgC_yr": -40.97,
+      "east_mean_gCm2yr": -56.51,
+      "east_budget_TgC_yr": -15.71,
+      "total_budget_TgC_yr": -56.68,
+      "west_minus_east_gCm2yr": 0.17,
+      "east_share_of_total_sink_pct": 27.7,
+      "east_to_west_sink_intensity_ratio": null,
+      "years_west_gt_east": null
+    },
+    {
+      "product": "Coarse_5km_V1",
+      "independence_class": "Study_Baseline",
+      "period": "2001-2025",
+      "west_mean_gCm2yr": -38.69,
+      "west_budget_TgC_yr": -28.13,
+      "east_mean_gCm2yr": -94.26,
+      "east_budget_TgC_yr": -26.2,
+      "total_budget_TgC_yr": -54.33,
+      "west_minus_east_gCm2yr": 55.57,
+      "east_share_of_total_sink_pct": 48.2,
+      "east_to_west_sink_intensity_ratio": null,
+      "years_west_gt_east": null
+    },
+    {
+      "product": "Liu2025_5Alg_Ensemble",
+      "independence_class": "SharedTower_Upscaler",
+      "period": "2002-2022",
+      "west_mean_gCm2yr": -16.41,
+      "west_budget_TgC_yr": -9.86,
+      "east_mean_gCm2yr": -72.39,
+      "east_budget_TgC_yr": -19.59,
+      "total_budget_TgC_yr": -29.45,
+      "west_minus_east_gCm2yr": 55.98,
+      "east_share_of_total_sink_pct": 66.5,
+      "east_to_west_sink_intensity_ratio": null,
+      "years_west_gt_east": null
+    },
+    {
+      "product": "TPG_NEE_v1",
+      "independence_class": "SharedTower_Upscaler",
+      "period": "2001-2023",
+      "west_mean_gCm2yr": 23.13,
+      "west_budget_TgC_yr": 13.07,
+      "east_mean_gCm2yr": -60.6,
+      "east_budget_TgC_yr": -15.37,
+      "total_budget_TgC_yr": -2.3,
+      "west_minus_east_gCm2yr": 83.73,
+      "east_share_of_total_sink_pct": 666.8,
+      "east_to_west_sink_intensity_ratio": null,
+      "years_west_gt_east": null
+    },
+    {
+      "product": "FLUXCOM_X",
+      "independence_class": "Global_Upscaler",
+      "period": "2001-2021",
+      "west_mean_gCm2yr": -2.81,
+      "west_budget_TgC_yr": -2.03,
+      "east_mean_gCm2yr": -117.29,
+      "east_budget_TgC_yr": -32.6,
+      "total_budget_TgC_yr": -34.63,
+      "west_minus_east_gCm2yr": 114.47,
+      "east_share_of_total_sink_pct": 94.1,
+      "east_to_west_sink_intensity_ratio": null,
+      "years_west_gt_east": null
+    },
+    {
+      "product": "QTP_Grassland_negNEP",
+      "independence_class": "SharedTower_Upscaler",
+      "period": "2001-2021",
+      "west_mean_gCm2yr": 60.78,
+      "west_budget_TgC_yr": 35.61,
+      "east_mean_gCm2yr": 14.76,
+      "east_budget_TgC_yr": 3.39,
+      "total_budget_TgC_yr": 39.0,
+      "west_minus_east_gCm2yr": 46.03,
+      "east_share_of_total_sink_pct": null,
+      "east_to_west_sink_intensity_ratio": null,
+      "years_west_gt_east": null
+    },
+    {
+      "product": "CAMS_v25r1_Inversion",
+      "independence_class": "Independent_Inversion",
+      "period": "2001-2025",
+      "west_mean_gCm2yr": -0.46,
+      "west_budget_TgC_yr": -0.32,
+      "east_mean_gCm2yr": -8.04,
+      "east_budget_TgC_yr": -2.03,
+      "total_budget_TgC_yr": -2.35,
+      "west_minus_east_gCm2yr": 7.58,
+      "east_share_of_total_sink_pct": 86.2,
+      "east_to_west_sink_intensity_ratio": 17.49,
+      "years_west_gt_east": "24/25"
+    },
+    {
+      "product": "GCAS2021_Inversion",
+      "independence_class": "Independent_Inversion",
+      "period": "2010-2019",
+      "west_mean_gCm2yr": -2.33,
+      "west_budget_TgC_yr": -1.64,
+      "east_mean_gCm2yr": -17.9,
+      "east_budget_TgC_yr": -4.51,
+      "total_budget_TgC_yr": -6.15,
+      "west_minus_east_gCm2yr": 15.58,
+      "east_share_of_total_sink_pct": 73.4,
+      "east_to_west_sink_intensity_ratio": 7.7,
+      "years_west_gt_east": "9/10"
+    },
+    {
+      "product": "CMIP6_CNRM-ESM2-1",
+      "independence_class": "Independent_ESM",
+      "period": "2001-2025",
+      "west_mean_gCm2yr": -15.8,
+      "west_budget_TgC_yr": -10.78,
+      "east_mean_gCm2yr": -32.37,
+      "east_budget_TgC_yr": -7.92,
+      "total_budget_TgC_yr": -18.7,
+      "west_minus_east_gCm2yr": 16.56,
+      "east_share_of_total_sink_pct": 42.3,
+      "east_to_west_sink_intensity_ratio": 2.05,
+      "years_west_gt_east": "25/25"
+    },
+    {
+      "product": "CMIP6_CanESM5",
+      "independence_class": "Independent_ESM",
+      "period": "2001-2025",
+      "west_mean_gCm2yr": -4.79,
+      "west_budget_TgC_yr": -3.32,
+      "east_mean_gCm2yr": -8.8,
+      "east_budget_TgC_yr": -2.16,
+      "total_budget_TgC_yr": -5.48,
+      "west_minus_east_gCm2yr": 4.01,
+      "east_share_of_total_sink_pct": 39.4,
+      "east_to_west_sink_intensity_ratio": 1.84,
+      "years_west_gt_east": "18/25"
+    },
+    {
+      "product": "CMIP6_IPSL-CM6A-LR",
+      "independence_class": "Independent_ESM",
+      "period": "2001-2025",
+      "west_mean_gCm2yr": 0.12,
+      "west_budget_TgC_yr": 0.08,
+      "east_mean_gCm2yr": -0.61,
+      "east_budget_TgC_yr": -0.14,
+      "total_budget_TgC_yr": -0.06,
+      "west_minus_east_gCm2yr": 0.73,
+      "east_share_of_total_sink_pct": 228.4,
+      "east_to_west_sink_intensity_ratio": null,
+      "years_west_gt_east": "16/25"
+    }
+  ],
+  "part2_biophysical_mechanism_5000m_and_52site_Rs": {
+    "biophysical_contrast_west_vs_east": {
+      "Elevation_m": {
+        "west_lt94E": 5070.33,
+        "east_ge94E": 4559.79,
+        "west_minus_east": 510.54,
+        "pct_change_east_to_west": 11.2
+      },
+      "MAT_C": {
+        "west_lt94E": -7.158,
+        "east_ge94E": -5.099,
+        "west_minus_east": -2.058,
+        "pct_change_east_to_west": -40.4
+      },
+      "MAP_mm_yr": {
+        "west_lt94E": 519.985,
+        "east_ge94E": 862.698,
+        "west_minus_east": -342.713,
+        "pct_change_east_to_west": -39.7
+      },
+      "SWVL1_m3_m3": {
+        "west_lt94E": 0.262,
+        "east_ge94E": 0.381,
+        "west_minus_east": -0.118,
+        "pct_change_east_to_west": -31.1
+      },
+      "VPD_kPa": {
+        "west_lt94E": 0.162,
+        "east_ge94E": 0.211,
+        "west_minus_east": -0.049,
+        "pct_change_east_to_west": -23.1
+      },
+      "Srad_W_m2": {
+        "west_lt94E": 211.373,
+        "east_ge94E": 195.234,
+        "west_minus_east": 16.14,
+        "pct_change_east_to_west": 8.3
+      },
+      "NDVI_annual": {
+        "west_lt94E": 0.104,
+        "east_ge94E": 0.222,
+        "west_minus_east": -0.118,
+        "pct_change_east_to_west": -53.1
+      },
+      "NDVI_JulAug_peak": {
+        "west_lt94E": 0.169,
+        "east_ge94E": 0.437,
+        "west_minus_east": -0.268,
+        "pct_change_east_to_west": -61.4
+      },
+      "Bare_ground_pct": {
+        "west_lt94E": 62.99,
+        "east_ge94E": 46.473,
+        "west_minus_east": 16.517,
+        "pct_change_east_to_west": 35.5
+      },
+      "SOC_0_2m_t_ha": {
+        "west_lt94E": 263.904,
+        "east_ge94E": 398.503,
+        "west_minus_east": -134.599,
+        "pct_change_east_to_west": -33.8
+      },
+      "Diurnal_FT_frac": {
+        "west_lt94E": 0.295,
+        "east_ge94E": 0.234,
+        "west_minus_east": 0.06,
+        "pct_change_east_to_west": 25.7
+      },
+      "GSL_days": {
+        "west_lt94E": 130.557,
+        "east_ge94E": 143.141,
+        "west_minus_east": -12.584,
+        "pct_change_east_to_west": -8.8
+      },
+      "Grazing_LHGI": {
+        "west_lt94E": 0.181,
+        "east_ge94E": 0.786,
+        "west_minus_east": -0.605,
+        "pct_change_east_to_west": -77.0
+      }
+    },
+    "altitudinal_and_ecohydrological_profiles": [
+      {
+        "axis": "Elevation_m",
+        "bin_lo": 3000,
+        "bin_hi": 4200,
+        "area_1e3_km2": 48.3,
+        "pf_area_share_pct": 4.8,
+        "mean_NEE_gCm2yr": -101.87,
+        "budget_TgC_yr": -4.92,
+        "pct_emitting_pixels": 6.0
+      },
+      {
+        "axis": "Elevation_m",
+        "bin_lo": 4200,
+        "bin_hi": 4500,
+        "area_1e3_km2": 94.4,
+        "pf_area_share_pct": 9.4,
+        "mean_NEE_gCm2yr": -76.97,
+        "budget_TgC_yr": -7.27,
+        "pct_emitting_pixels": 13.4
+      },
+      {
+        "axis": "Elevation_m",
+        "bin_lo": 4500,
+        "bin_hi": 4800,
+        "area_1e3_km2": 182.0,
+        "pf_area_share_pct": 18.1,
+        "mean_NEE_gCm2yr": -65.33,
+        "budget_TgC_yr": -11.89,
+        "pct_emitting_pixels": 15.6
+      },
+      {
+        "axis": "Elevation_m",
+        "bin_lo": 4800,
+        "bin_hi": 5000,
+        "area_1e3_km2": 212.7,
+        "pf_area_share_pct": 21.2,
+        "mean_NEE_gCm2yr": -14.99,
+        "budget_TgC_yr": -3.19,
+        "pct_emitting_pixels": 43.0
+      },
+      {
+        "axis": "Elevation_m",
+        "bin_lo": 5000,
+        "bin_hi": 5200,
+        "area_1e3_km2": 229.4,
+        "pf_area_share_pct": 22.8,
+        "mean_NEE_gCm2yr": 13.35,
+        "budget_TgC_yr": 3.06,
+        "pct_emitting_pixels": 62.4
+      },
+      {
+        "axis": "Elevation_m",
+        "bin_lo": 5200,
+        "bin_hi": 6500,
+        "area_1e3_km2": 238.1,
+        "pf_area_share_pct": 23.7,
+        "mean_NEE_gCm2yr": 14.69,
+        "budget_TgC_yr": 3.5,
+        "pct_emitting_pixels": 65.3
+      },
+      {
+        "axis": "Elevation_3tier",
+        "bin_lo": 3000,
+        "bin_hi": 4800,
+        "area_1e3_km2": 324.8,
+        "pf_area_share_pct": 32.3,
+        "mean_NEE_gCm2yr": -74.15,
+        "budget_TgC_yr": -24.08,
+        "pct_emitting_pixels": 13.5
+      },
+      {
+        "axis": "Elevation_3tier",
+        "bin_lo": 4800,
+        "bin_hi": 5000,
+        "area_1e3_km2": 212.7,
+        "pf_area_share_pct": 21.2,
+        "mean_NEE_gCm2yr": -14.99,
+        "budget_TgC_yr": -3.19,
+        "pct_emitting_pixels": 43.0
+      },
+      {
+        "axis": "Elevation_3tier",
+        "bin_lo": 5000,
+        "bin_hi": 6500,
+        "area_1e3_km2": 467.5,
+        "pf_area_share_pct": 46.5,
+        "mean_NEE_gCm2yr": 14.03,
+        "budget_TgC_yr": 6.56,
+        "pct_emitting_pixels": 63.9
+      },
+      {
+        "axis": "NDVI_annual",
+        "bin_lo": 0.0,
+        "bin_hi": 0.08,
+        "area_1e3_km2": 281.5,
+        "pf_area_share_pct": 28.0,
+        "mean_NEE_gCm2yr": 0.43,
+        "budget_TgC_yr": 0.12,
+        "pct_emitting_pixels": 53.7
+      },
+      {
+        "axis": "NDVI_annual",
+        "bin_lo": 0.08,
+        "bin_hi": 0.12,
+        "area_1e3_km2": 262.3,
+        "pf_area_share_pct": 26.1,
+        "mean_NEE_gCm2yr": 8.71,
+        "budget_TgC_yr": 2.28,
+        "pct_emitting_pixels": 60.6
+      },
+      {
+        "axis": "NDVI_annual",
+        "bin_lo": 0.12,
+        "bin_hi": 0.16,
+        "area_1e3_km2": 149.5,
+        "pf_area_share_pct": 14.9,
+        "mean_NEE_gCm2yr": -0.84,
+        "budget_TgC_yr": -0.13,
+        "pct_emitting_pixels": 53.6
+      },
+      {
+        "axis": "NDVI_annual",
+        "bin_lo": 0.16,
+        "bin_hi": 0.2,
+        "area_1e3_km2": 78.2,
+        "pf_area_share_pct": 7.8,
+        "mean_NEE_gCm2yr": -27.19,
+        "budget_TgC_yr": -2.13,
+        "pct_emitting_pixels": 34.6
+      },
+      {
+        "axis": "NDVI_annual",
+        "bin_lo": 0.2,
+        "bin_hi": 0.25,
+        "area_1e3_km2": 84.6,
+        "pf_area_share_pct": 8.4,
+        "mean_NEE_gCm2yr": -64.17,
+        "budget_TgC_yr": -5.43,
+        "pct_emitting_pixels": 12.3
+      },
+      {
+        "axis": "NDVI_annual",
+        "bin_lo": 0.25,
+        "bin_hi": 0.35,
+        "area_1e3_km2": 113.5,
+        "pf_area_share_pct": 11.3,
+        "mean_NEE_gCm2yr": -109.43,
+        "budget_TgC_yr": -12.42,
+        "pct_emitting_pixels": 0.9
+      },
+      {
+        "axis": "NDVI_annual",
+        "bin_lo": 0.35,
+        "bin_hi": 0.8,
+        "area_1e3_km2": 22.5,
+        "pf_area_share_pct": 2.2,
+        "mean_NEE_gCm2yr": -126.07,
+        "budget_TgC_yr": -2.84,
+        "pct_emitting_pixels": 0.0
+      },
+      {
+        "axis": "SWVL1_m3_m3",
+        "bin_lo": 0.0,
+        "bin_hi": 0.15,
+        "area_1e3_km2": 122.8,
+        "pf_area_share_pct": 12.2,
+        "mean_NEE_gCm2yr": -8.53,
+        "budget_TgC_yr": -1.05,
+        "pct_emitting_pixels": 50.7
+      },
+      {
+        "axis": "SWVL1_m3_m3",
+        "bin_lo": 0.15,
+        "bin_hi": 0.2,
+        "area_1e3_km2": 112.6,
+        "pf_area_share_pct": 11.2,
+        "mean_NEE_gCm2yr": 4.94,
+        "budget_TgC_yr": 0.56,
+        "pct_emitting_pixels": 61.8
+      },
+      {
+        "axis": "SWVL1_m3_m3",
+        "bin_lo": 0.2,
+        "bin_hi": 0.25,
+        "area_1e3_km2": 119.8,
+        "pf_area_share_pct": 11.9,
+        "mean_NEE_gCm2yr": 3.47,
+        "budget_TgC_yr": 0.42,
+        "pct_emitting_pixels": 59.3
+      },
+      {
+        "axis": "SWVL1_m3_m3",
+        "bin_lo": 0.25,
+        "bin_hi": 0.3,
+        "area_1e3_km2": 125.4,
+        "pf_area_share_pct": 12.5,
+        "mean_NEE_gCm2yr": 1.33,
+        "budget_TgC_yr": 0.17,
+        "pct_emitting_pixels": 56.3
+      },
+      {
+        "axis": "SWVL1_m3_m3",
+        "bin_lo": 0.3,
+        "bin_hi": 0.35,
+        "area_1e3_km2": 155.8,
+        "pf_area_share_pct": 15.5,
+        "mean_NEE_gCm2yr": -9.83,
+        "budget_TgC_yr": -1.53,
+        "pct_emitting_pixels": 45.4
+      },
+      {
+        "axis": "SWVL1_m3_m3",
+        "bin_lo": 0.35,
+        "bin_hi": 0.6,
+        "area_1e3_km2": 351.4,
+        "pf_area_share_pct": 35.0,
+        "mean_NEE_gCm2yr": -50.52,
+        "budget_TgC_yr": -17.75,
+        "pct_emitting_pixels": 25.3
+      },
+      {
+        "axis": "MAP_mm_yr",
+        "bin_lo": 0,
+        "bin_hi": 250,
+        "area_1e3_km2": 14.8,
+        "pf_area_share_pct": 1.5,
+        "mean_NEE_gCm2yr": -9.2,
+        "budget_TgC_yr": -0.14,
+        "pct_emitting_pixels": 49.2
+      },
+      {
+        "axis": "MAP_mm_yr",
+        "bin_lo": 250,
+        "bin_hi": 350,
+        "area_1e3_km2": 81.9,
+        "pf_area_share_pct": 8.2,
+        "mean_NEE_gCm2yr": -4.44,
+        "budget_TgC_yr": -0.36,
+        "pct_emitting_pixels": 53.4
+      },
+      {
+        "axis": "MAP_mm_yr",
+        "bin_lo": 350,
+        "bin_hi": 450,
+        "area_1e3_km2": 229.3,
+        "pf_area_share_pct": 22.8,
+        "mean_NEE_gCm2yr": 5.16,
+        "budget_TgC_yr": 1.18,
+        "pct_emitting_pixels": 60.3
+      },
+      {
+        "axis": "MAP_mm_yr",
+        "bin_lo": 450,
+        "bin_hi": 550,
+        "area_1e3_km2": 250.0,
+        "pf_area_share_pct": 24.9,
+        "mean_NEE_gCm2yr": -4.75,
+        "budget_TgC_yr": -1.19,
+        "pct_emitting_pixels": 52.2
+      },
+      {
+        "axis": "MAP_mm_yr",
+        "bin_lo": 550,
+        "bin_hi": 700,
+        "area_1e3_km2": 172.3,
+        "pf_area_share_pct": 17.1,
+        "mean_NEE_gCm2yr": -31.23,
+        "budget_TgC_yr": -5.38,
+        "pct_emitting_pixels": 37.9
+      },
+      {
+        "axis": "MAP_mm_yr",
+        "bin_lo": 700,
+        "bin_hi": 1500,
+        "area_1e3_km2": 234.1,
+        "pf_area_share_pct": 23.3,
+        "mean_NEE_gCm2yr": -57.52,
+        "budget_TgC_yr": -13.47,
+        "pct_emitting_pixels": 20.2
+      }
+    ],
+    "tower_elevation_and_longitude_census": {
+      "n_pf_towers_total": 11,
+      "n_pf_towers_west_lt94E": 5,
+      "n_pf_towers_west_lt88p8E": 0,
+      "n_pf_towers_elev_ge5000m_dem": 2,
+      "towers": [
+        {
+          "site_id": "QTP_BLH_Yun",
+          "lat": 34.151667,
+          "lon": 92.049167,
+          "n_mo": 116,
+          "mean_mo_nee": 1.0921948206189005,
+          "elev_m_dem": 4732.0
+        },
+        {
+          "site_id": "QTP_CN-Dsh",
+          "lat": 38.83992,
+          "lon": 98.9406,
+          "n_mo": 125,
+          "mean_mo_nee": -22.759304537925022,
+          "elev_m_dem": 4415.0
+        },
+        {
+          "site_id": "QTP_CN-Jng",
+          "lat": 37.83869,
+          "lon": 101.1145,
+          "n_mo": 70,
+          "mean_mo_nee": -7.926471479337194,
+          "elev_m_dem": 3720.0
+        },
+        {
+          "site_id": "QTP_CN-You",
+          "lat": 38.01419,
+          "lon": 100.24206,
+          "n_mo": 118,
+          "mean_mo_nee": -11.237595075771683,
+          "elev_m_dem": 3730.0
+        },
+        {
+          "site_id": "QTP_LIU_MD",
+          "lat": 34.6481,
+          "lon": 97.3277,
+          "n_mo": 5,
+          "mean_mo_nee": -33.0826,
+          "elev_m_dem": 4467.0
+        },
+        {
+          "site_id": "QTP_LIU_SL",
+          "lat": 38.4167,
+          "lon": 98.3167,
+          "n_mo": 36,
+          "mean_mo_nee": -3.6390277777777778,
+          "elev_m_dem": 3973.0
+        },
+        {
+          "site_id": "QTP_LIU_TGL",
+          "lat": 33.072,
+          "lon": 91.9388,
+          "n_mo": 60,
+          "mean_mo_nee": 4.9282974327227995,
+          "elev_m_dem": 5011.0
+        },
+        {
+          "site_id": "QTP_LIU_TGLW",
+          "lat": 33.11,
+          "lon": 92.013,
+          "n_mo": 16,
+          "mean_mo_nee": -6.2289383740797675,
+          "elev_m_dem": 5491.0
+        },
+        {
+          "site_id": "QTP_LIU_TTL",
+          "lat": 34.00750861,
+          "lon": 91.55467272,
+          "n_mo": 12,
+          "mean_mo_nee": -5.62518923045726,
+          "elev_m_dem": 4825.0
+        },
+        {
+          "site_id": "QTP_LIU_XYH",
+          "lat": 37.561,
+          "lon": 101.855,
+          "n_mo": 16,
+          "mean_mo_nee": -20.728983267067505,
+          "elev_m_dem": 3786.0
+        },
+        {
+          "site_id": "QTP_W15_Shuanghu",
+          "lat": 33.22,
+          "lon": 88.83,
+          "n_mo": 26,
+          "mean_mo_nee": 2.19856106459978,
+          "elev_m_dem": 4953.0
+        }
+      ]
+    },
+    "independent_52site_soil_respiration_validation": {
+      "n_total_permafrost_sites": 52,
+      "n_west_lt94E": 16,
+      "n_east_ge94E": 36,
+      "west_MAP_mm": 330.9,
+      "east_MAP_mm": 507.5,
+      "west_SOCD": 6.01,
+      "east_SOCD": 9.41,
+      "west_NPP_mean": 133.6,
+      "west_NPP_median": 121.9,
+      "east_NPP_mean": 418.5,
+      "east_NPP_median": 427.4,
+      "NPP_drop_east_to_west_pct": 68.1,
+      "NPP_MWU_p": 1.719e-08,
+      "west_Annual_Rs_mean": 247.2,
+      "west_Annual_Rs_median": 233.4,
+      "east_Annual_Rs_mean": 536.9,
+      "east_Annual_Rs_median": 497.9,
+      "Rs_drop_east_to_west_pct": 54.0,
+      "Rs_MWU_p": 7.55e-07,
+      "west_Rs_over_NPP_valid_n": 14,
+      "west_Rs_over_NPP_median": 1.79,
+      "west_Rs_over_NPP_mean": 2.2,
+      "east_Rs_over_NPP_valid_n": 36,
+      "east_Rs_over_NPP_median": 1.35,
+      "east_Rs_over_NPP_mean": 1.3,
+      "Rs_over_NPP_MWU_p": 0.1769,
+      "west_ngs_Rs_frac_pct": 23.1,
+      "east_ngs_Rs_frac_pct": 26.2
+    }
+  },
+  "part3_west_blindspot_voi_and_altitudinal_ltv": {
+    "altitudinal_5000m_ltv": {
+      "ge5000m_area_share_pct": 46.5,
+      "ge5000m_E0_mean_gCm2yr": 14.03,
+      "ge5000m_E0_budget_TgC_yr": 6.56,
+      "ge5000m_boot_SD_TgC_yr": 9.45,
+      "ge5000m_sampling_var_share_pct": 52.5,
+      "lt4800m_area_share_pct": 32.3,
+      "lt4800m_E0_mean_gCm2yr": -74.16,
+      "lt4800m_E0_budget_TgC_yr": -24.09,
+      "lt4800m_boot_SD_TgC_yr": 4.86,
+      "lt4800m_sampling_var_share_pct": 25.6
+    },
+    "west_baseline_metrics": {
+      "E0_budget_TgC_yr": 1.31,
+      "sigma_boot_w_B100": 15.69,
+      "sigma_total": 29.11,
+      "west_sampling_MDF80_base_TgC_yr": 44.0,
+      "west_sampling_MDF80_base_gCm2yr": 60.5,
+      "west_total_MDF80_base_TgC_yr": 81.6
+    },
+    "west_targeted_enkf_1to5_towers": [
+      {
+        "n_towers": 1,
+        "site_lat": 35.625,
+        "site_lon": 91.375,
+        "in_west_lt94E": true,
+        "plateau_var_red_pct": 72.4,
+        "west_var_red_pct": 74.5,
+        "east_var_red_pct": 40.2,
+        "west_share_of_abs_var_drop_pct": 96.1,
+        "west_boot_SD_new_TgC_yr": 7.93,
+        "west_boot_SD_red_pct": 49.5,
+        "west_total_SD_new_TgC_yr": 25.77,
+        "west_total_SD_red_pct": 11.5,
+        "west_sampling_MDF80_TgC_yr": 22.2,
+        "west_sampling_MDF80_gCm2yr": 30.6,
+        "west_cal0478_var_red_pct": 35.6,
+        "west_cal0478_total_SD_red_pct": 5.3
+      },
+      {
+        "n_towers": 2,
+        "site_lat": 36.875,
+        "site_lon": 86.875,
+        "in_west_lt94E": true,
+        "plateau_var_red_pct": 81.7,
+        "west_var_red_pct": 82.4,
+        "east_var_red_pct": 51.0,
+        "west_share_of_abs_var_drop_pct": 95.6,
+        "west_boot_SD_new_TgC_yr": 6.58,
+        "west_boot_SD_red_pct": 58.1,
+        "west_total_SD_new_TgC_yr": 25.39,
+        "west_total_SD_red_pct": 12.8,
+        "west_sampling_MDF80_TgC_yr": 18.4,
+        "west_sampling_MDF80_gCm2yr": 25.3,
+        "west_cal0478_var_red_pct": 39.4,
+        "west_cal0478_total_SD_red_pct": 5.9
+      },
+      {
+        "n_towers": 3,
+        "site_lat": 34.375,
+        "site_lon": 89.125,
+        "in_west_lt94E": true,
+        "plateau_var_red_pct": 85.9,
+        "west_var_red_pct": 86.6,
+        "east_var_red_pct": 53.8,
+        "west_share_of_abs_var_drop_pct": 95.6,
+        "west_boot_SD_new_TgC_yr": 5.75,
+        "west_boot_SD_red_pct": 63.4,
+        "west_total_SD_new_TgC_yr": 25.18,
+        "west_total_SD_red_pct": 13.5,
+        "west_sampling_MDF80_TgC_yr": 16.1,
+        "west_sampling_MDF80_gCm2yr": 22.1,
+        "west_cal0478_var_red_pct": 41.4,
+        "west_cal0478_total_SD_red_pct": 6.2
+      },
+      {
+        "n_towers": 4,
+        "site_lat": 34.125,
+        "site_lon": 95.875,
+        "in_west_lt94E": false,
+        "plateau_var_red_pct": 89.0,
+        "west_var_red_pct": 87.4,
+        "east_var_red_pct": 74.0,
+        "west_share_of_abs_var_drop_pct": 94.1,
+        "west_boot_SD_new_TgC_yr": 5.57,
+        "west_boot_SD_red_pct": 64.5,
+        "west_total_SD_new_TgC_yr": 25.14,
+        "west_total_SD_red_pct": 13.6,
+        "west_sampling_MDF80_TgC_yr": 15.6,
+        "west_sampling_MDF80_gCm2yr": 21.4,
+        "west_cal0478_var_red_pct": 41.8,
+        "west_cal0478_total_SD_red_pct": 6.3
+      },
+      {
+        "n_towers": 5,
+        "site_lat": 35.625,
+        "site_lon": 88.125,
+        "in_west_lt94E": true,
+        "plateau_var_red_pct": 91.0,
+        "west_var_red_pct": 90.9,
+        "east_var_red_pct": 74.4,
+        "west_share_of_abs_var_drop_pct": 94.3,
+        "west_boot_SD_new_TgC_yr": 4.73,
+        "west_boot_SD_red_pct": 69.9,
+        "west_total_SD_new_TgC_yr": 24.97,
+        "west_total_SD_red_pct": 14.2,
+        "west_sampling_MDF80_TgC_yr": 13.3,
+        "west_sampling_MDF80_gCm2yr": 18.2,
+        "west_cal0478_var_red_pct": 43.5,
+        "west_cal0478_total_SD_red_pct": 6.5
+      }
+    ],
+    "west_targeted_direct_refit_eq4": [
+      {
+        "deployment": "EnKF_Top1_HohXil",
+        "n_towers": 1,
+        "plateau_boot_var_red_pct": 71.9,
+        "west_boot_var_red_pct": 75.8,
+        "east_boot_var_red_pct": 29.7,
+        "west_boot_SD_new_TgC_yr": 7.71,
+        "west_boot_SD_red_pct": 50.8,
+        "west_total_SD_new_TgC_yr": 25.7,
+        "west_total_SD_red_pct": 11.7,
+        "west_sampling_MDF80_TgC_yr": 21.6,
+        "west_sampling_MDF80_gCm2yr": 29.7
+      },
+      {
+        "deployment": "GP_Top1_WQiangtang",
+        "n_towers": 1,
+        "plateau_boot_var_red_pct": 58.7,
+        "west_boot_var_red_pct": 67.2,
+        "east_boot_var_red_pct": 12.3,
+        "west_boot_SD_new_TgC_yr": 8.98,
+        "west_boot_SD_red_pct": 42.7,
+        "west_total_SD_new_TgC_yr": 26.11,
+        "west_total_SD_red_pct": 10.3,
+        "west_sampling_MDF80_TgC_yr": 25.2,
+        "west_sampling_MDF80_gCm2yr": 34.6
+      },
+      {
+        "deployment": "EnKF_Joint5",
+        "n_towers": 5,
+        "plateau_boot_var_red_pct": 84.6,
+        "west_boot_var_red_pct": 88.6,
+        "east_boot_var_red_pct": 55.8,
+        "west_boot_SD_new_TgC_yr": 5.31,
+        "west_boot_SD_red_pct": 66.2,
+        "west_total_SD_new_TgC_yr": 25.09,
+        "west_total_SD_red_pct": 13.8,
+        "west_sampling_MDF80_TgC_yr": 14.9,
+        "west_sampling_MDF80_gCm2yr": 20.4
+      },
+      {
+        "deployment": "GP_Joint5",
+        "n_towers": 5,
+        "plateau_boot_var_red_pct": 85.7,
+        "west_boot_var_red_pct": 88.6,
+        "east_boot_var_red_pct": 63.4,
+        "west_boot_SD_new_TgC_yr": 5.3,
+        "west_boot_SD_red_pct": 66.2,
+        "west_total_SD_new_TgC_yr": 25.09,
+        "west_total_SD_red_pct": 13.8,
+        "west_sampling_MDF80_TgC_yr": 14.9,
+        "west_sampling_MDF80_gCm2yr": 20.4
+      }
+    ]
+  }
+}

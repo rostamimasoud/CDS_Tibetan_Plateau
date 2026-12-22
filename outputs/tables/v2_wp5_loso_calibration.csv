@@ -1,0 +1,12 @@
+site_id,subdomain,lat,lon,predicted_dVar_Tg2,actual_posterior_dVar_Tg2,empirical_var_red_pct
+QTP_BLH_Yun,Strict_28_38N_Permafrost,34.152,92.049,2.564,5.604,2.78
+QTP_CN-Dsh,Qilian_Extended_Permafrost,38.84,98.941,6.733,1.869,0.95
+QTP_CN-Jng,Strict_28_38N_Permafrost,37.839,101.115,3.246,0.149,0.08
+QTP_CN-You,Qilian_Extended_Permafrost,38.013,100.241,1.075,1.41,0.71
+QTP_LIU_MD,Strict_28_38N_Permafrost,34.648,97.328,4.056,0.463,0.24
+QTP_LIU_SL,Qilian_Extended_Permafrost,38.417,98.317,10.508,7.801,3.83
+QTP_LIU_TGL,Strict_28_38N_Permafrost,33.072,91.939,17.837,3.498,1.75
+QTP_LIU_TGLW,Strict_28_38N_Permafrost,33.11,92.013,36.387,19.361,9.0
+QTP_LIU_TTL,Strict_28_38N_Permafrost,34.008,91.555,4.893,3.398,1.71
+QTP_LIU_XYH,Strict_28_38N_Permafrost,37.561,101.855,1.795,0.259,0.13
+QTP_W15_Shuanghu,Strict_28_38N_Permafrost,33.22,88.83,17.853,7.325,3.61

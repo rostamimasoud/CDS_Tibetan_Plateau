@@ -1,0 +1,8 @@
+Priority_estimator_or_experiment,Cross_family_or_rank_skill,One_tower_payoff,Five_tower_payoff,West_lt94E_MDF80_or_bias
+LOSO-calibrated 7-Kernel GP Floor (x0.478),RF intersect GBDT 91.5-96.8%,20.9% GP var / 4.7% SD,35.6% GP var / 8.1% SD,West SD -5.3-6.5% floor
+"Nonparametric EnKF (B=60, zero GP kernel)",RF intersect GBDT 69.4% (vs GP rho=0.72),72.4% var / 16.9% SD,91.0% var / 21.9% SD,"Hoh Xil #1 (35.6 N, 91.4 E)"
+Direct Synthetic-Tower Refit (n=48; T=3 yr),vs EnKF rho=0.82 (r=0.90),57.0-70.9% var / 16.5% SD,83.7-85.3% var / 19.9% SD,Top-5 43.7% vs NegCtrl 12.5% (3.5x)
+Targeted Western-Central Blind Spot (<94 E),94.3-96.1% drop in West,West var -67.2-75.8%,West var -88.6-90.9%,MDF80 +/-44.0 -> +/-14.9 Tg C yr-1
+Injection Power: Qiangtang Priority (+60 source),k = 0 -> 1 -> 3 -> 5 towers,RF West SD 14.6 -> 10.3,RF West SD -> 7.9 (-71% var),MDF80 +/-40.8 -> +/-22.0; TGL -106->-75
+Injection Control: Eastern Margin (+60 source),k = 0 -> 1 -> 3 -> 5 towers,RF West SD 14.6 -> 11.6,RF West SD -> 11.9 (plateaus),MDF80 +/-40.8 -> +/-33.2; TGL -106->-99
+"Row-Weighted Injection Recall (k=0..5, +60/+30/-35)",Real 33 site-years (10 src),FPR 4.3%; FNR 100%,BLH bias -45.4 -> -21.9,Needs site-equal / interior weighting

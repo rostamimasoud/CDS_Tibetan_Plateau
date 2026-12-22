@@ -1,0 +1,5 @@
+mode,ext11_RMSE,ext11_R2,strict8_RMSE,ann12_exclSH_RMSE,ann12_exclSH_Bias,ann12_exclSH_R2,ann12_sign_acc_pct,ann12_source_recall_hits,tanggula_pred_mean,beiluhe_pred_mean
+W0_Baseline_RowWt,17.137,0.5243,18.735,106.93,-5.22,0.209,69.7,0/10,-106.0,-44.6
+W1_SiteEqual_PF_Only,16.8,0.5428,18.54,97.43,-3.16,0.3433,69.7,0/10,-94.1,-24.9
+W2_SiteEqual_All_QTP,16.723,0.547,18.575,91.88,-5.99,0.416,69.7,0/10,-88.1,-16.5
+W3_SiteEqual_Plus_AutoCh_Sec61,16.876,0.5386,18.819,92.38,-9.01,0.4096,69.7,0/10,-94.3,-16.5

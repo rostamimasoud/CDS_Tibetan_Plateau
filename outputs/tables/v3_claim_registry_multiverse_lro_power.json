@@ -1,0 +1,1188 @@
+{
+  "runtime_sec": 1267.1,
+  "phase0_multiverse": {
+    "n_specs": 50,
+    "c1_survival_pct": 100.0,
+    "c2_survival_pct": 100.0,
+    "c3_survival_pct": 100.0,
+    "c4_survival_pct": 100.0,
+    "east_Tg_range": [
+      -28.86,
+      -13.59
+    ],
+    "west_Tg_range": [
+      -20.49,
+      10.3
+    ],
+    "total_Tg_range": [
+      -49.34,
+      -3.3
+    ],
+    "contrast_gCm2yr_range": [
+      65.43,
+      83.18
+    ],
+    "rho_error_correlation_multiverse": [
+      {
+        "rho": -0.3,
+        "sd_tot_Tg": 18.09,
+        "ui90_lo_Tg": -50.35,
+        "ui90_hi_Tg": 9.15,
+        "spans_zero": true,
+        "p_src_pct": 12.74
+      },
+      {
+        "rho": -0.15,
+        "sd_tot_Tg": 28.28,
+        "ui90_lo_Tg": -67.12,
+        "ui90_hi_Tg": 25.92,
+        "spans_zero": true,
+        "p_src_pct": 23.32
+      },
+      {
+        "rho": 0.0,
+        "sd_tot_Tg": 35.68,
+        "ui90_lo_Tg": -79.28,
+        "ui90_hi_Tg": 38.08,
+        "spans_zero": true,
+        "p_src_pct": 28.18
+      },
+      {
+        "rho": 0.15,
+        "sd_tot_Tg": 41.78,
+        "ui90_lo_Tg": -89.32,
+        "ui90_hi_Tg": 48.12,
+        "spans_zero": true,
+        "p_src_pct": 31.1
+      },
+      {
+        "rho": 0.25,
+        "sd_tot_Tg": 45.4,
+        "ui90_lo_Tg": -95.27,
+        "ui90_hi_Tg": 54.07,
+        "spans_zero": true,
+        "p_src_pct": 32.5
+      },
+      {
+        "rho": 0.35,
+        "sd_tot_Tg": 48.75,
+        "ui90_lo_Tg": -100.78,
+        "ui90_hi_Tg": 59.58,
+        "spans_zero": true,
+        "p_src_pct": 33.63
+      },
+      {
+        "rho": 0.5,
+        "sd_tot_Tg": 53.38,
+        "ui90_lo_Tg": -108.4,
+        "ui90_hi_Tg": 67.2,
+        "spans_zero": true,
+        "p_src_pct": 34.98
+      }
+    ]
+  },
+  "phase1_leave_region_out": [
+    {
+      "label": "Full_46_Baseline",
+      "n_pf_sites": 11,
+      "n_br_sites": 35,
+      "zones": {
+        "East_ge94E": {
+          "mean_Tg": -19.34,
+          "areal_gCm2yr": -69.57,
+          "rf_Tg": -17.92,
+          "gbdt_Tg": -20.75,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 4.37,
+          "sigma_ltv": 11.42,
+          "ui90_Tg": [
+            -38.12,
+            -0.55
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.9548,
+          "p_sink_boot": 1.0
+        },
+        "NE_Qilian_ge365N": {
+          "mean_Tg": -3.58,
+          "areal_gCm2yr": -117.23,
+          "rf_Tg": -3.15,
+          "gbdt_Tg": -4.0,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 0.55,
+          "sigma_ltv": 1.19,
+          "ui90_Tg": [
+            -5.53,
+            -1.62
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.9987,
+          "p_sink_boot": 1.0
+        },
+        "SE_ThreeRiver_lt365N": {
+          "mean_Tg": -15.76,
+          "areal_gCm2yr": -63.69,
+          "rf_Tg": -14.77,
+          "gbdt_Tg": -16.75,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 3.9,
+          "sigma_ltv": 10.42,
+          "ui90_Tg": [
+            -32.9,
+            1.38
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.9347,
+          "p_sink_boot": 1.0
+        },
+        "West_lt94E": {
+          "mean_Tg": 5.73,
+          "areal_gCm2yr": 7.88,
+          "rf_Tg": -6.17,
+          "gbdt_Tg": 17.62,
+          "rf_gbdt_same_sign": false,
+          "sigma_boot": 16.63,
+          "sigma_ltv": 29.58,
+          "ui90_Tg": [
+            -42.92,
+            54.37
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.4232,
+          "p_sink_boot": 0.55
+        },
+        "Total": {
+          "mean_Tg": -13.61,
+          "areal_gCm2yr": -13.54,
+          "rf_Tg": -24.09,
+          "gbdt_Tg": -3.14,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 20.03,
+          "sigma_ltv": 30.05,
+          "ui90_Tg": [
+            -63.03,
+            35.81
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.6747,
+          "p_sink_boot": 0.7833
+        }
+      },
+      "west_minus_east": {
+        "en_gCm2yr": 77.44,
+        "rf_gCm2yr": 56.0,
+        "gbdt_gCm2yr": 98.89,
+        "boot_sd_gCm2yr": 24.15,
+        "boot_p05_gCm2yr": 33.11,
+        "p_boot_west_gt_east": 1.0
+      }
+    },
+    {
+      "label": "Leave_Qilian_PF_Out",
+      "n_pf_sites": 6,
+      "n_br_sites": 35,
+      "zones": {
+        "East_ge94E": {
+          "mean_Tg": -14.46,
+          "areal_gCm2yr": -52.01,
+          "rf_Tg": -11.52,
+          "gbdt_Tg": -17.4,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 3.6,
+          "sigma_ltv": 8.13,
+          "ui90_Tg": [
+            -27.83,
+            -1.09
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.9624,
+          "p_sink_boot": 1.0
+        },
+        "NE_Qilian_ge365N": {
+          "mean_Tg": -2.88,
+          "areal_gCm2yr": -94.36,
+          "rf_Tg": -2.25,
+          "gbdt_Tg": -3.51,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 0.46,
+          "sigma_ltv": 0.92,
+          "ui90_Tg": [
+            -4.39,
+            -1.37
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.9991,
+          "p_sink_boot": 1.0
+        },
+        "SE_ThreeRiver_lt365N": {
+          "mean_Tg": -11.58,
+          "areal_gCm2yr": -46.79,
+          "rf_Tg": -9.26,
+          "gbdt_Tg": -13.89,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 3.24,
+          "sigma_ltv": 7.55,
+          "ui90_Tg": [
+            -24.0,
+            0.85
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.9373,
+          "p_sink_boot": 1.0
+        },
+        "West_lt94E": {
+          "mean_Tg": 9.74,
+          "areal_gCm2yr": 13.4,
+          "rf_Tg": 2.17,
+          "gbdt_Tg": 17.31,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 12.11,
+          "sigma_ltv": 28.09,
+          "ui90_Tg": [
+            -36.47,
+            55.95
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.3644,
+          "p_sink_boot": 0.4333
+        },
+        "Total": {
+          "mean_Tg": -4.72,
+          "areal_gCm2yr": -4.69,
+          "rf_Tg": -9.34,
+          "gbdt_Tg": -0.09,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 14.62,
+          "sigma_ltv": 27.03,
+          "ui90_Tg": [
+            -49.17,
+            39.74
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.5693,
+          "p_sink_boot": 0.7917
+        }
+      },
+      "west_minus_east": {
+        "en_gCm2yr": 65.41,
+        "rf_gCm2yr": 44.42,
+        "gbdt_gCm2yr": 86.4,
+        "boot_sd_gCm2yr": 23.01,
+        "boot_p05_gCm2yr": 28.09,
+        "p_boot_west_gt_east": 1.0
+      },
+      "heldout_eval": {
+        "n_sites": 5,
+        "n_months": 365,
+        "mo_rmse": 17.18,
+        "mo_bias": 4.31,
+        "ann12": {
+          "n_yr": 20,
+          "rmse": 106.2,
+          "bias": 60.8,
+          "sign_acc_pct": 100.0,
+          "n_src": 0,
+          "n_src_hit": 0,
+          "src_recall_pct": null
+        }
+      }
+    },
+    {
+      "label": "Leave_All_Qilian_Out",
+      "n_pf_sites": 6,
+      "n_br_sites": 29,
+      "zones": {
+        "East_ge94E": {
+          "mean_Tg": -15.29,
+          "areal_gCm2yr": -55.02,
+          "rf_Tg": -11.77,
+          "gbdt_Tg": -18.82,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 4.85,
+          "sigma_ltv": 9.05,
+          "ui90_Tg": [
+            -30.18,
+            -0.41
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.9545,
+          "p_sink_boot": 1.0
+        },
+        "NE_Qilian_ge365N": {
+          "mean_Tg": -2.97,
+          "areal_gCm2yr": -97.36,
+          "rf_Tg": -2.28,
+          "gbdt_Tg": -3.66,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 0.63,
+          "sigma_ltv": 1.07,
+          "ui90_Tg": [
+            -4.73,
+            -1.21
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.9973,
+          "p_sink_boot": 1.0
+        },
+        "SE_ThreeRiver_lt365N": {
+          "mean_Tg": -12.32,
+          "areal_gCm2yr": -49.8,
+          "rf_Tg": -9.48,
+          "gbdt_Tg": -15.16,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 4.28,
+          "sigma_ltv": 8.3,
+          "ui90_Tg": [
+            -25.98,
+            1.33
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.9311,
+          "p_sink_boot": 1.0
+        },
+        "West_lt94E": {
+          "mean_Tg": 6.11,
+          "areal_gCm2yr": 8.4,
+          "rf_Tg": 2.43,
+          "gbdt_Tg": 9.78,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 13.53,
+          "sigma_ltv": 26.89,
+          "ui90_Tg": [
+            -38.13,
+            50.34
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.4102,
+          "p_sink_boot": 0.4167
+        },
+        "Total": {
+          "mean_Tg": -9.19,
+          "areal_gCm2yr": -9.14,
+          "rf_Tg": -9.34,
+          "gbdt_Tg": -9.04,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 16.85,
+          "sigma_ltv": 26.4,
+          "ui90_Tg": [
+            -52.61,
+            34.23
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.6361,
+          "p_sink_boot": 0.6833
+        }
+      },
+      "west_minus_east": {
+        "en_gCm2yr": 63.42,
+        "rf_gCm2yr": 45.68,
+        "gbdt_gCm2yr": 81.16,
+        "boot_sd_gCm2yr": 25.15,
+        "boot_p05_gCm2yr": 24.44,
+        "p_boot_west_gt_east": 1.0
+      },
+      "heldout_eval": {
+        "n_sites": 11,
+        "n_months": 826,
+        "mo_rmse": 20.85,
+        "mo_bias": 2.48,
+        "ann12": {
+          "n_yr": 50,
+          "rmse": 139.02,
+          "bias": 27.35,
+          "sign_acc_pct": 100.0,
+          "n_src": 0,
+          "n_src_hit": 0,
+          "src_recall_pct": null
+        }
+      }
+    },
+    {
+      "label": "Leave_East_NonQilian_Out",
+      "n_pf_sites": 10,
+      "n_br_sites": 22,
+      "zones": {
+        "East_ge94E": {
+          "mean_Tg": -19.7,
+          "areal_gCm2yr": -70.87,
+          "rf_Tg": -17.89,
+          "gbdt_Tg": -21.5,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 5.33,
+          "sigma_ltv": 12.32,
+          "ui90_Tg": [
+            -39.96,
+            0.56
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.9451,
+          "p_sink_boot": 1.0
+        },
+        "NE_Qilian_ge365N": {
+          "mean_Tg": -3.47,
+          "areal_gCm2yr": -113.59,
+          "rf_Tg": -3.03,
+          "gbdt_Tg": -3.9,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 0.55,
+          "sigma_ltv": 1.16,
+          "ui90_Tg": [
+            -5.38,
+            -1.55
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.9986,
+          "p_sink_boot": 1.0
+        },
+        "SE_ThreeRiver_lt365N": {
+          "mean_Tg": -16.23,
+          "areal_gCm2yr": -65.6,
+          "rf_Tg": -14.86,
+          "gbdt_Tg": -17.6,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 4.85,
+          "sigma_ltv": 11.32,
+          "ui90_Tg": [
+            -34.85,
+            2.39
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.9242,
+          "p_sink_boot": 0.9917
+        },
+        "West_lt94E": {
+          "mean_Tg": 3.71,
+          "areal_gCm2yr": 5.11,
+          "rf_Tg": -4.55,
+          "gbdt_Tg": 11.98,
+          "rf_gbdt_same_sign": false,
+          "sigma_boot": 14.2,
+          "sigma_ltv": 26.4,
+          "ui90_Tg": [
+            -39.7,
+            47.13
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.4441,
+          "p_sink_boot": 0.5167
+        },
+        "Total": {
+          "mean_Tg": -15.98,
+          "areal_gCm2yr": -15.9,
+          "rf_Tg": -22.44,
+          "gbdt_Tg": -9.53,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 18.14,
+          "sigma_ltv": 26.56,
+          "ui90_Tg": [
+            -59.67,
+            27.7
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.7264,
+          "p_sink_boot": 0.8167
+        }
+      },
+      "west_minus_east": {
+        "en_gCm2yr": 75.97,
+        "rf_gCm2yr": 58.12,
+        "gbdt_gCm2yr": 93.83,
+        "boot_sd_gCm2yr": 20.9,
+        "boot_p05_gCm2yr": 29.69,
+        "p_boot_west_gt_east": 1.0
+      },
+      "heldout_eval": {
+        "n_sites": 14,
+        "n_months": 408,
+        "mo_rmse": 21.36,
+        "mo_bias": -2.44,
+        "ann12": {
+          "n_yr": 18,
+          "rmse": 140.25,
+          "bias": 13.19,
+          "sign_acc_pct": 100.0,
+          "n_src": 0,
+          "n_src_hit": 0,
+          "src_recall_pct": null
+        }
+      }
+    },
+    {
+      "label": "Leave_Beiluhe_Cluster_Out",
+      "n_pf_sites": 9,
+      "n_br_sites": 35,
+      "zones": {
+        "East_ge94E": {
+          "mean_Tg": -20.51,
+          "areal_gCm2yr": -73.78,
+          "rf_Tg": -20.45,
+          "gbdt_Tg": -20.57,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 4.14,
+          "sigma_ltv": 11.03,
+          "ui90_Tg": [
+            -38.65,
+            -2.37
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.9685,
+          "p_sink_boot": 1.0
+        },
+        "NE_Qilian_ge365N": {
+          "mean_Tg": -3.45,
+          "areal_gCm2yr": -113.16,
+          "rf_Tg": -3.27,
+          "gbdt_Tg": -3.64,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 0.5,
+          "sigma_ltv": 1.0,
+          "ui90_Tg": [
+            -5.1,
+            -1.81
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.9997,
+          "p_sink_boot": 1.0
+        },
+        "SE_ThreeRiver_lt365N": {
+          "mean_Tg": -17.05,
+          "areal_gCm2yr": -68.92,
+          "rf_Tg": -17.18,
+          "gbdt_Tg": -16.93,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 3.71,
+          "sigma_ltv": 10.19,
+          "ui90_Tg": [
+            -33.82,
+            -0.29
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.9529,
+          "p_sink_boot": 1.0
+        },
+        "West_lt94E": {
+          "mean_Tg": 7.47,
+          "areal_gCm2yr": 10.27,
+          "rf_Tg": -9.38,
+          "gbdt_Tg": 24.32,
+          "rf_gbdt_same_sign": false,
+          "sigma_boot": 17.06,
+          "sigma_ltv": 32.83,
+          "ui90_Tg": [
+            -46.53,
+            61.47
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.4101,
+          "p_sink_boot": 0.5833
+        },
+        "Total": {
+          "mean_Tg": -13.04,
+          "areal_gCm2yr": -12.98,
+          "rf_Tg": -29.84,
+          "gbdt_Tg": 3.75,
+          "rf_gbdt_same_sign": false,
+          "sigma_boot": 20.45,
+          "sigma_ltv": 32.69,
+          "ui90_Tg": [
+            -66.81,
+            40.73
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.655,
+          "p_sink_boot": 0.825
+        }
+      },
+      "west_minus_east": {
+        "en_gCm2yr": 84.05,
+        "rf_gCm2yr": 60.67,
+        "gbdt_gCm2yr": 107.43,
+        "boot_sd_gCm2yr": 22.57,
+        "boot_p05_gCm2yr": 36.55,
+        "p_boot_west_gt_east": 1.0
+      },
+      "heldout_eval": {
+        "n_sites": 2,
+        "n_months": 128,
+        "mo_rmse": 16.85,
+        "mo_bias": -4.27,
+        "ann12": {
+          "n_yr": 7,
+          "rmse": 56.27,
+          "bias": -52.45,
+          "sign_acc_pct": 28.57,
+          "n_src": 5,
+          "n_src_hit": 0,
+          "src_recall_pct": 0.0
+        }
+      }
+    },
+    {
+      "label": "Leave_Tanggula_Cluster_Out",
+      "n_pf_sites": 9,
+      "n_br_sites": 35,
+      "zones": {
+        "East_ge94E": {
+          "mean_Tg": -20.39,
+          "areal_gCm2yr": -73.35,
+          "rf_Tg": -19.19,
+          "gbdt_Tg": -21.58,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 3.58,
+          "sigma_ltv": 11.88,
+          "ui90_Tg": [
+            -39.92,
+            -0.85
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.957,
+          "p_sink_boot": 1.0
+        },
+        "NE_Qilian_ge365N": {
+          "mean_Tg": -3.64,
+          "areal_gCm2yr": -119.41,
+          "rf_Tg": -3.25,
+          "gbdt_Tg": -4.04,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 0.46,
+          "sigma_ltv": 1.22,
+          "ui90_Tg": [
+            -5.66,
+            -1.63
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.9986,
+          "p_sink_boot": 1.0
+        },
+        "SE_ThreeRiver_lt365N": {
+          "mean_Tg": -16.74,
+          "areal_gCm2yr": -67.66,
+          "rf_Tg": -15.94,
+          "gbdt_Tg": -17.54,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 3.19,
+          "sigma_ltv": 10.81,
+          "ui90_Tg": [
+            -34.52,
+            1.04
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.9393,
+          "p_sink_boot": 1.0
+        },
+        "West_lt94E": {
+          "mean_Tg": -7.19,
+          "areal_gCm2yr": -9.89,
+          "rf_Tg": -13.97,
+          "gbdt_Tg": -0.41,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 12.42,
+          "sigma_ltv": 20.86,
+          "ui90_Tg": [
+            -41.5,
+            27.12
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.6348,
+          "p_sink_boot": 0.7833
+        },
+        "Total": {
+          "mean_Tg": -27.58,
+          "areal_gCm2yr": -27.44,
+          "rf_Tg": -33.16,
+          "gbdt_Tg": -22.0,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 15.29,
+          "sigma_ltv": 22.31,
+          "ui90_Tg": [
+            -64.27,
+            9.12
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.8918,
+          "p_sink_boot": 0.975
+        }
+      },
+      "west_minus_east": {
+        "en_gCm2yr": 63.46,
+        "rf_gCm2yr": 49.83,
+        "gbdt_gCm2yr": 77.08,
+        "boot_sd_gCm2yr": 18.16,
+        "boot_p05_gCm2yr": 24.81,
+        "p_boot_west_gt_east": 1.0
+      },
+      "heldout_eval": {
+        "n_sites": 2,
+        "n_months": 76,
+        "mo_rmse": 17.34,
+        "mo_bias": -9.65,
+        "ann12": {
+          "n_yr": 6,
+          "rmse": 151.45,
+          "bias": -120.01,
+          "sign_acc_pct": 16.67,
+          "n_src": 5,
+          "n_src_hit": 0,
+          "src_recall_pct": 0.0
+        }
+      }
+    },
+    {
+      "label": "Leave_Shuanghu_Out",
+      "n_pf_sites": 10,
+      "n_br_sites": 35,
+      "zones": {
+        "East_ge94E": {
+          "mean_Tg": -20.71,
+          "areal_gCm2yr": -74.51,
+          "rf_Tg": -18.85,
+          "gbdt_Tg": -22.57,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 3.6,
+          "sigma_ltv": 11.67,
+          "ui90_Tg": [
+            -39.91,
+            -1.51
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.962,
+          "p_sink_boot": 1.0
+        },
+        "NE_Qilian_ge365N": {
+          "mean_Tg": -3.61,
+          "areal_gCm2yr": -118.15,
+          "rf_Tg": -3.18,
+          "gbdt_Tg": -4.03,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 0.46,
+          "sigma_ltv": 1.19,
+          "ui90_Tg": [
+            -5.57,
+            -1.64
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.9988,
+          "p_sink_boot": 1.0
+        },
+        "SE_ThreeRiver_lt365N": {
+          "mean_Tg": -17.11,
+          "areal_gCm2yr": -69.13,
+          "rf_Tg": -15.67,
+          "gbdt_Tg": -18.54,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 3.22,
+          "sigma_ltv": 10.62,
+          "ui90_Tg": [
+            -34.58,
+            0.37
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.9463,
+          "p_sink_boot": 1.0
+        },
+        "West_lt94E": {
+          "mean_Tg": 4.71,
+          "areal_gCm2yr": 6.47,
+          "rf_Tg": -4.02,
+          "gbdt_Tg": 13.43,
+          "rf_gbdt_same_sign": false,
+          "sigma_boot": 15.7,
+          "sigma_ltv": 27.54,
+          "ui90_Tg": [
+            -40.59,
+            50.01
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.4321,
+          "p_sink_boot": 0.5333
+        },
+        "Total": {
+          "mean_Tg": -16.0,
+          "areal_gCm2yr": -15.92,
+          "rf_Tg": -22.87,
+          "gbdt_Tg": -9.14,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 18.53,
+          "sigma_ltv": 27.43,
+          "ui90_Tg": [
+            -61.12,
+            29.11
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.7202,
+          "p_sink_boot": 0.825
+        }
+      },
+      "west_minus_east": {
+        "en_gCm2yr": 80.99,
+        "rf_gCm2yr": 62.3,
+        "gbdt_gCm2yr": 99.67,
+        "boot_sd_gCm2yr": 24.84,
+        "boot_p05_gCm2yr": 35.63,
+        "p_boot_west_gt_east": 1.0
+      },
+      "heldout_eval": {
+        "n_sites": 1,
+        "n_months": 26,
+        "mo_rmse": 18.3,
+        "mo_bias": 4.95,
+        "ann12": {
+          "n_yr": 1,
+          "rmse": 26.36,
+          "bias": 26.36,
+          "sign_acc_pct": 100.0,
+          "n_src": 1,
+          "n_src_hit": 1,
+          "src_recall_pct": 100.0
+        }
+      }
+    },
+    {
+      "label": "Leave_All_Wang11_Out",
+      "n_pf_sites": 10,
+      "n_br_sites": 25,
+      "zones": {
+        "East_ge94E": {
+          "mean_Tg": -21.56,
+          "areal_gCm2yr": -77.57,
+          "rf_Tg": -20.28,
+          "gbdt_Tg": -22.84,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 4.1,
+          "sigma_ltv": 13.63,
+          "ui90_Tg": [
+            -43.98,
+            0.86
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.9432,
+          "p_sink_boot": 1.0
+        },
+        "NE_Qilian_ge365N": {
+          "mean_Tg": -3.93,
+          "areal_gCm2yr": -128.82,
+          "rf_Tg": -3.57,
+          "gbdt_Tg": -4.3,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 0.55,
+          "sigma_ltv": 1.46,
+          "ui90_Tg": [
+            -6.34,
+            -1.52
+          ],
+          "ui90_excludes_zero_sink": true,
+          "p_sink_norm": 0.9964,
+          "p_sink_boot": 1.0
+        },
+        "SE_ThreeRiver_lt365N": {
+          "mean_Tg": -17.63,
+          "areal_gCm2yr": -71.24,
+          "rf_Tg": -16.71,
+          "gbdt_Tg": -18.54,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 3.65,
+          "sigma_ltv": 12.32,
+          "ui90_Tg": [
+            -37.89,
+            2.63
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.9238,
+          "p_sink_boot": 1.0
+        },
+        "West_lt94E": {
+          "mean_Tg": 0.09,
+          "areal_gCm2yr": 0.12,
+          "rf_Tg": -8.21,
+          "gbdt_Tg": 8.38,
+          "rf_gbdt_same_sign": false,
+          "sigma_boot": 17.0,
+          "sigma_ltv": 27.67,
+          "ui90_Tg": [
+            -45.43,
+            45.6
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.4988,
+          "p_sink_boot": 0.575
+        },
+        "Total": {
+          "mean_Tg": -21.47,
+          "areal_gCm2yr": -21.37,
+          "rf_Tg": -28.49,
+          "gbdt_Tg": -14.46,
+          "rf_gbdt_same_sign": true,
+          "sigma_boot": 19.96,
+          "sigma_ltv": 32.23,
+          "ui90_Tg": [
+            -74.49,
+            31.55
+          ],
+          "ui90_excludes_zero_sink": false,
+          "p_sink_norm": 0.7474,
+          "p_sink_boot": 0.8417
+        }
+      },
+      "west_minus_east": {
+        "en_gCm2yr": 77.69,
+        "rf_gCm2yr": 61.67,
+        "gbdt_gCm2yr": 93.7,
+        "boot_sd_gCm2yr": 27.19,
+        "boot_p05_gCm2yr": 26.33,
+        "p_boot_west_gt_east": 0.9917
+      },
+      "heldout_eval": {
+        "n_sites": 11,
+        "n_months": 424,
+        "mo_rmse": 19.95,
+        "mo_bias": -4.8,
+        "ann12": {
+          "n_yr": 8,
+          "rmse": 52.17,
+          "bias": -11.32,
+          "sign_acc_pct": 87.5,
+          "n_src": 0,
+          "n_src_hit": 0,
+          "src_recall_pct": null
+        }
+      }
+    }
+  ],
+  "phase1_spatial_block_cv": {
+    "buffer_0km": {
+      "buffer_km": 0,
+      "mean_excluded_neighbors": 1.0,
+      "ext11_mo_rmse": 17.16,
+      "ext11_mo_r2": 0.523,
+      "strict8_mo_rmse": 18.73,
+      "ann12_excl_shuanghu": {
+        "n_yr": 33,
+        "rmse": 107.81,
+        "bias": -4.7,
+        "sign_acc_pct": 69.7,
+        "n_src": 10,
+        "n_src_hit": 0,
+        "src_recall_pct": 0.0
+      }
+    },
+    "buffer_100km": {
+      "buffer_km": 100,
+      "mean_excluded_neighbors": 2.82,
+      "ext11_mo_rmse": 17.11,
+      "ext11_mo_r2": 0.526,
+      "strict8_mo_rmse": 18.7,
+      "ann12_excl_shuanghu": {
+        "n_yr": 33,
+        "rmse": 101.09,
+        "bias": -3.51,
+        "sign_acc_pct": 69.7,
+        "n_src": 10,
+        "n_src_hit": 0,
+        "src_recall_pct": 0.0
+      }
+    },
+    "buffer_150km": {
+      "buffer_km": 150,
+      "mean_excluded_neighbors": 5.09,
+      "ext11_mo_rmse": 17.04,
+      "ext11_mo_r2": 0.53,
+      "strict8_mo_rmse": 18.59,
+      "ann12_excl_shuanghu": {
+        "n_yr": 33,
+        "rmse": 105.31,
+        "bias": -1.57,
+        "sign_acc_pct": 69.7,
+        "n_src": 10,
+        "n_src_hit": 0,
+        "src_recall_pct": 0.0
+      }
+    }
+  },
+  "phase1_tost_and_sign_probs": {
+    "c1_east_p_sink_boot_baseline": 1.0,
+    "c1_east_p_sink_norm_ltv": 0.9733,
+    "c2_we_p_boot_baseline": 1.0,
+    "c2_we_boot_sd_gCm2yr": 24.15,
+    "c2_we_lower95_bound_gCm2yr": 41.33,
+    "c2_superiority_tests": {
+      "gt_20_gCm2yr": {
+        "z": 2.53,
+        "p_one_sided": 0.00574,
+        "pass_005": true
+      },
+      "gt_30_gCm2yr": {
+        "z": 2.11,
+        "p_one_sided": 0.01726,
+        "pass_005": true
+      },
+      "gt_40_gCm2yr": {
+        "z": 1.7,
+        "p_one_sided": 0.04458,
+        "pass_005": true
+      },
+      "gt_50_gCm2yr": {
+        "z": 1.29,
+        "p_one_sided": 0.09927,
+        "pass_005": false
+      }
+    },
+    "c3_west_tost_zero_equivalence": {
+      "pm_15_Tg": {
+        "p_tost": 0.3191,
+        "equivalent_to_zero_005": false
+      },
+      "pm_25_Tg": {
+        "p_tost": 0.2079,
+        "equivalent_to_zero_005": false
+      },
+      "pm_40_Tg": {
+        "p_tost": 0.0919,
+        "equivalent_to_zero_005": false
+      },
+      "pm_50_Tg": {
+        "p_tost": 0.0472,
+        "equivalent_to_zero_005": true
+      }
+    },
+    "c2_longitude_cutoffs": {
+      "92E": {
+        "west_gCm2yr": 7.18,
+        "east_gCm2yr": -65.8,
+        "contrast_gCm2yr": 72.99,
+        "east_Tg": -25.19,
+        "west_Tg": 4.47
+      },
+      "93E": {
+        "west_gCm2yr": 5.02,
+        "east_gCm2yr": -72.79,
+        "contrast_gCm2yr": 77.81,
+        "east_Tg": -24.1,
+        "west_Tg": 3.38
+      },
+      "94E": {
+        "west_gCm2yr": 1.8,
+        "east_gCm2yr": -79.25,
+        "contrast_gCm2yr": 81.04,
+        "east_Tg": -22.03,
+        "west_Tg": 1.31
+      },
+      "95E": {
+        "west_gCm2yr": -1.45,
+        "east_gCm2yr": -85.89,
+        "contrast_gCm2yr": 84.45,
+        "east_Tg": -19.6,
+        "west_Tg": -1.12
+      }
+    }
+  },
+  "phase2_negative_controls": {
+    "shuffled_tower_n30": {
+      "real_west_minus_east_gCm2yr": 77.44,
+      "null_we_mean_sd": [
+        -27.37,
+        36.76
+      ],
+      "null_we_max": 23.13,
+      "p_perm_we": 0.0323,
+      "real_east_Tg": -19.34,
+      "null_east_mean_sd": [
+        -16.8,
+        7.9
+      ],
+      "p_perm_east": 0.3871
+    },
+    "rock_barren_bare70_ndvi010": {
+      "area_pct": 10.41,
+      "mean_nee_gCm2yr": -9.34
+    },
+    "high_rad_low_biomass": {
+      "area_pct": 19.97,
+      "mean_nee_gCm2yr": 7.59
+    },
+    "high_snow_ge40pct": {
+      "area_pct": 18.26,
+      "mean_nee_gCm2yr": -24.03
+    },
+    "alpine_meadow_ndvi030_positive_ref": {
+      "area_pct": 6.63,
+      "mean_nee_gCm2yr": -121.99
+    }
+  },
+  "phase3_product_independence_audit": {
+    "n_total_products_excl_m0": 14,
+    "n_classB_zero_qtp_towers": 5,
+    "classB_products": [
+      "CAMS v25r1",
+      "GCAS2021",
+      "CMIP6 CNRM-ESM2-1",
+      "CMIP6 CanESM5",
+      "CMIP6 IPSL-CM6A-LR"
+    ],
+    "classB_c2_sign_match": "5/5 (100%)",
+    "classB_c1_east_sink": "5/5 (100%)",
+    "classB_c4_total_in_bound": "5/5 (100%: -20.53 to -0.16 Tg C yr-1)",
+    "note": "Inversions use greenness-driven biosphere priors under sparse regional atmospheric stations; CMIP6 models are prognostic without QTP tower training or MODIS NDVI inputs."
+  },
+  "elev100_profile": {
+    "mid_m": [
+      3850.0,
+      3950.0,
+      4050.0,
+      4150.0,
+      4250.0,
+      4350.0,
+      4450.0,
+      4550.0,
+      4650.0,
+      4750.0,
+      4850.0,
+      4950.0,
+      5050.0,
+      5150.0,
+      5250.0,
+      5350.0,
+      5450.0,
+      5550.0
+    ],
+    "nee_gCm2yr": [
+      -113.95,
+      -102.39,
+      -92.76,
+      -86.55,
+      -77.09,
+      -77.21,
+      -76.73,
+      -74.27,
+      -68.11,
+      -55.89,
+      -29.94,
+      -3.99,
+      8.94,
+      18.6,
+      24.88,
+      22.02,
+      14.49,
+      0.85
+    ],
+    "area_km2": [
+      6170.0,
+      8411.6,
+      10104.9,
+      13813.3,
+      20810.1,
+      31670.0,
+      41922.2,
+      53630.1,
+      59867.2,
+      68521.4,
+      90204.6,
+      122537.6,
+      124615.8,
+      104789.7,
+      77760.5,
+      56675.1,
+      39545.0,
+      27396.6
+    ]
+  }
+}

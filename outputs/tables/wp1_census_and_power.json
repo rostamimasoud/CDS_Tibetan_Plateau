@@ -1,0 +1,142 @@
+{
+  "areas_28_38N_75_105E_terrestrial_km2": {
+    "permafrost_2010_km2": 1016666.4,
+    "permafrost_2020_km2": 970831.5,
+    "permafrost_change_2010_2020_pct": -4.51,
+    "sfg_2010_km2": 1274148.4,
+    "rts_mapped_scar_area_km2": 517.83
+  },
+  "site_census": {
+    "PanArctic_Source": {
+      "n_sites": 175,
+      "n_site_months_total": 4767,
+      "n_site_months_NEE": 4765,
+      "n_site_months_GPP": 3869,
+      "n_site_months_Reco": 3869
+    },
+    "QTP_Permafrost_Strict_28_38N": {
+      "n_sites": 8,
+      "sites": [
+        "QTP_BLH_Yun",
+        "QTP_CN-Jng",
+        "QTP_LIU_MD",
+        "QTP_LIU_TGL",
+        "QTP_LIU_TGLW",
+        "QTP_LIU_TTL",
+        "QTP_LIU_XYH",
+        "QTP_W15_Shuanghu"
+      ],
+      "n_site_months_NEE": 321,
+      "n_site_months_Oct_Apr": 186,
+      "triggers_500_sitemonth_fallback_gate": true
+    },
+    "QTP_Permafrost_Extended_incl_Qilian": {
+      "n_sites": 11,
+      "sites": [
+        "QTP_BLH_Yun",
+        "QTP_CN-Dsh",
+        "QTP_CN-Jng",
+        "QTP_CN-You",
+        "QTP_LIU_MD",
+        "QTP_LIU_SL",
+        "QTP_LIU_TGL",
+        "QTP_LIU_TGLW",
+        "QTP_LIU_TTL",
+        "QTP_LIU_XYH",
+        "QTP_W15_Shuanghu"
+      ],
+      "n_site_months_NEE": 600,
+      "n_site_months_GPP": 302,
+      "n_site_months_Reco": 302,
+      "n_site_months_Oct_Apr": 349
+    },
+    "QTP_SFG_Alpine_Bridge": {
+      "n_sites": 35,
+      "sites": [
+        "QTP_CN-Aro",
+        "QTP_CN-GuT",
+        "QTP_CN-Ha2",
+        "QTP_LIU_BT",
+        "QTP_LIU_DX1",
+        "QTP_LIU_DX2",
+        "QTP_LIU_GHCD",
+        "QTP_LIU_HBS",
+        "QTP_LIU_HLG",
+        "QTP_LIU_HY",
+        "QTP_LIU_MQ",
+        "QTP_LIU_NQ1",
+        "QTP_LIU_NQ2",
+        "QTP_LIU_QHL",
+        "QTP_LIU_SZ1",
+        "QTP_LIU_YGSGC",
+        "QTP_LIU_ZG1",
+        "QTP_LIU_ZG2",
+        "QTP_LIU_ZG3",
+        "QTP_NAMORS_Low",
+        "QTP_W15_Burang",
+        "QTP_W15_Coqen",
+        "QTP_W15_Jyirong",
+        "QTP_W15_MAWORS",
+        "QTP_W15_Mangai",
+        "QTP_W15_Mangkam",
+        "QTP_W15_NADORS",
+        "QTP_W15_Nyima",
+        "QTP_W15_Qamdo",
+        "QTP_W15_SETORS",
+        "QTP_WEI_Ban'ge",
+        "QTP_WEI_Guoluo",
+        "QTP_WEI_Lake Qinghai",
+        "QTP_WEI_Muztag",
+        "QTP_WEI_NamCo"
+      ],
+      "n_site_months_NEE": 1500,
+      "n_site_months_GPP": 504,
+      "n_site_months_Reco": 504
+    }
+  },
+  "beiluhe_paired_chamber_tower": {
+    "n_paired_months": 94,
+    "ec_mean_gC_m2_mo": 0.439,
+    "chamber_mean_gC_m2_mo": 2.24,
+    "ngs_ec_mean_gC_m2_mo": 14.175,
+    "ngs_chamber_mean_gC_m2_mo": 11.566,
+    "corr_r": 0.801
+  },
+  "li_soil_respiration_synthesis": {
+    "n_studies": 86,
+    "mean_ngs_share_of_annual_Rs_pct": 24.52,
+    "median_ngs_share_of_annual_Rs_pct": 24.57
+  },
+  "rts_abrupt_thaw_perturbation": {
+    "Control": {
+      "n_obs": 72,
+      "NEE_gC_m2_d_mean": -0.608076607043777,
+      "ER_gC_m2_d_mean": 1.5028160242790882,
+      "GPP_gC_m2_d_mean": 2.1108926313228653
+    },
+    "Disturbed ground": {
+      "n_obs": 36,
+      "NEE_gC_m2_d_mean": -0.4306208286104676,
+      "ER_gC_m2_d_mean": 1.639617387739597,
+      "GPP_gC_m2_d_mean": 2.0702382163500648
+    },
+    "Exposed": {
+      "n_obs": 58,
+      "NEE_gC_m2_d_mean": 0.39459497195772053,
+      "ER_gC_m2_d_mean": 0.7731846489313973,
+      "GPP_gC_m2_d_mean": 0.3785896769736767
+    },
+    "Vegetated raft": {
+      "n_obs": 56,
+      "NEE_gC_m2_d_mean": -0.6413046517564404,
+      "ER_gC_m2_d_mean": 1.3998290951647778,
+      "GPP_gC_m2_d_mean": 2.041133746921218
+    }
+  },
+  "power_and_precision_80pct_power_alpha005": {
+    "inter_site_annual_NEE_sd_gC_m2_yr": 144.12,
+    "min_detectable_source_Strict_PF_only_TgC_yr": 128.84,
+    "min_detectable_source_Extended_PF_only_TgC_yr": 109.87,
+    "min_detectable_source_DomainAdapted_Bridged_TgC_yr": 53.24
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "site_annual_flux_table_gCm2yr": [
+    {
+      "site_id": "QTP_LIU_MD",
+      "subdomain": "Strict_28_38N_Permafrost",
+      "lat": 34.648,
+      "lon": 97.328,
+      "n_months": 5,
+      "n_distinct_calendar_months": 5,
+      "mean_monthly_NEE_gCm2mo": -33.08,
+      "annual_NEE_gCm2yr": -397.0
+    },
+    {
+      "site_id": "QTP_CN-Dsh",
+      "subdomain": "Qilian_Extended_Permafrost",
+      "lat": 38.84,
+      "lon": 98.941,
+      "n_months": 125,
+      "n_distinct_calendar_months": 12,
+      "mean_monthly_NEE_gCm2mo": -22.76,
+      "annual_NEE_gCm2yr": -284.6
+    },
+    {
+      "site_id": "QTP_LIU_XYH",
+      "subdomain": "Strict_28_38N_Permafrost",
+      "lat": 37.561,
+      "lon": 101.855,
+      "n_months": 16,
+      "n_distinct_calendar_months": 12,
+      "mean_monthly_NEE_gCm2mo": -20.73,
+      "annual_NEE_gCm2yr": -196.6
+    },
+    {
+      "site_id": "QTP_CN-You",
+      "subdomain": "Qilian_Extended_Permafrost",
+      "lat": 38.014,
+      "lon": 100.242,
+      "n_months": 118,
+      "n_distinct_calendar_months": 12,
+      "mean_monthly_NEE_gCm2mo": -11.24,
+      "annual_NEE_gCm2yr": -135.1
+    },
+    {
+      "site_id": "QTP_LIU_TGLW",
+      "subdomain": "Strict_28_38N_Permafrost",
+      "lat": 33.11,
+      "lon": 92.013,
+      "n_months": 16,
+      "n_distinct_calendar_months": 12,
+      "mean_monthly_NEE_gCm2mo": -6.23,
+      "annual_NEE_gCm2yr": -115.7
+    },
+    {
+      "site_id": "QTP_CN-Jng",
+      "subdomain": "Strict_28_38N_Permafrost",
+      "lat": 37.839,
+      "lon": 101.115,
+      "n_months": 70,
+      "n_distinct_calendar_months": 12,
+      "mean_monthly_NEE_gCm2mo": -7.93,
+      "annual_NEE_gCm2yr": -106.8
+    },
+    {
+      "site_id": "QTP_LIU_TTL",
+      "subdomain": "Strict_28_38N_Permafrost",
+      "lat": 34.008,
+      "lon": 91.555,
+      "n_months": 12,
+      "n_distinct_calendar_months": 12,
+      "mean_monthly_NEE_gCm2mo": -5.63,
+      "annual_NEE_gCm2yr": -67.5
+    },
+    {
+      "site_id": "QTP_LIU_SL",
+      "subdomain": "Qilian_Extended_Permafrost",
+      "lat": 38.417,
+      "lon": 98.317,
+      "n_months": 36,
+      "n_distinct_calendar_months": 12,
+      "mean_monthly_NEE_gCm2mo": -3.64,
+      "annual_NEE_gCm2yr": -43.7
+    },
+    {
+      "site_id": "QTP_BLH_Yun",
+      "subdomain": "Strict_28_38N_Permafrost",
+      "lat": 34.152,
+      "lon": 92.049,
+      "n_months": 116,
+      "n_distinct_calendar_months": 12,
+      "mean_monthly_NEE_gCm2mo": 1.09,
+      "annual_NEE_gCm2yr": -3.3
+    },
+    {
+      "site_id": "QTP_W15_Shuanghu",
+      "subdomain": "Strict_28_38N_Permafrost",
+      "lat": 33.22,
+      "lon": 88.83,
+      "n_months": 26,
+      "n_distinct_calendar_months": 12,
+      "mean_monthly_NEE_gCm2mo": 2.2,
+      "annual_NEE_gCm2yr": 12.1
+    },
+    {
+      "site_id": "QTP_LIU_TGL",
+      "subdomain": "Strict_28_38N_Permafrost",
+      "lat": 33.072,
+      "lon": 91.939,
+      "n_months": 60,
+      "n_distinct_calendar_months": 12,
+      "mean_monthly_NEE_gCm2mo": 4.93,
+      "annual_NEE_gCm2yr": 59.1
+    }
+  ],
+  "factor_ablation_and_scale_shift": {
+    "step0_coarse_5km_20var_MCD12Q1_raw_NEE_TgC_yr": -52.73,
+    "step1_coarse_5km_20var_VectorMask_raw_NEE_TgC_yr": -52.08,
+    "step2_hires_250m_1km_20var_VectorMask_raw_NEE_TgC_yr": -32.61,
+    "step3_full_28var_VectorMask_raw_NEE_TgC_yr": -20.73,
+    "step3b_full_28var_VectorMask_reconciled_NEE_TgC_yr": -38.08,
+    "delta_vector_mask_TgC_yr": 0.65,
+    "delta_hires_footprints_only_TgC_yr": 19.47,
+    "delta_extra_8_physical_features_TgC_yr": 11.88,
+    "delta_mass_balance_reconciliation_TgC_yr": -17.36,
+    "train_predict_scale_shift_mean_offset_NEE_TgC_yr": -41.41,
+    "train_predict_scale_shift_mean_offset_diff_TgC_yr": -3.33,
+    "train_predict_scale_shift_seasonal_OLS_NEE_TgC_yr": -39.69,
+    "train_predict_scale_shift_seasonal_OLS_diff_TgC_yr": -1.61,
+    "v2_AOA_supported_NEE_TgC_yr": -36.89,
+    "M0_naive_arctic_VectorMask_NEE_TgC_yr": -65.84
+  },
+  "seasonal_cmg_to_hires_ols_params": {
+    "ndvi": {
+      "warm": [
+        0.05316304100900204,
+        0.8721023740677949
+      ],
+      "cold": [
+        0.01812489906206216,
+        0.7278698226075184
+      ]
+    },
+    "lst_day_k": {
+      "warm": [
+        77.64465674733282,
+        0.742353667444342
+      ],
+      "cold": [
+        13.053355757159977,
+        0.9576855347986318
+      ]
+    },
+    "snow_pct": {
+      "warm": [
+        1.669654504894002,
+        0.06457731743039258
+      ],
+      "cold": [
+        2.846853936898518,
+        0.42077003613217523
+      ]
+    }
+  },
+  "era5_winter_cold_bias_counterfactual": {
+    "baseline_Oct_Apr_NEE_TgC_yr": 15.34,
+    "uniform_plus1p99C_Oct_Apr_NEE_TgC_yr": 15.33,
+    "uniform_plus1p99C_delta_Oct_Apr_TgC_yr": -0.02,
+    "uniform_plus1p99C_Total_Budget_TgC_yr": -37.98,
+    "uniform_plus1p99C_delta_Annual_TgC_yr": -0.02,
+    "uniform_plus1p99C_P_source_pct": 12.23,
+    "ols_calibrated_Oct_Apr_NEE_TgC_yr": 15.81,
+    "ols_calibrated_delta_Oct_Apr_TgC_yr": 0.46,
+    "ols_calibrated_Total_Budget_TgC_yr": -37.5,
+    "ols_calibrated_delta_Annual_TgC_yr": 0.46,
+    "ols_calibrated_P_source_pct": 12.53,
+    "active_layer_OLS_intercept_C": 0.826,
+    "active_layer_OLS_slope": 0.83
+  },
+  "v2_seasonal_univariate_R2": {
+    "R2_Oct_Apr_NEE": 0.0036,
+    "R2_May_Sep_Shoulder_NEE": 0.4884,
+    "R2_Jun_Aug_Summer_NEE": 0.9171
+  },
+  "v2_grazing_x_ft_factorial": {
+    "low_grazResid_low_FT_gCm2yr": -37.05,
+    "low_grazResid_high_FT_gCm2yr": -35.35,
+    "high_grazResid_low_FT_gCm2yr": -50.15,
+    "high_grazResid_high_FT_gCm2yr": -35.37
+  },
+  "wp5_v2_extended_diagnostics": {
+    "top_decile_overlap_pct": 96.8,
+    "full_grid_spearman_rho": 0.999,
+    "extrapolation_di_enrichment": 0.98,
+    "negative_control": {
+      "n_negative_control_cells": 530,
+      "mean_priority_percentile": 57.1,
+      "share_falling_in_top_decile_pct": 13.02
+    },
+    "loso_calibration": {
+      "n_unique_pf_sites": 11,
+      "spearman_rho": 0.7273,
+      "pearson_r": 0.8889,
+      "top_existing_tower": {
+        "site_id": "QTP_LIU_TGLW",
+        "subdomain": "Strict_28_38N_Permafrost",
+        "lat": 33.11,
+        "lon": 92.013,
+        "predicted_dVar_Tg2": 36.387,
+        "actual_posterior_dVar_Tg2": 19.361,
+        "empirical_var_red_pct": 9.0
+      }
+    },
+    "kernel_sensitivity_envelope": [
+      {
+        "config": "Baseline (l_cov=2.6, l_geo=420km, w=0.65, sig=16)",
+        "site1_lat": 34.875,
+        "site1_lon": 82.625,
+        "site1_shift_from_baseline_km": 0.0,
+        "rf_gbdt_overlap_pct": 96.8,
+        "epistemic_var_red_1tower_pct": 43.7,
+        "epistemic_var_red_5tower_pct": 74.4,
+        "epistemic_sd_red_1tower_pct": 25.0,
+        "epistemic_sd_red_5tower_pct": 49.4,
+        "total_5comp_sd_red_1tower_pct": 9.8,
+        "total_5comp_sd_red_5tower_pct": 17.4
+      },
+      {
+        "config": "Short lengthscale 0.5x (1.3, 210km)",
+        "site1_lat": 35.625,
+        "site1_lon": 88.375,
+        "site1_shift_from_baseline_km": 529.3,
+        "rf_gbdt_overlap_pct": 95.4,
+        "epistemic_var_red_1tower_pct": 32.3,
+        "epistemic_var_red_5tower_pct": 62.3,
+        "epistemic_sd_red_1tower_pct": 17.7,
+        "epistemic_sd_red_5tower_pct": 38.6,
+        "total_5comp_sd_red_1tower_pct": 7.1,
+        "total_5comp_sd_red_5tower_pct": 14.3
+      },
+      {
+        "config": "Very short lengthscale 0.35x (0.91, 147km)",
+        "site1_lat": 35.625,
+        "site1_lon": 88.375,
+        "site1_shift_from_baseline_km": 529.3,
+        "rf_gbdt_overlap_pct": 96.8,
+        "epistemic_var_red_1tower_pct": 22.1,
+        "epistemic_var_red_5tower_pct": 49.0,
+        "epistemic_sd_red_1tower_pct": 11.7,
+        "epistemic_sd_red_5tower_pct": 28.6,
+        "total_5comp_sd_red_1tower_pct": 4.8,
+        "total_5comp_sd_red_5tower_pct": 11.0
+      },
+      {
+        "config": "Long lengthscale 1.5x (3.9, 630km)",
+        "site1_lat": 35.625,
+        "site1_lon": 82.875,
+        "site1_shift_from_baseline_km": 86.5,
+        "rf_gbdt_overlap_pct": 92.5,
+        "epistemic_var_red_1tower_pct": 46.9,
+        "epistemic_var_red_5tower_pct": 76.1,
+        "epistemic_sd_red_1tower_pct": 27.1,
+        "epistemic_sd_red_5tower_pct": 51.1,
+        "total_5comp_sd_red_1tower_pct": 10.5,
+        "total_5comp_sd_red_5tower_pct": 17.8
+      },
+      {
+        "config": "Equal cov/geo weights (w=0.50/0.50)",
+        "site1_lat": 35.625,
+        "site1_lon": 85.875,
+        "site1_shift_from_baseline_km": 307.0,
+        "rf_gbdt_overlap_pct": 96.8,
+        "epistemic_var_red_1tower_pct": 42.0,
+        "epistemic_var_red_5tower_pct": 72.8,
+        "epistemic_sd_red_1tower_pct": 23.9,
+        "epistemic_sd_red_5tower_pct": 47.9,
+        "total_5comp_sd_red_1tower_pct": 9.4,
+        "total_5comp_sd_red_5tower_pct": 16.9
+      },
+      {
+        "config": "Covariate-heavy weights (w=0.80/0.20)",
+        "site1_lat": 34.875,
+        "site1_lon": 82.625,
+        "site1_shift_from_baseline_km": 0.0,
+        "rf_gbdt_overlap_pct": 96.4,
+        "epistemic_var_red_1tower_pct": 46.5,
+        "epistemic_var_red_5tower_pct": 75.6,
+        "epistemic_sd_red_1tower_pct": 26.8,
+        "epistemic_sd_red_5tower_pct": 50.6,
+        "total_5comp_sd_red_1tower_pct": 10.4,
+        "total_5comp_sd_red_5tower_pct": 17.7
+      },
+      {
+        "config": "2x obs noise (sig_obs=32)",
+        "site1_lat": 35.625,
+        "site1_lon": 82.875,
+        "site1_shift_from_baseline_km": 86.5,
+        "rf_gbdt_overlap_pct": 91.5,
+        "epistemic_var_red_1tower_pct": 33.0,
+        "epistemic_var_red_5tower_pct": 63.7,
+        "epistemic_sd_red_1tower_pct": 18.2,
+        "epistemic_sd_red_5tower_pct": 39.7,
+        "total_5comp_sd_red_1tower_pct": 7.3,
+        "total_5comp_sd_red_5tower_pct": 14.6
+      }
+    ]
+  }
+}

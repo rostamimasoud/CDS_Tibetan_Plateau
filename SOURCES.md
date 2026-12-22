@@ -1,0 +1,13 @@
+# Sources of external inputs
+
+External datasets and peer-reviewed publications used in **On the carbon dioxide sink of the Tibetan Plateau permafrost** (Haidi Yang, Masoud Rostami, Bijan Fallah, and Li-Yun Fu). All DOIs were verified against Crossref and DataCite registries.
+
+| Category | Verified source records |
+| --- | --- |
+| Pan-Arctic and Tibetan Plateau flux observations | [Virkkala et al. (2025)](https://doi.org/10.1038/s41558-024-02234-5), [ABCFlux (2022)](https://doi.org/10.5194/essd-14-179-2022), [FLUXNET](https://fluxnet.org/), [Wei et al. (2021)](https://doi.org/10.1073/pnas.2015283118), [Yun et al. (2022)](https://doi.org/10.1029/2021JG006406), [Wang et al. (2026)](https://doi.org/10.5194/essd-18-1147-2026), [Pillai et al. (2026)](https://doi.org/10.5194/essd-18-5627-2026) |
+| Cross-product flux comparisons (Class A & Class B) | [TPG-NEE v1.0 (2023)](https://doi.org/10.1126/sciadv.ade6875), [Liu et al. (2026)](https://doi.org/10.1029/2025JG009608), [FLUXCOM-X (2024)](https://doi.org/10.5194/bg-21-5079-2024), [CAMS v25r1 (2019)](https://doi.org/10.5194/acp-19-14233-2019), [GCAS2021 (2022)](https://doi.org/10.5194/essd-14-3013-2022), CMIP6 Earth system models |
+| Permafrost maps, active layer, thermal state, and warming | [Zou et al. (2017)](https://doi.org/10.5194/tc-11-2527-2017), [Obu et al. (2019)](https://doi.org/10.1016/j.earscirev.2019.04.023), [Cao et al. (2023)](https://doi.org/10.5194/essd-15-3905-2023), [Chen et al. (2026)](https://doi.org/10.5194/tc-20-5697-2026), [Wei et al. (2026)](https://doi.org/10.5194/essd-18-8211-2026), [Zhao et al. (2021)](https://doi.org/10.5194/essd-13-4207-2021), [Chen et al. (2025)](https://doi.org/10.1002/glr2.70017) |
+| Climate, vegetation, masks, topography, freeze-thaw, and grazing | [MODIS](https://modis.gsfc.nasa.gov/), [ERA5-Land](https://cds.climate.copernicus.eu/), [SoilGrids](https://soilgrids.org/), [Randolph Glacier Inventory v7.0 (2023)](https://doi.org/10.5067/f6jmovy5navz), [HydroLAKES (2016)](https://doi.org/10.1038/ncomms13603), [MERIT Hydro (2019)](https://doi.org/10.1029/2019WR024873), [Feng et al. (2025)](https://doi.org/10.5194/essd-17-6273-2025), [Wang et al. (2024)](https://doi.org/10.1038/s41597-024-04045-x), [Zhou et al. (2024)](https://doi.org/10.5194/essd-16-5171-2024) |
+| Disturbance and boundary pathways | [Xia et al. (2024)](https://doi.org/10.1029/2024GL109616), [Jiang et al. (2025)](https://doi.org/10.1038/s41467-025-66869-4), [Jia et al. (2026)](https://doi.org/10.1038/s41467-026-74850-y), [Mu et al. (2023)](https://doi.org/10.1111/gcb.16658), [Huang et al. (2025)](https://doi.org/10.1038/s41467-025-62699-6) |
+
+Users obtaining third-party datasets should follow the original provider licensing and citation terms.

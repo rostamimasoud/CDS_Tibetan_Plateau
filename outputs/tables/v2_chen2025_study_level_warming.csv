@@ -1,0 +1,17 @@
+study_no,articles,location,lat,lon,n_rows,unit,mean_dT_C,er_pct_per_C,er_pct_raw,mean_nee_ck,mean_nee_t,study_dnee_gt0,study_sink_to_source_flip,frac_rows_toward_emission,dnee_gCm2mo_per_C
+16,Fu et al. 2013,"Damxung,China",30.5,91.06,9,umol/m2/s,1.2,-6.87,-8.25,,,,,,
+17,Chen et al. 2017; Chen et al. 2017b,"Haibei,China",36.95,100.85,3,umol/m2/s,0.98,11.26,11.03,-6.101,-7.742,False,False,0.0,-52.89
+20,Jia et al. 2019,"Haibei,China",37.6,101.32,4,umol/m2/s,0.58,34.71,18.88,-0.178,-1.698,False,False,0.0,-86.49
+21,Peng et al. 2014; Peng et al. 2017,"Beiluhe,China",34.82,92.93,2,umol/m2/s,1.77,21.46,37.99,-2.438,-3.628,False,False,0.0,-21.24
+23,Zhu et al. 2017,"Naqu, China",31.642,92.015,4,umol/m2/s,1.85,5.42,11.7,-2.906,-2.823,True,False,0.5,1.24
+24,Mu et al. 2017,"Heihe,China",37.998,100.916,2,umol/m2/s,1.04,46.64,48.5,-2.032,-2.363,False,False,0.0,-10.05
+25,Lv et al. 2020,"Haibei,China",37.6,101.32,7,g C m-2,1.6,19.59,31.34,-136.334,-64.236,True,False,0.714,
+26,Ganjurjav et al. 2018; Ganjurjav et al. 2022,"Baingoin, China; Naqu, China",31.432,91.666,17,umol/m2/s,0.82,-5.77,-5.78,-3.371,-3.666,False,False,0.471,-20.57
+27,朱军涛 et al. 2016,"Naqu, China",31.64,92.02,2,umol/m2/s,1.3,,,-0.244,-0.122,True,False,1.0,12.36
+28,刘娟 et al. 2018,"Xiaopohu,China",36.7,100.78,1,umol/m2/s,0.6,0.4,0.24,-6.181,-3.625,True,False,1.0,134.53
+30,王安阔 et al. 2019,"Haibei,China",37.62,101.2,2,mg C m-2,2.06,15.61,33.46,-4.129,-4.882,False,False,0.5,
+31,严文超 et al. 2018,"Hongyuan, China",32.45,102.37,1,mg C m-2,1.29,8.52,10.99,-0.016,-0.031,False,False,0.0,
+32,耿晓东 et al. 2017,"Damxung,China",30.734,91.017,12,umol/m2/s,2.25,11.41,9.73,-2.24,-1.37,True,False,0.833,8.23
+33,李岩 et al. 2019,"Naqu, China",31.62,92.05,3,umol/m2/s,1.47,-14.79,-18.55,-3.197,-1.639,True,False,1.0,36.08
+36,Chen et al. 2019,"Naqu, China",31.64,92.02,12,umol/m2/s,1.6,7.58,3.79,-5.669,-0.211,True,False,1.0,132.35
+37,Yasin et al. 2022,"Naqu, China",31.241,92.115,4,umol/m2/s,0.85,42.47,37.55,-7.058,-22.127,False,False,0.0,-618.89

@@ -1,0 +1,484 @@
+{
+  "headline_2001_2025_permafrost_budget_pf2010": {
+    "NEE_mean_TgC_yr": -54.96,
+    "GPP_mean_TgC_yr": 357.37,
+    "Reco_mean_TgC_yr": 302.41,
+    "mass_balance_check_Reco_minus_GPP_minus_NEE": -2e-06,
+    "Fire_GFED_mean_TgC_yr": 0.049,
+    "Fire_GFAS_mean_TgC_yr": 0.051,
+    "RTS_mapped_scar_perturbation_TgC_yr": 0.0684,
+    "RTS_3x_unmapped_upper_TgC_yr": 0.2053,
+    "Total_Budget_NEE_plus_Fire_plus_RTS_TgC_yr": -54.85,
+    "Total_Uncertainty_1SD_TgC_yr": 29.95,
+    "Credible_Interval_90pct_TgC_yr": [
+      -104.11,
+      -5.58
+    ],
+    "posterior_probability_net_source_pct": 3.35,
+    "areal_mean_NEE_gC_m2_yr": -54.06
+  },
+  "model_and_domain_contrasts_TgC_yr": {
+    "M0_Naive_PanArctic_Source_RF": -56.92,
+    "M1_Original_RP_CovariateIW_RF": -51.27,
+    "M3_Pooled_QTP_RF": -63.4,
+    "M4_Upgraded_HierResid_RF": -59.14,
+    "M5_Upgraded_HierResid_GBDT": -50.79,
+    "Alt_Predictors_CRU_ERA5Snow_LHGIv1": -72.96,
+    "Counterfactual_Zero_Grazing": -54.49,
+    "AOA_Supported_Pixels_Only_Total_TgC_yr": -45.95,
+    "AOA_Supported_Pixels_Areal_gC_m2_yr": -51.37,
+    "Degraded_2020_Permafrost_Mask_TgC_yr": -51.12,
+    "Thawed_2010_to_2020_Transition_Zone_TgC_yr": -4.55,
+    "Thawed_Transition_Zone_Areal_gC_m2_yr": -83.26,
+    "QTP_Seasonally_Frozen_Ground_SFG_TgC_yr": -176.24,
+    "Winter_OpenPath_Burba_Max_Shift_TgC_yr": 6.14
+  },
+  "uncertainty_decomposition_Eq7": {
+    "sigma_boot_TgC_yr": 22.37,
+    "sigma_struct_RF_vs_GBDT_TgC_yr": 5.91,
+    "sigma_pred_ERA5_LHGIv3_vs_CRU_LHGIv1_TgC_yr": 17.99,
+    "sigma_transfer_learners_TgC_yr": 6.17,
+    "sigma_fire_and_RTS_TgC_yr": 0.14,
+    "variance_shares_pct": {
+      "boot_sampling_pct": 55.78,
+      "structural_model_family_pct": 3.89,
+      "predictor_forcing_pct": 36.09,
+      "transfer_weighting_pct": 4.24,
+      "fire_and_abrupt_thaw_pct": 0.0
+    },
+    "loso_conformal_q90_abs_err_gCm2mo": 27.8
+  },
+  "seasonal_and_grazing_attribution_WP4": {
+    "seasonal_mean_budgets_TgC_yr": {
+      "Oct_Apr_NonSummer_7mo": 13.49,
+      "May_Sep_Shoulder_2mo": -1.98,
+      "Jun_Aug_Summer_3mo": -66.47,
+      "May_to_Sep_FullGS_5mo": -68.46
+    },
+    "annual_IAV_covariance_shares_pct": {
+      "Oct_Apr_NonSummer_pct": -0.1,
+      "May_Sep_Shoulder_pct": 23.09,
+      "Jun_Aug_Summer_pct": 77.01
+    },
+    "univariate_IAV_R2": {
+      "R2_Oct_Apr_NEE": 0.0,
+      "R2_May_Sep_Shoulder_NEE": 0.5559,
+      "R2_Jun_Aug_Summer_NEE": 0.9013,
+      "R2_Oct_Apr_Reco": 0.078,
+      "R2_Jun_Aug_GPP": 0.7488
+    },
+    "grazing_effect_NEE_obs_minus_zeroGraz_TgC_yr": -0.47,
+    "factorial_interaction_netGrazingResid_x_diurnalFT": {
+      "low_grazResid_low_FT_gCm2yr": -65.2,
+      "low_grazResid_high_FT_gCm2yr": -56.8,
+      "high_grazResid_low_FT_gCm2yr": -69.89,
+      "high_grazResid_high_FT_gCm2yr": -59.87
+    },
+    "trends_2001_2025": {
+      "annual_total_budget_TgC_yr": {
+        "theil_sen_slope_per_yr": -1.181,
+        "slope_90ci": [
+          -1.5153,
+          -0.7985
+        ],
+        "lag1_autocorr": -0.152,
+        "mk_tau": -0.5725,
+        "mk_pvalue_prewhitened": 0.0
+      },
+      "annual_NEE_TgC_yr": {
+        "theil_sen_slope_per_yr": -1.1846,
+        "slope_90ci": [
+          -1.5095,
+          -0.7946
+        ],
+        "lag1_autocorr": -0.151,
+        "mk_tau": -0.5725,
+        "mk_pvalue_prewhitened": 0.0
+      },
+      "annual_GPP_TgC_yr": {
+        "theil_sen_slope_per_yr": 2.7142,
+        "slope_90ci": [
+          1.8152,
+          3.5554
+        ],
+        "lag1_autocorr": -0.39,
+        "mk_tau": 0.5725,
+        "mk_pvalue_prewhitened": 0.0
+      },
+      "annual_Reco_TgC_yr": {
+        "theil_sen_slope_per_yr": 1.6003,
+        "slope_90ci": [
+          0.8735,
+          2.1679
+        ],
+        "lag1_autocorr": -0.309,
+        "mk_tau": 0.529,
+        "mk_pvalue_prewhitened": 0.0002
+      },
+      "Oct_Apr_NGS_NEE_TgC_yr": {
+        "theil_sen_slope_per_yr": 0.0884,
+        "slope_90ci": [
+          0.0012,
+          0.1742
+        ],
+        "lag1_autocorr": 0.527,
+        "mk_tau": 0.4348,
+        "mk_pvalue_prewhitened": 0.0025
+      },
+      "May_Sep_Shoulder_NEE_TgC_yr": {
+        "theil_sen_slope_per_yr": -0.2666,
+        "slope_90ci": [
+          -0.4324,
+          -0.1557
+        ],
+        "lag1_autocorr": 0.112,
+        "mk_tau": -0.4855,
+        "mk_pvalue_prewhitened": 0.0006
+      },
+      "Jun_Aug_Summer_NEE_TgC_yr": {
+        "theil_sen_slope_per_yr": -0.895,
+        "slope_90ci": [
+          -1.2705,
+          -0.6441
+        ],
+        "lag1_autocorr": -0.288,
+        "mk_tau": -0.5797,
+        "mk_pvalue_prewhitened": 0.0
+      }
+    }
+  },
+  "independent_validation_Sec6_7": {
+    "CAMS_v25r1_2001_2025": {
+      "prior_mean_TgC_yr": -1.74,
+      "prior_sd_TgC_yr": 0.03,
+      "posterior_mean_TgC_yr": -2.47,
+      "posterior_sd_TgC_yr": 2.42,
+      "posterior_minus_prior_shift_TgC_yr": -0.73,
+      "posterior_annual_series_TgC_yr": [
+        -2.48,
+        -3.88,
+        -1.03,
+        -2.08,
+        -2.42,
+        -3.63,
+        -2.17,
+        -6.93,
+        -1.38,
+        -0.67,
+        -7.09,
+        -2.88,
+        -1.53,
+        -1.71,
+        1.08,
+        -2.63,
+        -3.19,
+        -5.35,
+        -3.86,
+        -3.1,
+        -3.49,
+        -3.02,
+        -1.46,
+        5.72,
+        -2.59
+      ],
+      "prior_annual_series_TgC_yr": [
+        -1.76,
+        -1.77,
+        -1.77,
+        -1.71,
+        -1.77,
+        -1.73,
+        -1.75,
+        -1.73,
+        -1.71,
+        -1.74,
+        -1.76,
+        -1.71,
+        -1.75,
+        -1.74,
+        -1.75,
+        -1.69,
+        -1.76,
+        -1.75,
+        -1.78,
+        -1.73,
+        -1.72,
+        -1.76,
+        -1.75,
+        -1.64,
+        -1.72
+      ],
+      "posterior_monthly_climatology_TgC_mo": [
+        0.97,
+        1.055,
+        1.845,
+        2.93,
+        3.244,
+        -0.967,
+        -7.226,
+        -6.19,
+        -1.707,
+        0.997,
+        1.466,
+        1.114
+      ],
+      "seasonal_cycle_corr_with_ours": 0.988,
+      "iav_corr_with_ours": -0.327
+    },
+    "GCAS2021_2010_2019": {
+      "bio_posterior_mean_TgC_yr": -6.51,
+      "bio_plus_fire_mean_TgC_yr": -6.46,
+      "bio_posterior_sd_TgC_yr": 3.17,
+      "annual_series_2010_2019_TgC_yr": [
+        -9.28,
+        -11.02,
+        -10.16,
+        -7.16,
+        -1.78,
+        -5.22,
+        -1.43,
+        -6.08,
+        -8.56,
+        -4.44
+      ],
+      "monthly_climatology_TgC_mo": [
+        0.695,
+        0.038,
+        -0.647,
+        -0.778,
+        -0.814,
+        -2.467,
+        -7.221,
+        -7.627,
+        -2.002,
+        3.598,
+        5.326,
+        5.387
+      ],
+      "seasonal_cycle_corr_with_ours": 0.807,
+      "our_2010_2019_mean_TgC_yr": -57.23
+    },
+    "FLUXCOM_X_2001_2021": {
+      "NEE_mean_TgC_yr": -34.64,
+      "NEE_sd_TgC_yr": 5.18,
+      "GPP_mean_TgC_yr": 225.98,
+      "NEE_annual_series_2001_2021_TgC_yr": [
+        -34.26,
+        -30.58,
+        -32.54,
+        -36.05,
+        -37.15,
+        -39.32,
+        -34.08,
+        -29.16,
+        -31.97,
+        -32.27,
+        -33.4,
+        -32.86,
+        -34.94,
+        -22.59,
+        -40.06,
+        -31.92,
+        -35.44,
+        -30.02,
+        -38.71,
+        -48.55,
+        -41.68
+      ],
+      "monthly_climatology_TgC_mo": [
+        -3.304,
+        -2.344,
+        -1.609,
+        -1.058,
+        -1.403,
+        -3.928,
+        -7.201,
+        -5.769,
+        -0.802,
+        -0.669,
+        -2.979,
+        -3.578
+      ],
+      "seasonal_cycle_corr_with_ours": 0.846
+    },
+    "TPG_NEE_v1_2001_2023": {
+      "NEE_mean_TgC_yr": -2.15,
+      "NEE_sd_TgC_yr": 6.07,
+      "annual_series_2001_2023_TgC_yr": [
+        3.98,
+        0.57,
+        6.54,
+        6.39,
+        -0.55,
+        0.36,
+        -1.06,
+        3.45,
+        1.65,
+        -8.97,
+        0.92,
+        -3.22,
+        -7.14,
+        2.37,
+        6.83,
+        -2.23,
+        -1.22,
+        -8.58,
+        -5.58,
+        -11.98,
+        -7.31,
+        -16.12,
+        -8.62
+      ],
+      "monthly_climatology_TgC_mo": [
+        2.444,
+        3.091,
+        5.071,
+        5.512,
+        2.849,
+        -5.52,
+        -14.79,
+        -13.879,
+        -1.654,
+        6.608,
+        4.952,
+        3.164
+      ],
+      "seasonal_cycle_corr_with_ours": 0.975
+    },
+    "QTP_Grassland_Benchmark_2001_2021": {
+      "NEE_mean_TgC_yr": 37.59,
+      "NEE_sd_TgC_yr": 8.79,
+      "GPP_mean_TgC_yr": 178.21,
+      "Reco_mean_TgC_yr": 207.7,
+      "NEE_annual_series_2001_2021_TgC_yr": [
+        44.94,
+        50.92,
+        25.52,
+        33.49,
+        40.09,
+        41.41,
+        26.61,
+        34.29,
+        26.73,
+        57.62,
+        42.11,
+        30.64,
+        37.3,
+        40.54,
+        33.53,
+        46.33,
+        32.87,
+        37.84,
+        23.5,
+        33.45,
+        49.74
+      ]
+    },
+    "CMIP6_ESMs_2001_2025": {
+      "CNRM-ESM2-1": {
+        "net_C_release_minusNBP_mean_TgC_yr": -20.53,
+        "net_C_release_minusNBP_sd_TgC_yr": 4.47,
+        "GPP_mean_TgC_yr": 129.03,
+        "annual_series_2001_2025_TgC_yr": [
+          -21.69,
+          -14.33,
+          -19.8,
+          -11.58,
+          -15.96,
+          -18.03,
+          -21.4,
+          -17.1,
+          -22.1,
+          -15.33,
+          -18.07,
+          -17.31,
+          -23.11,
+          -22.34,
+          -16.72,
+          -24.35,
+          -23.62,
+          -15.52,
+          -27.57,
+          -21.24,
+          -21.72,
+          -21.58,
+          -25.93,
+          -25.89,
+          -31.01
+        ]
+      },
+      "CanESM5": {
+        "net_C_release_minusNBP_mean_TgC_yr": -6.28,
+        "net_C_release_minusNBP_sd_TgC_yr": 2.35,
+        "GPP_mean_TgC_yr": 112.43,
+        "annual_series_2001_2025_TgC_yr": [
+          -6.45,
+          -7.71,
+          -8.07,
+          -4.69,
+          -8.77,
+          -6.18,
+          -4.48,
+          -4.67,
+          -2.19,
+          -1.47,
+          -7.05,
+          -7.63,
+          -6.54,
+          -8.13,
+          -7.1,
+          -8.67,
+          -7.36,
+          -8.92,
+          -7.0,
+          -5.35,
+          -7.39,
+          -1.19,
+          -10.93,
+          -5.42,
+          -3.62
+        ]
+      },
+      "IPSL-CM6A-LR": {
+        "net_C_release_minusNBP_mean_TgC_yr": -0.16,
+        "net_C_release_minusNBP_sd_TgC_yr": 1.02,
+        "GPP_mean_TgC_yr": 17.6,
+        "annual_series_2001_2025_TgC_yr": [
+          -1.14,
+          0.29,
+          0.42,
+          0.69,
+          0.37,
+          -0.88,
+          -0.48,
+          0.89,
+          -1.18,
+          -0.46,
+          -0.16,
+          -1.13,
+          0.96,
+          -0.49,
+          0.47,
+          2.29,
+          -2.03,
+          0.12,
+          0.55,
+          0.46,
+          0.46,
+          -2.27,
+          0.56,
+          -1.28,
+          -1.08
+        ]
+      }
+    }
+  },
+  "hypothesis_evaluation_WP3_WP4": {
+    "H1_mean_budget_ge_0": false,
+    "H1_falsified_robust_sink_le_minus15": false,
+    "H1_verdict": "Calibrated near-neutral / weak sink (90% CI spans zero or excludes strong sink <= -15 Tg C yr^-1)",
+    "P1_non_summer_exceeds_summer_IAV": false,
+    "P1_falsified_summer_ge_2x_nonsummer": true,
+    "H2_supported": false
+  }
+}

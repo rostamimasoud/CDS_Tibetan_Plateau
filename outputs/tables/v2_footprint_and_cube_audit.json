@@ -1,0 +1,21 @@
+{
+  "modis_footprint_scale_mismatch": {
+    "qtp_total_site_months": 2100,
+    "hires_coverage_counts": {
+      "ndvi": 2100,
+      "lst": 2098,
+      "snow": 1954,
+      "pheno": 1717,
+      "vcf": 2100
+    },
+    "ndvi_250m_vs_5km_corr": 0.8483,
+    "ndvi_250m_minus_5km_mean": -0.0209,
+    "ndvi_250m_minus_5km_rmse": 0.1227,
+    "lst_1km_vs_5km_corr": 0.8998,
+    "lst_1km_minus_5km_mean_K": 1.477,
+    "lst_1km_minus_5km_rmse_K": 4.834,
+    "snow_500m_vs_5km_corr": 0.5461
+  },
+  "cube_v2_extra_size_mb": 90.32,
+  "gdgi_mean_2001_2020_nonzero_pct": 70.68
+}

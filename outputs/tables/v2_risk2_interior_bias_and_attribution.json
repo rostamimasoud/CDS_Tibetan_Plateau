@@ -1,0 +1,239 @@
+{
+  "runtime_sec": 210.4,
+  "part1_interior_sink_bias_stress_tests": {
+    "primary_E0_total_budget_TgC_yr": -20.6,
+    "published_90pct_LTV_UI_TgC_yr": [
+      -79.29,
+      38.08
+    ],
+    "empirical_loso_residuals_excl_shuanghu": {
+      "interior_n_months": 204,
+      "interior_monthly_obs_minus_pred": 5.84,
+      "interior_monthly_annualized_obs_minus_pred": 70.12,
+      "margin_n_months": 370,
+      "margin_monthly_obs_minus_pred": -3.68,
+      "interior_strict12_n_siteyears": 13,
+      "interior_strict12_mean_obs_minus_pred": 78.94,
+      "interior_strict12_median_obs_minus_pred": 61.41,
+      "margin_strict12_n_siteyears": 20,
+      "margin_strict12_mean_obs_minus_pred": -48.64,
+      "interior_site_means_strict12": {
+        "QTP_BLH_Yun": {
+          "obs_ann": 3.03,
+          "pred_ann": -47.93,
+          "obs_minus_pred": 50.96
+        },
+        "QTP_LIU_TGL": {
+          "obs_ann": 59.14,
+          "pred_ann": -95.22,
+          "obs_minus_pred": 154.36
+        },
+        "QTP_LIU_TGLW": {
+          "obs_ann": -115.4,
+          "pred_ann": -13.15,
+          "obs_minus_pred": -102.25
+        }
+      }
+    },
+    "counterfactual_stress_tests": {
+      "D1_Unmonitored_Interior_gt150km_W94E": {
+        "area_1e3_km2": 638.1,
+        "pf_area_share_pct": 63.5,
+        "current_E0_mean_NEE_gCm2yr": 4.18,
+        "current_E0_budget_TgC_yr": 2.67,
+        "S1_Beiluhe_Neutral_0": {
+          "new_regional_budget_TgC_yr": -23.270000457763672,
+          "delta_vs_primary_TgC_yr": -2.6700000762939453,
+          "inside_published_90pct_UI": true
+        },
+        "S2_Beiluhe_Post2016_plus11p74": {
+          "new_regional_budget_TgC_yr": -15.779999732971191,
+          "delta_vs_primary_TgC_yr": 4.820000171661377,
+          "inside_published_90pct_UI": true
+        },
+        "S3_Empirical_Interior_MonthlyBias_Shift": {
+          "new_regional_budget_TgC_yr": 24.139999389648438,
+          "delta_vs_primary_TgC_yr": 44.7400016784668,
+          "inside_published_90pct_UI": true
+        },
+        "S3b_Empirical_Interior_12moMedianBias_Shift": {
+          "new_regional_budget_TgC_yr": 18.579999923706055,
+          "delta_vs_primary_TgC_yr": 39.18000030517578,
+          "inside_published_90pct_UI": true
+        },
+        "S3c_Empirical_Interior_12moMeanBias_Shift": {
+          "new_regional_budget_TgC_yr": 29.770000457763672,
+          "delta_vs_primary_TgC_yr": 50.369998931884766,
+          "inside_published_90pct_UI": true
+        },
+        "S4_Tanggula_Extreme_plus59p1": {
+          "new_regional_budget_TgC_yr": 14.4399995803833,
+          "delta_vs_primary_TgC_yr": 35.040000915527344,
+          "inside_published_90pct_UI": true
+        }
+      },
+      "D2_Full_WesternCentral_Interior_W94E": {
+        "area_1e3_km2": 691.4,
+        "pf_area_share_pct": 68.8,
+        "current_E0_mean_NEE_gCm2yr": 2.56,
+        "current_E0_budget_TgC_yr": 1.77,
+        "S1_Beiluhe_Neutral_0": {
+          "new_regional_budget_TgC_yr": -22.3799991607666,
+          "delta_vs_primary_TgC_yr": -1.7699999809265137,
+          "inside_published_90pct_UI": true
+        },
+        "S2_Beiluhe_Post2016_plus11p74": {
+          "new_regional_budget_TgC_yr": -14.260000228881836,
+          "delta_vs_primary_TgC_yr": 6.349999904632568,
+          "inside_published_90pct_UI": true
+        },
+        "S3_Empirical_Interior_MonthlyBias_Shift": {
+          "new_regional_budget_TgC_yr": 27.8799991607666,
+          "delta_vs_primary_TgC_yr": 48.47999954223633,
+          "inside_published_90pct_UI": true
+        },
+        "S3b_Empirical_Interior_12moMedianBias_Shift": {
+          "new_regional_budget_TgC_yr": 21.850000381469727,
+          "delta_vs_primary_TgC_yr": 42.459999084472656,
+          "inside_published_90pct_UI": true
+        },
+        "S3c_Empirical_Interior_12moMeanBias_Shift": {
+          "new_regional_budget_TgC_yr": 33.97999954223633,
+          "delta_vs_primary_TgC_yr": 54.58000183105469,
+          "inside_published_90pct_UI": true
+        },
+        "S4_Tanggula_Extreme_plus59p1": {
+          "new_regional_budget_TgC_yr": 18.489999771118164,
+          "delta_vs_primary_TgC_yr": 39.09000015258789,
+          "inside_published_90pct_UI": true
+        }
+      },
+      "D3_Unmonitored_Arid_Steppe_gt150km_NDVIlt015": {
+        "area_1e3_km2": 624.7,
+        "pf_area_share_pct": 62.2,
+        "current_E0_mean_NEE_gCm2yr": 4.61,
+        "current_E0_budget_TgC_yr": 2.88,
+        "S1_Beiluhe_Neutral_0": {
+          "new_regional_budget_TgC_yr": -23.479999542236328,
+          "delta_vs_primary_TgC_yr": -2.880000114440918,
+          "inside_published_90pct_UI": true
+        },
+        "S2_Beiluhe_Post2016_plus11p74": {
+          "new_regional_budget_TgC_yr": -16.149999618530273,
+          "delta_vs_primary_TgC_yr": 4.449999809265137,
+          "inside_published_90pct_UI": true
+        },
+        "S3_Empirical_Interior_MonthlyBias_Shift": {
+          "new_regional_budget_TgC_yr": 23.200000762939453,
+          "delta_vs_primary_TgC_yr": 43.810001373291016,
+          "inside_published_90pct_UI": true
+        },
+        "S3b_Empirical_Interior_12moMedianBias_Shift": {
+          "new_regional_budget_TgC_yr": 17.760000228881836,
+          "delta_vs_primary_TgC_yr": 38.369998931884766,
+          "inside_published_90pct_UI": true
+        },
+        "S3c_Empirical_Interior_12moMeanBias_Shift": {
+          "new_regional_budget_TgC_yr": 28.719999313354492,
+          "delta_vs_primary_TgC_yr": 49.31999969482422,
+          "inside_published_90pct_UI": true
+        },
+        "S4_Tanggula_Extreme_plus59p1": {
+          "new_regional_budget_TgC_yr": 13.4399995803833,
+          "delta_vs_primary_TgC_yr": 34.040000915527344,
+          "inside_published_90pct_UI": true
+        }
+      }
+    }
+  },
+  "part2_cross_model_and_clean35_attribution_robustness": {
+    "Primary_Ens46": {
+      "variant": "Primary_Ens46",
+      "mean_NEE_2001_2025_TgC_yr": -21.52,
+      "mean_Total_2001_2025_TgC_yr": -21.4,
+      "mean_2001_2010_TgC_yr": -12.67,
+      "mean_2016_2025_TgC_yr": -27.26,
+      "mean_2021_2025_TgC_yr": -32.09,
+      "OctApr_mean_TgC_yr": 27.61,
+      "JunAug_mean_TgC_yr": -53.76,
+      "OctApr_offset_pct_of_Summer": 51.4,
+      "OctApr_trend_p": 0.3893,
+      "IAV_cov_Summer_pct": 72.6,
+      "IAV_cov_Shoulder_pct": 22.5,
+      "IAV_cov_OctApr_pct": 5.0,
+      "H2_falsified_Summer_gt_2x_OctApr": true,
+      "r_GSL_vs_Annual_NEE": -0.6,
+      "r_SOS_vs_May_NEE": 0.623,
+      "r_EOS_vs_Sep_NEE": -0.647,
+      "Grazing_effect_Obs_minus_Zero_TgC_yr": 2.22,
+      "FT_shift_under_HighGraz_gCm2yr": 20.51,
+      "FT_shift_under_LowGraz_gCm2yr": 17.56
+    },
+    "RF_Only_46": {
+      "variant": "RF_Only_46",
+      "mean_NEE_2001_2025_TgC_yr": -32.47,
+      "mean_Total_2001_2025_TgC_yr": -32.36,
+      "mean_2001_2010_TgC_yr": -24.53,
+      "mean_2016_2025_TgC_yr": -38.68,
+      "mean_2021_2025_TgC_yr": -43.84,
+      "OctApr_mean_TgC_yr": 19.85,
+      "JunAug_mean_TgC_yr": -54.01,
+      "OctApr_offset_pct_of_Summer": 36.8,
+      "OctApr_trend_p": 0.3893,
+      "IAV_cov_Summer_pct": 75.1,
+      "IAV_cov_Shoulder_pct": 22.2,
+      "IAV_cov_OctApr_pct": 2.7,
+      "H2_falsified_Summer_gt_2x_OctApr": true,
+      "r_GSL_vs_Annual_NEE": -0.621,
+      "r_SOS_vs_May_NEE": 0.572,
+      "r_EOS_vs_Sep_NEE": -0.689,
+      "Grazing_effect_Obs_minus_Zero_TgC_yr": 2.5,
+      "FT_shift_under_HighGraz_gCm2yr": 15.14,
+      "FT_shift_under_LowGraz_gCm2yr": 11.37
+    },
+    "GBDT_Only_46": {
+      "variant": "GBDT_Only_46",
+      "mean_NEE_2001_2025_TgC_yr": -10.57,
+      "mean_Total_2001_2025_TgC_yr": -10.45,
+      "mean_2001_2010_TgC_yr": -0.82,
+      "mean_2016_2025_TgC_yr": -15.84,
+      "mean_2021_2025_TgC_yr": -20.34,
+      "OctApr_mean_TgC_yr": 35.37,
+      "JunAug_mean_TgC_yr": -53.51,
+      "OctApr_offset_pct_of_Summer": 66.1,
+      "OctApr_trend_p": 0.1446,
+      "IAV_cov_Summer_pct": 68.4,
+      "IAV_cov_Shoulder_pct": 22.5,
+      "IAV_cov_OctApr_pct": 9.1,
+      "H2_falsified_Summer_gt_2x_OctApr": true,
+      "r_GSL_vs_Annual_NEE": -0.56,
+      "r_SOS_vs_May_NEE": 0.627,
+      "r_EOS_vs_Sep_NEE": -0.589,
+      "Grazing_effect_Obs_minus_Zero_TgC_yr": 1.93,
+      "FT_shift_under_HighGraz_gCm2yr": 25.89,
+      "FT_shift_under_LowGraz_gCm2yr": 23.75
+    },
+    "Clean35_ExclWang2026": {
+      "variant": "Clean35_ExclWang2026",
+      "mean_NEE_2001_2025_TgC_yr": -33.83,
+      "mean_Total_2001_2025_TgC_yr": -33.71,
+      "mean_2001_2010_TgC_yr": -24.67,
+      "mean_2016_2025_TgC_yr": -40.44,
+      "mean_2021_2025_TgC_yr": -45.37,
+      "OctApr_mean_TgC_yr": 33.97,
+      "JunAug_mean_TgC_yr": -69.86,
+      "OctApr_offset_pct_of_Summer": 48.6,
+      "OctApr_trend_p": 0.7128,
+      "IAV_cov_Summer_pct": 73.3,
+      "IAV_cov_Shoulder_pct": 22.4,
+      "IAV_cov_OctApr_pct": 4.4,
+      "H2_falsified_Summer_gt_2x_OctApr": true,
+      "r_GSL_vs_Annual_NEE": -0.614,
+      "r_SOS_vs_May_NEE": 0.615,
+      "r_EOS_vs_Sep_NEE": -0.693,
+      "Grazing_effect_Obs_minus_Zero_TgC_yr": 0.66,
+      "FT_shift_under_HighGraz_gCm2yr": 17.58,
+      "FT_shift_under_LowGraz_gCm2yr": 13.03
+    }
+  }
+}

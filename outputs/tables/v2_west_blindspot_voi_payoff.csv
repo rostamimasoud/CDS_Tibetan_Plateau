@@ -1,0 +1,6 @@
+n_towers,site_lat,site_lon,in_west_lt94E,plateau_var_red_pct,west_var_red_pct,east_var_red_pct,west_share_of_abs_var_drop_pct,west_boot_SD_new_TgC_yr,west_boot_SD_red_pct,west_total_SD_new_TgC_yr,west_total_SD_red_pct,west_sampling_MDF80_TgC_yr,west_sampling_MDF80_gCm2yr,west_cal0478_var_red_pct,west_cal0478_total_SD_red_pct
+1,35.625,91.375,True,72.4,74.5,40.2,96.1,7.93,49.5,25.77,11.5,22.2,30.6,35.6,5.3
+2,36.875,86.875,True,81.7,82.4,51.0,95.6,6.58,58.1,25.39,12.8,18.4,25.3,39.4,5.9
+3,34.375,89.125,True,85.9,86.6,53.8,95.6,5.75,63.4,25.18,13.5,16.1,22.1,41.4,6.2
+4,34.125,95.875,False,89.0,87.4,74.0,94.1,5.57,64.5,25.14,13.6,15.6,21.4,41.8,6.3
+5,35.625,88.125,True,91.0,90.9,74.4,94.3,4.73,69.9,24.97,14.2,13.3,18.2,43.5,6.5

@@ -1,0 +1,103 @@
+{
+  "cross_family_stability_P4": {
+    "top_decile_overlap_RF_vs_GBDT_pct": 80.43,
+    "top_decile_jaccard_pct": 67.26,
+    "full_grid_spearman_rank_corr": 0.991,
+    "mean_dissimilarity_DI_in_top_decile": 0.546,
+    "mean_dissimilarity_DI_in_remaining_90pct": 0.492,
+    "extrapolation_enrichment_ratio": 1.11,
+    "outside_AOA_share_in_top_decile_pct": 3.56,
+    "outside_AOA_share_overall_pct": 9.34
+  },
+  "single_and_network_uncertainty_reduction_H4": {
+    "max_single_new_tower_epistemic_variance_reduction_pct": 38.01,
+    "max_single_new_tower_epistemic_sd_reduction_pct": 21.27,
+    "sequential_5_tower_network": [
+      {
+        "rank": 1,
+        "zone_name": "Western Qiangtang / Ngari Arid Permafrost",
+        "lat": 34.625,
+        "lon": 82.875,
+        "dist_to_nearest_pf_tower_km": 567.5,
+        "dissimilarity_index_DI": 0.483,
+        "soc_t_ha": 225.1,
+        "marginal_epistemic_variance_reduction_pct": 38.14,
+        "cumulative_epistemic_variance_reduction_pct": 38.14,
+        "cumulative_epistemic_sd_reduction_pct": 21.35
+      },
+      {
+        "rank": 2,
+        "zone_name": "Three-River Headwaters / Bayan Har Permafrost",
+        "lat": 32.125,
+        "lon": 95.375,
+        "dist_to_nearest_pf_tower_km": 335.4,
+        "dissimilarity_index_DI": 0.599,
+        "soc_t_ha": 318.8,
+        "marginal_epistemic_variance_reduction_pct": 12.33,
+        "cumulative_epistemic_variance_reduction_pct": 50.47,
+        "cumulative_epistemic_sd_reduction_pct": 29.62
+      },
+      {
+        "rank": 3,
+        "zone_name": "Central-Northern Qiangtang Continuous Permafrost",
+        "lat": 35.625,
+        "lon": 88.375,
+        "dist_to_nearest_pf_tower_km": 270.9,
+        "dissimilarity_index_DI": 0.414,
+        "soc_t_ha": 309.5,
+        "marginal_epistemic_variance_reduction_pct": 10.41,
+        "cumulative_epistemic_variance_reduction_pct": 60.87,
+        "cumulative_epistemic_sd_reduction_pct": 37.45
+      },
+      {
+        "rank": 4,
+        "zone_name": "Western Qiangtang / Ngari Arid Permafrost",
+        "lat": 35.875,
+        "lon": 79.125,
+        "dist_to_nearest_pf_tower_km": 924.0,
+        "dissimilarity_index_DI": 0.643,
+        "soc_t_ha": 210.8,
+        "marginal_epistemic_variance_reduction_pct": 5.61,
+        "cumulative_epistemic_variance_reduction_pct": 66.49,
+        "cumulative_epistemic_sd_reduction_pct": 42.11
+      },
+      {
+        "rank": 5,
+        "zone_name": "Central-Southern Qiangtang Alpine Steppe Permafrost",
+        "lat": 30.125,
+        "lon": 86.125,
+        "dist_to_nearest_pf_tower_km": 431.9,
+        "dissimilarity_index_DI": 0.466,
+        "soc_t_ha": 202.1,
+        "marginal_epistemic_variance_reduction_pct": 3.39,
+        "cumulative_epistemic_variance_reduction_pct": 69.88,
+        "cumulative_epistemic_sd_reduction_pct": 45.11
+      }
+    ]
+  },
+  "negative_control_check": {
+    "n_negative_control_cells": 141,
+    "share_falling_in_top_decile_pct": 4.96,
+    "mean_priority_percentile": 47.67,
+    "passed_negative_control": true
+  },
+  "loso_variance_reduction_calibration": {
+    "n_permafrost_towers_tested": 15,
+    "spearman_rank_corr_pred_vs_actual": 0.7798,
+    "pearson_corr_pred_vs_actual": 0.7943,
+    "top_empirical_value_existing_tower": {
+      "site_id": "QTP_LIU_TGL",
+      "subdomain": "Strict_28_38N_Permafrost",
+      "lat": 33.072,
+      "lon": 91.939,
+      "predicted_dVar_Tg2": 51.7057,
+      "actual_posterior_dVar_Tg2": 31.0976,
+      "actual_variance_reduction_pct": 14.95
+    }
+  },
+  "hypothesis_evaluation_WP5": {
+    "P4_meets_70pct_overlap_and_extrapolation_concentration": true,
+    "P4_falsified_below_40pct": false,
+    "H4_Observation_Priority_supported": true
+  }
+}

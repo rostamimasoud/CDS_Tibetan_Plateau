@@ -1,0 +1,744 @@
+{
+  "P1_chen2025_study_level_warming": {
+    "n_independent_studies_total": 16,
+    "n_unique_locations": 15,
+    "n_nested_rows_total": 85,
+    "study_level_ER": {
+      "k_studies": 15,
+      "mean_pct_per_C": 13.18,
+      "median_pct_per_C": 11.26,
+      "boot_95ci_mean_pct_per_C": [
+        4.91,
+        21.9
+      ],
+      "pct_studies_ER_increased": 80.0
+    },
+    "study_level_NEE": {
+      "k_studies": 15,
+      "n_studies_shifted_toward_emission": 7,
+      "pct_studies_shifted_toward_emission": 46.7,
+      "n_studies_flipped_sink_to_source": 0,
+      "pct_studies_flipped_sink_to_source": 0.0,
+      "k_umol_studies": 12,
+      "median_dNEE_gCm2mo_per_C": -4.41
+    },
+    "row_level_reference": {
+      "n_NEE_rows_all_units": 76,
+      "pct_rows_shifted_toward_emission": 57.9,
+      "n_rows_flipped_sink_to_source": 10,
+      "pct_rows_flipped_sink_to_source": 13.2
+    }
+  },
+  "P2_wang2026_shuanghu_exclusion_sensitivity": {
+    "primary_with_Wang2026_converted": {
+      "n_qtp_obs": 2100,
+      "n_pf_sites": 11,
+      "common_10site_LOSO_RMSE": 17.32,
+      "common_10site_LOSO_R2": 0.5205,
+      "mean_raw_NEE_TgC_yr": -21.37,
+      "mean_reconciled_NEE_TgC_yr": -38.57,
+      "mean_total_budget_TgC_yr": -38.46,
+      "delta_vs_primary_TgC_yr": 0.0
+    },
+    "exclude_all_Wang2026_11sites": {
+      "n_qtp_obs": 1676,
+      "n_pf_sites": 10,
+      "common_10site_LOSO_RMSE": 17.13,
+      "common_10site_LOSO_R2": 0.531,
+      "mean_raw_NEE_TgC_yr": -33.49,
+      "mean_reconciled_NEE_TgC_yr": -44.55,
+      "mean_total_budget_TgC_yr": -44.44,
+      "delta_vs_primary_TgC_yr": -5.98
+    },
+    "raw_unconverted_Wang2026_umol": {
+      "n_qtp_obs": 2100,
+      "n_pf_sites": 11,
+      "common_10site_LOSO_RMSE": 17.5,
+      "common_10site_LOSO_R2": 0.5107,
+      "mean_raw_NEE_TgC_yr": -21.18,
+      "mean_reconciled_NEE_TgC_yr": -38.32,
+      "mean_total_budget_TgC_yr": -38.2,
+      "delta_vs_primary_TgC_yr": 0.26
+    }
+  },
+  "P3_multiscale_windows_and_breakpoints": {
+    "windows": [
+      {
+        "window": "2001-2025 (Full 25 yr)",
+        "n_years": 25,
+        "mean_TgC_yr": -37.95,
+        "iav_sd_TgC_yr": 9.22,
+        "gaussian_90_interval_TgC_yr": [
+          -91.64,
+          15.74
+        ],
+        "P_norm_ge0_pct": 12.25
+      },
+      {
+        "window": "2001-2010 (Early 10 yr)",
+        "n_years": 10,
+        "mean_TgC_yr": -31.04,
+        "iav_sd_TgC_yr": 7.6,
+        "gaussian_90_interval_TgC_yr": [
+          -84.72,
+          22.65
+        ],
+        "P_norm_ge0_pct": 17.08
+      },
+      {
+        "window": "2016-2025 (Recent 10 yr)",
+        "n_years": 10,
+        "mean_TgC_yr": -42.85,
+        "iav_sd_TgC_yr": 7.7,
+        "gaussian_90_interval_TgC_yr": [
+          -96.53,
+          10.84
+        ],
+        "P_norm_ge0_pct": 9.46
+      },
+      {
+        "window": "2021-2025 (Recent 5 yr)",
+        "n_years": 5,
+        "mean_TgC_yr": -47.18,
+        "iav_sd_TgC_yr": 7.52,
+        "gaussian_90_interval_TgC_yr": [
+          -100.86,
+          6.51
+        ],
+        "P_norm_ge0_pct": 7.42
+      }
+    ],
+    "annual_P_norm_ge0_range_pct": [
+      4.1,
+      26.0
+    ],
+    "pettitt_changepoint": {
+      "year": 2008,
+      "K_stat": 126.0,
+      "p_approx": 0.0057,
+      "direction": "stronger_sink_after"
+    },
+    "piecewise_breakpoint": {
+      "best_year": 2010,
+      "pre_slope_TgC_yr2": -1.946,
+      "post_slope_TgC_yr2": -0.434
+    },
+    "annual_probabilities": [
+      {
+        "year": 2001,
+        "budget_TgC": -21.0,
+        "P_norm_ge0_pct": 26.0
+      },
+      {
+        "year": 2002,
+        "budget_TgC": -27.33,
+        "P_norm_ge0_pct": 20.1
+      },
+      {
+        "year": 2003,
+        "budget_TgC": -23.57,
+        "P_norm_ge0_pct": 23.5
+      },
+      {
+        "year": 2004,
+        "budget_TgC": -27.37,
+        "P_norm_ge0_pct": 20.1
+      },
+      {
+        "year": 2005,
+        "budget_TgC": -27.37,
+        "P_norm_ge0_pct": 20.1
+      },
+      {
+        "year": 2006,
+        "budget_TgC": -37.94,
+        "P_norm_ge0_pct": 12.3
+      },
+      {
+        "year": 2007,
+        "budget_TgC": -30.03,
+        "P_norm_ge0_pct": 17.9
+      },
+      {
+        "year": 2008,
+        "budget_TgC": -31.58,
+        "P_norm_ge0_pct": 16.7
+      },
+      {
+        "year": 2009,
+        "budget_TgC": -38.21,
+        "P_norm_ge0_pct": 12.1
+      },
+      {
+        "year": 2010,
+        "budget_TgC": -45.97,
+        "P_norm_ge0_pct": 8.0
+      },
+      {
+        "year": 2011,
+        "budget_TgC": -36.67,
+        "P_norm_ge0_pct": 13.1
+      },
+      {
+        "year": 2012,
+        "budget_TgC": -36.99,
+        "P_norm_ge0_pct": 12.9
+      },
+      {
+        "year": 2013,
+        "budget_TgC": -45.08,
+        "P_norm_ge0_pct": 8.4
+      },
+      {
+        "year": 2014,
+        "budget_TgC": -52.68,
+        "P_norm_ge0_pct": 5.3
+      },
+      {
+        "year": 2015,
+        "budget_TgC": -38.47,
+        "P_norm_ge0_pct": 11.9
+      },
+      {
+        "year": 2016,
+        "budget_TgC": -39.88,
+        "P_norm_ge0_pct": 11.1
+      },
+      {
+        "year": 2017,
+        "budget_TgC": -31.76,
+        "P_norm_ge0_pct": 16.5
+      },
+      {
+        "year": 2018,
+        "budget_TgC": -43.2,
+        "P_norm_ge0_pct": 9.3
+      },
+      {
+        "year": 2019,
+        "budget_TgC": -33.87,
+        "P_norm_ge0_pct": 15.0
+      },
+      {
+        "year": 2020,
+        "budget_TgC": -43.88,
+        "P_norm_ge0_pct": 8.9
+      },
+      {
+        "year": 2021,
+        "budget_TgC": -47.95,
+        "P_norm_ge0_pct": 7.1
+      },
+      {
+        "year": 2022,
+        "budget_TgC": -51.1,
+        "P_norm_ge0_pct": 5.9
+      },
+      {
+        "year": 2023,
+        "budget_TgC": -36.93,
+        "P_norm_ge0_pct": 12.9
+      },
+      {
+        "year": 2024,
+        "budget_TgC": -56.64,
+        "P_norm_ge0_pct": 4.1
+      },
+      {
+        "year": 2025,
+        "budget_TgC": -43.26,
+        "P_norm_ge0_pct": 9.3
+      }
+    ]
+  },
+  "P4_bootstrap_convergence_and_coverage": {
+    "bootstrap_convergence": [
+      {
+        "B_resamples": 30,
+        "raw_boot_SD_TgC_yr": 20.42,
+        "calibrated_sigma_boot_TgC_yr": 20.42,
+        "total_SD_TgC_yr": 32.08,
+        "gaussian_90_interval": [
+          -90.71,
+          14.81
+        ],
+        "empirical_boot_p05_p95_shifted": [
+          -68.99,
+          -8.25
+        ],
+        "P_norm_ge0_pct": 11.84
+      },
+      {
+        "B_resamples": 50,
+        "raw_boot_SD_TgC_yr": 19.1,
+        "calibrated_sigma_boot_TgC_yr": 19.1,
+        "total_SD_TgC_yr": 31.25,
+        "gaussian_90_interval": [
+          -89.35,
+          13.45
+        ],
+        "empirical_boot_p05_p95_shifted": [
+          -69.56,
+          -9.84
+        ],
+        "P_norm_ge0_pct": 11.23
+      },
+      {
+        "B_resamples": 75,
+        "raw_boot_SD_TgC_yr": 18.53,
+        "calibrated_sigma_boot_TgC_yr": 18.53,
+        "total_SD_TgC_yr": 30.91,
+        "gaussian_90_interval": [
+          -88.79,
+          12.89
+        ],
+        "empirical_boot_p05_p95_shifted": [
+          -69.54,
+          -8.07
+        ],
+        "P_norm_ge0_pct": 10.97
+      },
+      {
+        "B_resamples": 100,
+        "raw_boot_SD_TgC_yr": 18.85,
+        "calibrated_sigma_boot_TgC_yr": 18.85,
+        "total_SD_TgC_yr": 31.1,
+        "gaussian_90_interval": [
+          -89.1,
+          13.2
+        ],
+        "empirical_boot_p05_p95_shifted": [
+          -71.84,
+          -9.58
+        ],
+        "P_norm_ge0_pct": 11.12
+      }
+    ],
+    "rf_vs_gbdt_bootstrap_corr_r": 0.769,
+    "rf_minus_gbdt_spread_SD_across_B100": 14.34,
+    "loso_empirical_PI_coverage_extended_600mo": {
+      "within_nominal_90pct_band_pct": 93.0,
+      "within_nominal_95pct_band_pct": 96.0
+    }
+  },
+  "P5_annual_loso_and_paired_cis": {
+    "annual_site_year_LOSO_ge10mo": {
+      "n_site_years": 44,
+      "n_sites": 9,
+      "RMSE_gCm2yr": 115.1,
+      "M0_RMSE_gCm2yr": 136.5,
+      "Bias_gCm2yr": 3.3,
+      "R2": 0.309,
+      "Pearson_r": 0.578,
+      "sign_accuracy_primary_pct": 75.0,
+      "sign_accuracy_m0_pct": 70.5,
+      "n_obs_source_siteyears": 12,
+      "source_recall_pct": 8.3
+    },
+    "site_climatology_12mo_LOSO": {
+      "n_sites": 10,
+      "RMSE_gCm2yr": 87.2,
+      "Bias_gCm2yr": 0.2,
+      "Pearson_r": 0.494,
+      "sign_accuracy_pct": 90.0,
+      "per_site_table": [
+        {
+          "site_id": "QTP_BLH_Yun",
+          "subdomain": "Strict_28_38N_Permafrost",
+          "n_months": 116,
+          "obs_ann_clim": -3.3,
+          "pred_ann_clim": -47.0,
+          "m0_ann_clim": -58.7,
+          "sign_match": true
+        },
+        {
+          "site_id": "QTP_CN-Dsh",
+          "subdomain": "Qilian_Extended_Permafrost",
+          "n_months": 125,
+          "obs_ann_clim": -284.6,
+          "pred_ann_clim": -169.8,
+          "m0_ann_clim": -87.3,
+          "sign_match": true
+        },
+        {
+          "site_id": "QTP_CN-Jng",
+          "subdomain": "Strict_28_38N_Permafrost",
+          "n_months": 70,
+          "obs_ann_clim": -106.8,
+          "pred_ann_clim": -142.4,
+          "m0_ann_clim": -92.0,
+          "sign_match": true
+        },
+        {
+          "site_id": "QTP_CN-You",
+          "subdomain": "Qilian_Extended_Permafrost",
+          "n_months": 118,
+          "obs_ann_clim": -135.1,
+          "pred_ann_clim": -64.9,
+          "m0_ann_clim": -151.0,
+          "sign_match": true
+        },
+        {
+          "site_id": "QTP_LIU_SL",
+          "subdomain": "Qilian_Extended_Permafrost",
+          "n_months": 36,
+          "obs_ann_clim": -43.7,
+          "pred_ann_clim": -160.7,
+          "m0_ann_clim": -106.3,
+          "sign_match": true
+        },
+        {
+          "site_id": "QTP_LIU_TGL",
+          "subdomain": "Strict_28_38N_Permafrost",
+          "n_months": 60,
+          "obs_ann_clim": 59.1,
+          "pred_ann_clim": -95.2,
+          "m0_ann_clim": -110.8,
+          "sign_match": false
+        },
+        {
+          "site_id": "QTP_LIU_TGLW",
+          "subdomain": "Strict_28_38N_Permafrost",
+          "n_months": 16,
+          "obs_ann_clim": -115.7,
+          "pred_ann_clim": -11.5,
+          "m0_ann_clim": 6.2,
+          "sign_match": true
+        },
+        {
+          "site_id": "QTP_LIU_TTL",
+          "subdomain": "Strict_28_38N_Permafrost",
+          "n_months": 12,
+          "obs_ann_clim": -67.5,
+          "pred_ann_clim": -104.4,
+          "m0_ann_clim": -93.0,
+          "sign_match": true
+        },
+        {
+          "site_id": "QTP_LIU_XYH",
+          "subdomain": "Strict_28_38N_Permafrost",
+          "n_months": 16,
+          "obs_ann_clim": -196.6,
+          "pred_ann_clim": -141.4,
+          "m0_ann_clim": -44.6,
+          "sign_match": true
+        },
+        {
+          "site_id": "QTP_W15_Shuanghu",
+          "subdomain": "Strict_28_38N_Permafrost",
+          "n_months": 26,
+          "obs_ann_clim": 12.1,
+          "pred_ann_clim": 56.9,
+          "m0_ann_clim": -71.4,
+          "sign_match": true
+        }
+      ]
+    },
+    "deseasonalized_monthly_anomaly": {
+      "domain_deseasonalized_r_primary": 0.313,
+      "domain_deseasonalized_R2_primary": 0.086,
+      "domain_deseasonalized_r_M0": 0.11,
+      "within_site_interannual_anomaly_r": -0.027,
+      "n_within_site_anomaly_obs": 566
+    },
+    "paired_site_bootstrap_extended_11sites": {
+      "vs_M0_NaiveArctic_5km": {
+        "primary_RMSE": 17.12,
+        "baseline_RMSE": 20.57,
+        "delta_RMSE": -3.45,
+        "pct_gain": 16.76,
+        "paired_site_boot_95ci_delta_RMSE": [
+          -6.59,
+          -0.49
+        ],
+        "P_primary_better_pct": 99.2
+      },
+      "vs_M2_TargetOnly_5km": {
+        "primary_RMSE": 17.12,
+        "baseline_RMSE": 19.78,
+        "delta_RMSE": -2.66,
+        "pct_gain": 13.44,
+        "paired_site_boot_95ci_delta_RMSE": [
+          -4.76,
+          -0.18
+        ],
+        "P_primary_better_pct": 98.3
+      },
+      "vs_M3_PooledQTP_5km": {
+        "primary_RMSE": 17.12,
+        "baseline_RMSE": 20.5,
+        "delta_RMSE": -3.38,
+        "pct_gain": 16.5,
+        "paired_site_boot_95ci_delta_RMSE": [
+          -5.94,
+          -0.05
+        ],
+        "P_primary_better_pct": 97.7
+      },
+      "vs_5km_HierRF": {
+        "primary_RMSE": 17.12,
+        "baseline_RMSE": 19.1,
+        "delta_RMSE": -1.98,
+        "pct_gain": 10.39,
+        "paired_site_boot_95ci_delta_RMSE": [
+          -3.92,
+          -0.06
+        ],
+        "P_primary_better_pct": 97.9
+      }
+    },
+    "paired_site_bootstrap_strict_8sites": {
+      "vs_M0_NaiveArctic_5km": {
+        "primary_RMSE": 18.75,
+        "baseline_RMSE": 21.33,
+        "delta_RMSE": -2.59,
+        "pct_gain": 12.12,
+        "paired_site_boot_95ci_delta_RMSE": [
+          -4.21,
+          -2.08
+        ],
+        "P_primary_better_pct": 100.0
+      },
+      "vs_M2_TargetOnly_5km": {
+        "primary_RMSE": 18.75,
+        "baseline_RMSE": 19.23,
+        "delta_RMSE": -0.48,
+        "pct_gain": 2.5,
+        "paired_site_boot_95ci_delta_RMSE": [
+          -4.04,
+          2.48
+        ],
+        "P_primary_better_pct": 60.0
+      },
+      "vs_M3_PooledQTP_5km": {
+        "primary_RMSE": 18.75,
+        "baseline_RMSE": 19.09,
+        "delta_RMSE": -0.34,
+        "pct_gain": 1.77,
+        "paired_site_boot_95ci_delta_RMSE": [
+          -2.76,
+          1.99
+        ],
+        "P_primary_better_pct": 63.1
+      },
+      "vs_5km_HierRF": {
+        "primary_RMSE": 18.75,
+        "baseline_RMSE": 18.89,
+        "delta_RMSE": -0.14,
+        "pct_gain": 0.74,
+        "paired_site_boot_95ci_delta_RMSE": [
+          -2.73,
+          1.17
+        ],
+        "P_primary_better_pct": 57.7
+      }
+    }
+  },
+  "P6_common_window_cross_product": {
+    "common_2002_2021_20yr": {
+      "Primary_Footprint_Adapted": {
+        "independence_class": "Primary",
+        "mean_TgC_yr": -36.99,
+        "iav_sd_TgC_yr": 7.9,
+        "iav_r_vs_primary": 1.0,
+        "theil_sen_slope_TgC_yr2": -1.038,
+        "mk_p": 0.0019
+      },
+      "Liu_5Alg_Ensemble": {
+        "independence_class": "Shared towers & ERA5/MODIS",
+        "mean_TgC_yr": -28.77,
+        "iav_sd_TgC_yr": 5.0,
+        "iav_r_vs_primary": 0.612,
+        "theil_sen_slope_TgC_yr2": -0.417,
+        "mk_p": 0.0344
+      },
+      "CAMS_v25r1_Posterior": {
+        "independence_class": "Independent (atm. inversion)",
+        "mean_TgC_yr": -2.9,
+        "iav_sd_TgC_yr": 1.97,
+        "iav_r_vs_primary": -0.098,
+        "theil_sen_slope_TgC_yr2": -0.063,
+        "mk_p": 0.332
+      },
+      "TPG_NEE_v1": {
+        "independence_class": "Shared QTP towers",
+        "mean_TgC_yr": -1.44,
+        "iav_sd_TgC_yr": 5.44,
+        "iav_r_vs_primary": 0.55,
+        "theil_sen_slope_TgC_yr2": -0.607,
+        "mk_p": 0.0066
+      },
+      "FLUXCOM_X": {
+        "independence_class": "Shared FLUXNET & ERA5",
+        "mean_TgC_yr": -34.66,
+        "iav_sd_TgC_yr": 5.44,
+        "iav_r_vs_primary": -0.019,
+        "theil_sen_slope_TgC_yr2": -0.296,
+        "mk_p": 0.332
+      },
+      "QTP_Grassland_NEP_as_NEE": {
+        "independence_class": "Shared regional grassland data (Reco>GPP)",
+        "mean_TgC_yr": 37.23,
+        "iav_sd_TgC_yr": 9.08,
+        "iav_r_vs_primary": -0.404,
+        "theil_sen_slope_TgC_yr2": 0.055,
+        "mk_p": 0.4893
+      }
+    },
+    "common_2010_2019_10yr": {
+      "Primary_Footprint_Adapted": {
+        "independence_class": "Primary",
+        "mean_TgC_yr": -40.46,
+        "iav_sd_TgC_yr": 6.31,
+        "iav_r_vs_primary": 1.0,
+        "theil_sen_slope_TgC_yr2": 0.445,
+        "mk_p": 0.6122
+      },
+      "Liu_5Alg_Ensemble": {
+        "independence_class": "Shared towers & ERA5/MODIS",
+        "mean_TgC_yr": -29.77,
+        "iav_sd_TgC_yr": 4.65,
+        "iav_r_vs_primary": 0.3,
+        "theil_sen_slope_TgC_yr2": 0.06,
+        "mk_p": 0.7614
+      },
+      "CAMS_v25r1_Posterior": {
+        "independence_class": "Independent (atm. inversion)",
+        "mean_TgC_yr": -2.78,
+        "iav_sd_TgC_yr": 2.32,
+        "iav_r_vs_primary": -0.326,
+        "theil_sen_slope_TgC_yr2": -0.335,
+        "mk_p": 0.4767
+      },
+      "TPG_NEE_v1": {
+        "independence_class": "Shared QTP towers",
+        "mean_TgC_yr": -2.68,
+        "iav_sd_TgC_yr": 5.1,
+        "iav_r_vs_primary": 0.118,
+        "theil_sen_slope_TgC_yr2": 0.049,
+        "mk_p": 0.4767
+      },
+      "FLUXCOM_X": {
+        "independence_class": "Shared FLUXNET & ERA5",
+        "mean_TgC_yr": -33.22,
+        "iav_sd_TgC_yr": 4.84,
+        "iav_r_vs_primary": -0.741,
+        "theil_sen_slope_TgC_yr2": -0.453,
+        "mk_p": 0.7614
+      },
+      "QTP_Grassland_NEP_as_NEE": {
+        "independence_class": "Shared regional grassland data (Reco>GPP)",
+        "mean_TgC_yr": 38.23,
+        "iav_sd_TgC_yr": 9.36,
+        "iav_r_vs_primary": -0.545,
+        "theil_sen_slope_TgC_yr2": -1.885,
+        "mk_p": 0.6122
+      },
+      "GCAS2021_Posterior": {
+        "independence_class": "Independent (satellite inversion)",
+        "mean_TgC_yr": -6.51,
+        "iav_sd_TgC_yr": 3.34,
+        "iav_r_vs_primary": -0.215,
+        "theil_sen_slope_TgC_yr2": 0.707,
+        "mk_p": 0.2595
+      }
+    }
+  },
+  "P7_controlled_space_for_time": {
+    "controlled_identical_sample_linear_ridge": {
+      "n_multiyear_sites": 27,
+      "n_site_months": 1832,
+      "pooled_slope_TgC_yr2": -1.641,
+      "pooled_95ci": [
+        -2.162,
+        -1.239
+      ],
+      "within_site_slope_TgC_yr2": -1.557,
+      "within_site_95ci": [
+        -2.022,
+        -0.903
+      ],
+      "trend_diff_pooled_minus_within_TgC_yr2": -0.083,
+      "trend_diff_95ci": [
+        -0.825,
+        0.175
+      ],
+      "inflation_ratio_pooled_over_within": 1.05,
+      "inflation_ratio_95ci": [
+        0.9,
+        1.85
+      ],
+      "ndvi_coef_pooled_vs_within": [
+        -16.003,
+        -23.104
+      ]
+    },
+    "multi_cutoff_temporal_splits": {
+      "le_2008": {
+        "n_obs": 308,
+        "n_sites": 8,
+        "pooled_slope_TgC_yr2": -1.509,
+        "within_site_slope_TgC_yr2": -2.17,
+        "ratio_full_pooled_over_cutoff_within": 0.76
+      },
+      "le_2010": {
+        "n_obs": 509,
+        "n_sites": 12,
+        "pooled_slope_TgC_yr2": -1.978,
+        "within_site_slope_TgC_yr2": -2.026,
+        "ratio_full_pooled_over_cutoff_within": 0.81
+      },
+      "le_2012": {
+        "n_obs": 647,
+        "n_sites": 12,
+        "pooled_slope_TgC_yr2": -2.131,
+        "within_site_slope_TgC_yr2": -2.249,
+        "ratio_full_pooled_over_cutoff_within": 0.73
+      },
+      "le_2015": {
+        "n_obs": 962,
+        "n_sites": 20,
+        "pooled_slope_TgC_yr2": -2.036,
+        "within_site_slope_TgC_yr2": -1.731,
+        "ratio_full_pooled_over_cutoff_within": 0.95
+      }
+    }
+  },
+  "P8_wp5_magnitude_and_duration": {
+    "loso_magnitude_calibration": {
+      "n_unique_pf_sites": 11,
+      "spearman_rho": 0.7273,
+      "pearson_r": 0.8889,
+      "ols_slope_actual_on_pred": 0.466,
+      "ols_intercept_Tg2": 0.121,
+      "sum_actual_over_sum_pred_ratio": 0.478,
+      "calibration_note": "One-step Schur predictions systematically exceed empirical held-out variance drops (OLS slope ~0.46, ratio ~0.48), indicating baseline GP reductions are upper-bound conditional estimates."
+    },
+    "observation_duration_sensitivity": [
+      {
+        "observation_duration_yr": 1.0,
+        "new_tower_sigma_obs": 16.0,
+        "epistemic_var_red_1tower_pct": 43.8,
+        "epistemic_var_red_5tower_pct": 74.7,
+        "total_5comp_sd_red_1tower_pct": 9.8,
+        "total_5comp_sd_red_5tower_pct": 17.4
+      },
+      {
+        "observation_duration_yr": 3.0,
+        "new_tower_sigma_obs": 9.24,
+        "epistemic_var_red_1tower_pct": 47.7,
+        "epistemic_var_red_5tower_pct": 78.6,
+        "total_5comp_sd_red_1tower_pct": 10.7,
+        "total_5comp_sd_red_5tower_pct": 18.4
+      },
+      {
+        "observation_duration_yr": 5.0,
+        "new_tower_sigma_obs": 7.16,
+        "epistemic_var_red_1tower_pct": 48.6,
+        "epistemic_var_red_5tower_pct": 79.4,
+        "total_5comp_sd_red_1tower_pct": 11.0,
+        "total_5comp_sd_red_5tower_pct": 18.6
+      }
+    ]
+  }
+}

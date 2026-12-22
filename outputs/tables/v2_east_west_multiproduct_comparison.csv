@@ -1,0 +1,11 @@
+product,west_mean_gCm2yr,west_budget_TgC_yr,east_mean_gCm2yr,east_budget_TgC_yr,west_minus_east_gCm2yr,east_share_of_total_sink_pct
+Primary_E0_Anchored,1.8,1.31,-79.25,-22.03,81.04,106.3
+RF_Only_46,-16.2,-11.78,-74.45,-20.7,58.26,63.7
+GBDT_Only_46,17.01,12.37,-82.52,-22.94,99.53,217.0
+Clean35_ExclWang2026,-12.61,-9.17,-88.71,-24.66,76.1,72.9
+Naive_PanArctic_M0,-56.34,-40.97,-56.51,-15.71,0.17,27.7
+Coarse_5km_V1,-38.69,-28.13,-94.26,-26.2,55.57,48.2
+Liu2025_5Alg_Ensemble,-16.41,-9.86,-72.39,-19.59,55.98,66.5
+TPG_NEE_v1,23.13,13.07,-60.6,-15.37,83.73,666.8
+FLUXCOM_X,-2.81,-2.03,-117.29,-32.6,114.47,94.1
+QTP_Grassland_negNEP,60.78,35.61,14.76,3.39,46.03,

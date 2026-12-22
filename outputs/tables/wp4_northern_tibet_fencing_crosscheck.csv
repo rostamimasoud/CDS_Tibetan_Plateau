@@ -1,0 +1,7 @@
+county,grassland_type,n_paired_sites,lat,lon,field_stocking_rate_heads_ha,grid_LHGI_v3,modeled_grazed_NEE_gCm2yr,modeled_fenced_zeroGraz_NEE_gCm2yr,grazing_induced_dNEE_gCm2yr
+Nagqu,AM,3,31.5,91.72,0.56,1.308,-162.85,-165.09,2.24
+Amdo,AM,2,32.0,91.87,0.12,0.589,-84.02,-88.76,4.74
+Nyima,AS,3,31.8,88.33,0.15,0.441,-78.18,-73.89,-4.28
+Baingoin,AS,3,31.4,90.56,0.39,0.719,-126.59,-127.26,0.67
+Gêrzê,DS,2,32.11,84.64,0.05,0.163,-56.68,-57.07,0.39
+Gê’gyai,DS,2,32.05,84.36,0.16,0.131,-58.06,-57.38,-0.68

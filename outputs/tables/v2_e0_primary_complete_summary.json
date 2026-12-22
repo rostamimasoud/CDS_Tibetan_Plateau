@@ -1,0 +1,317 @@
+{
+  "headline_E0_primary_2001_2025": {
+    "NEE_anchored_TgC_yr": -20.72,
+    "GPP_anchored_TgC_yr": 325.56,
+    "Reco_anchored_TgC_yr": 304.84,
+    "mass_balance_err_TgC_yr": 1e-06,
+    "Fire_GFED_TgC_yr": 0.0485,
+    "RTS_TgC_yr": 0.0683,
+    "Total_Budget_TgC_yr": -20.6,
+    "areal_mean_NEE_gCm2yr": -20.62,
+    "LTV_dedup_sigma_sys_TgC_yr": 35.39,
+    "LTV_dedup_CI90_TgC_yr": [
+      -78.82,
+      37.61
+    ],
+    "LTV_dedup_P_norm_ge0_pct": 28.02,
+    "components_LTV_dedup": {
+      "sigma_within_family_boot_B100": 23.34,
+      "sigma_between_family_RF_GBDT_LTV": 12.14,
+      "sigma_transfer_dedup": 22.0,
+      "sigma_pred_expanded": 8.75,
+      "sigma_fire_rts": 0.14,
+      "variance_shares_pct": {
+        "boot_within_pct": 43.49,
+        "struct_LTV_pct": 11.76,
+        "transfer_dedup_pct": 38.64,
+        "pred_expanded_pct": 6.11,
+        "fire_rts_pct": 0.0016
+      }
+    },
+    "covariance_sensitivity_LTV": {
+      "rho_-0.30": {
+        "sigma_total": 17.68,
+        "CI90": [
+          -49.69,
+          8.48
+        ],
+        "P_norm_ge0_pct": 12.2
+      },
+      "rho_+0.00": {
+        "sigma_total": 35.39,
+        "CI90": [
+          -78.82,
+          37.61
+        ],
+        "P_norm_ge0_pct": 28.02
+      },
+      "rho_+0.25": {
+        "sigma_total": 45.12,
+        "CI90": [
+          -94.82,
+          53.61
+        ],
+        "P_norm_ge0_pct": 32.4
+      },
+      "rho_+0.50": {
+        "sigma_total": 53.1,
+        "CI90": [
+          -107.94,
+          66.73
+        ],
+        "P_norm_ge0_pct": 34.9
+      }
+    }
+  },
+  "multi_window_and_breakpoints_E0": {
+    "lag1_autocorr_r1": 0.567,
+    "annual_IAV_sd": 11.81,
+    "windows": {
+      "2001-2025": {
+        "mean_TgC_yr": -20.6,
+        "sigma_sys": 35.39,
+        "sigma_IAV_eff": 4.49,
+        "sigma_total": 35.68,
+        "CI90": [
+          -79.29,
+          38.08
+        ],
+        "P_norm_ge0_pct": 28.18
+      },
+      "2001-2010": {
+        "mean_TgC_yr": -11.12,
+        "sigma_sys": 35.39,
+        "sigma_IAV_eff": 7.1,
+        "sigma_total": 36.1,
+        "CI90": [
+          -70.5,
+          48.26
+        ],
+        "P_norm_ge0_pct": 37.9
+      },
+      "2016-2025": {
+        "mean_TgC_yr": -27.29,
+        "sigma_sys": 35.39,
+        "sigma_IAV_eff": 7.1,
+        "sigma_total": 36.1,
+        "CI90": [
+          -86.67,
+          32.08
+        ],
+        "P_norm_ge0_pct": 22.48
+      },
+      "2021-2025": {
+        "mean_TgC_yr": -32.18,
+        "sigma_sys": 35.39,
+        "sigma_IAV_eff": 10.05,
+        "sigma_total": 36.79,
+        "CI90": [
+          -92.69,
+          28.34
+        ],
+        "P_norm_ge0_pct": 19.09
+      }
+    },
+    "annual_P_norm_min_max_pct": [
+      11.6,
+      53.8
+    ],
+    "pettitt_test": {
+      "change_year": 2010,
+      "mean_before": -9.07,
+      "mean_after": -27.09,
+      "p_approx": 0.0026
+    },
+    "slope_pre2010_TgC_yr2": -2.88,
+    "slope_post2010_TgC_yr2": -0.58
+  },
+  "sensitivities_E0_TgC_yr": {
+    "Primary_E0_pf2010_vec": -20.6,
+    "pf2010_MCD12Q1_v1_mask": -20.71,
+    "Degraded_pf2020_vec_mask": -18.68,
+    "AOA_supported_only": -19.55,
+    "SFG_2010_vec_mask": -125.82,
+    "Zero_grazing_E0": -23.1,
+    "Grazing_effect_Obs_minus_Zero": 2.49,
+    "ERA5_winter_OLS_calibrated": -20.2,
+    "ERA5_winter_OLS_delta": 0.41,
+    "ERA5_winter_OLS_OctApr_release": 28.11,
+    "ERA5_winter_uniform_plus199K": -20.75,
+    "ERA5_winter_uniform_delta": -0.15,
+    "TrainPredict_seasonal_OLS_calibrated": -22.2,
+    "TrainPredict_seasonal_OLS_delta": -1.6
+  },
+  "seasonal_and_phenology_E0": {
+    "Oct_Apr_mean_TgC_yr": 27.7,
+    "Oct_Apr_pct_of_Summer_uptake": 51.6,
+    "Oct_Apr_trend": {
+      "slope_per_yr": -0.0191,
+      "mk_tau": 0.0072,
+      "mk_p": 0.9804
+    },
+    "May_Sep_mean_TgC_yr": 5.25,
+    "Jun_Aug_mean_TgC_yr": -53.67,
+    "cov_share_Oct_Apr_pct": 6.89,
+    "cov_share_Shoulder_pct": 22.48,
+    "cov_share_Summer_pct": 70.63,
+    "R2_Oct_Apr_pct": 26.5,
+    "R2_Shoulder_pct": 64.8,
+    "R2_Summer_pct": 93.1,
+    "corr_SOS_vs_May_NEE": 0.632,
+    "corr_EOS_vs_Sep_NEE": -0.647,
+    "corr_GSL_vs_Annual_NEE": -0.613,
+    "grazing_x_ft_factorial_E0": {
+      "low_grazResid_low_FT_gCm2yr": -31.36,
+      "low_grazResid_high_FT_gCm2yr": -16.73,
+      "high_grazResid_low_FT_gCm2yr": -34.71,
+      "high_grazResid_high_FT_gCm2yr": -10.16
+    }
+  },
+  "cross_product_common_windows_E0": {
+    "Primary_E0_2002_2021_mean": -19.56,
+    "Primary_E0_2002_2021_sd": 10.05,
+    "Primary_E0_2010_2019_mean": -24.42,
+    "Liu5_2002_2021_IAV_r": 0.56,
+    "Liu5_2010_2019_IAV_r": 0.133,
+    "TPG_NEE_2002_2021_IAV_r": 0.526,
+    "TPG_NEE_2010_2019_IAV_r": 0.005,
+    "TPG_NEE_seasonal_r": 0.966,
+    "FLUXCOMX_2002_2021_IAV_r": -0.019,
+    "FLUXCOMX_2010_2019_IAV_r": -0.793,
+    "FLUXCOMX_seasonal_r": 0.873,
+    "QTP_Grassland_2002_2021_IAV_r": -0.341,
+    "QTP_Grassland_2010_2019_IAV_r": -0.448,
+    "CAMS_2002_2021_IAV_r": -0.097,
+    "CAMS_2010_2019_IAV_r": -0.293,
+    "CAMS_seasonal_r": 0.987,
+    "GCAS_2010_2019_IAV_r": -0.291,
+    "GCAS_seasonal_r": 0.777
+  },
+  "wp5_synchronized_LTV_calibration": {
+    "boot_within_variance_share_pct": 43.49,
+    "loso_calibration_ratio": 0.478,
+    "loso_calibration_ols_slope": 0.466,
+    "table": [
+      {
+        "config": "Baseline (l_cov=2.6, l_geo=420km, w=0.65, sig=16)",
+        "overlap_pct": 96.8,
+        "uncal_GP_1t_pct": 43.7,
+        "uncal_GP_5t_pct": 74.4,
+        "cal_GP_1t_pct": 20.9,
+        "cal_GP_5t_pct": 35.6,
+        "uncal_TotSD_1t_pct": 10.0,
+        "uncal_TotSD_5t_pct": 17.75,
+        "cal_TotSD_1t_pct": 4.65,
+        "cal_TotSD_5t_pct": 8.06
+      },
+      {
+        "config": "Short lengthscale 0.5x (1.3, 210km)",
+        "overlap_pct": 95.4,
+        "uncal_GP_1t_pct": 32.3,
+        "uncal_GP_5t_pct": 62.3,
+        "cal_GP_1t_pct": 15.4,
+        "cal_GP_5t_pct": 29.8,
+        "uncal_TotSD_1t_pct": 7.29,
+        "uncal_TotSD_5t_pct": 14.62,
+        "cal_TotSD_1t_pct": 3.42,
+        "cal_TotSD_5t_pct": 6.7
+      },
+      {
+        "config": "Very short lengthscale 0.35x (0.91, 147km)",
+        "overlap_pct": 96.8,
+        "uncal_GP_1t_pct": 22.1,
+        "uncal_GP_5t_pct": 49.0,
+        "cal_GP_1t_pct": 10.6,
+        "cal_GP_5t_pct": 23.4,
+        "uncal_TotSD_1t_pct": 4.93,
+        "uncal_TotSD_5t_pct": 11.29,
+        "cal_TotSD_1t_pct": 2.32,
+        "cal_TotSD_5t_pct": 5.23
+      },
+      {
+        "config": "Long lengthscale 1.5x (3.9, 630km)",
+        "overlap_pct": 92.5,
+        "uncal_GP_1t_pct": 46.9,
+        "uncal_GP_5t_pct": 76.1,
+        "cal_GP_1t_pct": 22.4,
+        "cal_GP_5t_pct": 36.4,
+        "uncal_TotSD_1t_pct": 10.78,
+        "uncal_TotSD_5t_pct": 18.21,
+        "cal_TotSD_1t_pct": 5.0,
+        "cal_TotSD_5t_pct": 8.25
+      },
+      {
+        "config": "Equal cov/geo weights (w=0.50/0.50)",
+        "overlap_pct": 96.8,
+        "uncal_GP_1t_pct": 42.0,
+        "uncal_GP_5t_pct": 72.8,
+        "cal_GP_1t_pct": 20.1,
+        "cal_GP_5t_pct": 34.8,
+        "uncal_TotSD_1t_pct": 9.59,
+        "uncal_TotSD_5t_pct": 17.33,
+        "cal_TotSD_1t_pct": 4.47,
+        "cal_TotSD_5t_pct": 7.88
+      },
+      {
+        "config": "Covariate-heavy weights (w=0.80/0.20)",
+        "overlap_pct": 96.4,
+        "uncal_GP_1t_pct": 46.5,
+        "uncal_GP_5t_pct": 75.6,
+        "cal_GP_1t_pct": 22.2,
+        "cal_GP_5t_pct": 36.1,
+        "uncal_TotSD_1t_pct": 10.68,
+        "uncal_TotSD_5t_pct": 18.07,
+        "cal_TotSD_1t_pct": 4.96,
+        "cal_TotSD_5t_pct": 8.19
+      },
+      {
+        "config": "2x obs noise (sig_obs=32)",
+        "overlap_pct": 91.5,
+        "uncal_GP_1t_pct": 33.0,
+        "uncal_GP_5t_pct": 63.7,
+        "cal_GP_1t_pct": 15.8,
+        "cal_GP_5t_pct": 30.4,
+        "uncal_TotSD_1t_pct": 7.45,
+        "uncal_TotSD_5t_pct": 14.97,
+        "cal_TotSD_1t_pct": 3.49,
+        "cal_TotSD_5t_pct": 6.86
+      },
+      {
+        "config": "duration_1yr",
+        "overlap_pct": 96.8,
+        "uncal_GP_1t_pct": 43.8,
+        "uncal_GP_5t_pct": 74.7,
+        "cal_GP_1t_pct": 20.9,
+        "cal_GP_5t_pct": 35.7,
+        "uncal_TotSD_1t_pct": 10.03,
+        "uncal_TotSD_5t_pct": 17.83,
+        "cal_TotSD_1t_pct": 4.66,
+        "cal_TotSD_5t_pct": 8.09
+      },
+      {
+        "config": "duration_3yr",
+        "overlap_pct": 96.8,
+        "uncal_GP_1t_pct": 47.7,
+        "uncal_GP_5t_pct": 78.6,
+        "cal_GP_1t_pct": 22.8,
+        "cal_GP_5t_pct": 37.6,
+        "uncal_TotSD_1t_pct": 10.97,
+        "uncal_TotSD_5t_pct": 18.87,
+        "cal_TotSD_1t_pct": 5.09,
+        "cal_TotSD_5t_pct": 8.53
+      },
+      {
+        "config": "duration_5yr",
+        "overlap_pct": 96.8,
+        "uncal_GP_1t_pct": 48.6,
+        "uncal_GP_5t_pct": 79.4,
+        "cal_GP_1t_pct": 23.2,
+        "cal_GP_5t_pct": 38.0,
+        "uncal_TotSD_1t_pct": 11.19,
+        "uncal_TotSD_5t_pct": 19.09,
+        "cal_TotSD_1t_pct": 5.19,
+        "cal_TotSD_5t_pct": 8.62
+      }
+    ]
+  }
+}

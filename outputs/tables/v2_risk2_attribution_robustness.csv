@@ -1,0 +1,5 @@
+variant,mean_NEE_2001_2025_TgC_yr,mean_Total_2001_2025_TgC_yr,mean_2001_2010_TgC_yr,mean_2016_2025_TgC_yr,mean_2021_2025_TgC_yr,OctApr_mean_TgC_yr,JunAug_mean_TgC_yr,OctApr_offset_pct_of_Summer,OctApr_trend_p,IAV_cov_Summer_pct,IAV_cov_Shoulder_pct,IAV_cov_OctApr_pct,H2_falsified_Summer_gt_2x_OctApr,r_GSL_vs_Annual_NEE,r_SOS_vs_May_NEE,r_EOS_vs_Sep_NEE,Grazing_effect_Obs_minus_Zero_TgC_yr,FT_shift_under_HighGraz_gCm2yr,FT_shift_under_LowGraz_gCm2yr
+Primary_Ens46,-21.52,-21.4,-12.67,-27.26,-32.09,27.61,-53.76,51.4,0.3893,72.6,22.5,5.0,True,-0.6,0.623,-0.647,2.22,20.51,17.56
+RF_Only_46,-32.47,-32.36,-24.53,-38.68,-43.84,19.85,-54.01,36.8,0.3893,75.1,22.2,2.7,True,-0.621,0.572,-0.689,2.5,15.14,11.37
+GBDT_Only_46,-10.57,-10.45,-0.82,-15.84,-20.34,35.37,-53.51,66.1,0.1446,68.4,22.5,9.1,True,-0.56,0.627,-0.589,1.93,25.89,23.75
+Clean35_ExclWang2026,-33.83,-33.71,-24.67,-40.44,-45.37,33.97,-69.86,48.6,0.7128,73.3,22.4,4.4,True,-0.614,0.615,-0.693,0.66,17.58,13.03

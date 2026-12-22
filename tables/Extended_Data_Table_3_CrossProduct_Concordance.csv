@@ -1,0 +1,11 @@
+Product,Independence_class,Full_mean_TgCyr,Period,Mean_2002_2021_TgCyr,SD_2002_2021_TgCyr,IAV_r_2002_2021,Mean_2010_2019_TgCyr,IAV_r_2010_2019,West_minus_East_gCm2yr,West_vs_East_notes
+Primary NEE-Anchored Ensemble (E0),Primary,-20.60,2001-2025,-19.56,10.1,1.00,-24.42,1.00,81.0,+1.8 vs -79.3
+Liu et al. 5-Alg.,Class A: shared towers & ERA5,-29.44,2002-2022,-28.77,5.0,0.56,-29.77,0.13,56.0,-16.4 vs -72.4
+TPG-NEE v1.0,Class A: shared QTP towers,-2.15,2001-2023,-1.44,5.4,0.53,-2.68,0.01,83.7,+23.1 vs -60.6
+FLUXCOM-X,Class A: shared FLUXNET & ERA5,-34.64,2001-2021,-34.66,5.4,-0.02,-33.22,-0.79,114.5,-2.8 vs -117.3
+QTP Grassland -NEP,Class A: shared grassland (Reco 207.70 - GPP 170.11),37.59,2001-2021,37.23,9.1,-0.34,38.23,-0.45,46.0,+60.8 vs +14.8
+CAMS v25r1 Posterior,Class B: zero QTP towers,-2.47,2001-2025,-2.90,2.0,-0.10,-2.78,-0.29,7.6,-0.5 vs -8.0 (24/25 yr)
+GCAS2021 Posterior,Class B: zero QTP towers,-6.46,2010-2019,,,,-6.51,-0.29,15.6,-2.3 vs -17.9 (9/10 yr)
+CMIP6 CNRM-ESM2-1,Class B: prognostic ESM,-20.5,2001-2025,,,,,,16.6,M0 naive Arctic +0.2
+CMIP6 CanESM5,Class B: prognostic ESM,-6.3,2001-2025,,,,,,4.0,M0 naive Arctic +0.2
+CMIP6 IPSL-CM6A-LR,Class B: prognostic ESM,-0.2,2001-2025,,,,,,0.7,M0 naive Arctic +0.2

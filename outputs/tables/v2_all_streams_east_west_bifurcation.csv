@@ -1,0 +1,16 @@
+product,independence_class,period,west_mean_gCm2yr,west_budget_TgC_yr,east_mean_gCm2yr,east_budget_TgC_yr,total_budget_TgC_yr,west_minus_east_gCm2yr,east_share_of_total_sink_pct,east_to_west_sink_intensity_ratio,years_west_gt_east
+Primary_E0_Anchored,Primary_Study,2001-2025,1.8,1.31,-79.25,-22.03,-20.72,81.04,106.3,,
+RF_Only_46,Study_Variant,2001-2025,-16.2,-11.78,-74.45,-20.7,-32.48,58.26,63.7,,
+GBDT_Only_46,Study_Variant,2001-2025,17.01,12.37,-82.52,-22.94,-10.57,99.53,217.0,,
+Clean35_ExclWang2026,Study_Variant,2001-2025,-12.61,-9.17,-88.71,-24.66,-33.83,76.1,72.9,,
+Naive_PanArctic_M0,Naive_Arctic_Control,2001-2025,-56.34,-40.97,-56.51,-15.71,-56.68,0.17,27.7,,
+Coarse_5km_V1,Study_Baseline,2001-2025,-38.69,-28.13,-94.26,-26.2,-54.33,55.57,48.2,,
+Liu2025_5Alg_Ensemble,SharedTower_Upscaler,2002-2022,-16.41,-9.86,-72.39,-19.59,-29.45,55.98,66.5,,
+TPG_NEE_v1,SharedTower_Upscaler,2001-2023,23.13,13.07,-60.6,-15.37,-2.3,83.73,666.8,,
+FLUXCOM_X,Global_Upscaler,2001-2021,-2.81,-2.03,-117.29,-32.6,-34.63,114.47,94.1,,
+QTP_Grassland_negNEP,SharedTower_Upscaler,2001-2021,60.78,35.61,14.76,3.39,39.0,46.03,,,
+CAMS_v25r1_Inversion,Independent_Inversion,2001-2025,-0.46,-0.32,-8.04,-2.03,-2.35,7.58,86.2,17.49,24/25
+GCAS2021_Inversion,Independent_Inversion,2010-2019,-2.33,-1.64,-17.9,-4.51,-6.15,15.58,73.4,7.7,9/10
+CMIP6_CNRM-ESM2-1,Independent_ESM,2001-2025,-15.8,-10.78,-32.37,-7.92,-18.7,16.56,42.3,2.05,25/25
+CMIP6_CanESM5,Independent_ESM,2001-2025,-4.79,-3.32,-8.8,-2.16,-5.48,4.01,39.4,1.84,18/25
+CMIP6_IPSL-CM6A-LR,Independent_ESM,2001-2025,0.12,0.08,-0.61,-0.14,-0.06,0.73,228.4,,16/25
